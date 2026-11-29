@@ -129,7 +129,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate, model, and forecast photovoltaic energy output, including optical and ray-tracing simulations; analyze and visualize system data; support quality control; and interface with solar hardware like panels, inverters, and batteries.
 
-* [pvlib-python](https://github.com/pvlib/pvlib-python) ⭐ 1,737 | 🐛 258 | 🌐 Python | 📅 2026-11-25 - A set of documented functions for simulating the performance of photovoltaic energy systems.
+* [pvlib-python](https://github.com/pvlib/pvlib-python) ⭐ 1,738 | 🐛 259 | 🌐 Python | 📅 2026-11-25 - A set of documented functions for simulating the performance of photovoltaic energy systems.
 * [Pysolar](https://github.com/pingswept/pysolar) ⭐ 406 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2026-11-26 - A collection of Python libraries for simulating the irradiation of any point on earth by the sun. It includes code for extremely precise ephemeris calculations.
 * [elpv-dataset](https://github.com/zae-bayern/elpv-dataset) ⭐ 317 | 🐛 0 | 🌐 Python | 📅 2026-07-21 - A dataset of functional and defective solar cells extracted from EL images of solar modules.
 * [Machine-Learning-for-Solar-Energy-Prediction](https://github.com/ColasGael/Machine-Learning-for-Solar-Energy-Prediction) ⭐ 293 | 🐛 1 | 🌐 Python | 📅 2019-11-07 - Predict the power production of a solar panel farm from weather measurements using machine learning.
@@ -137,11 +137,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [solariot](https://github.com/meltaxa/solariot) ⭐ 223 | 🐛 18 | 🌐 Python | 📅 2026-02-15 - Leverage your IoT enabled Solar PV Inverter to stream your solar energy usage data to a real time dashboard.
 * [Charge Controller Firmware](https://github.com/LibreSolar/charge-controller-firmware) ⭐ 197 | 🐛 21 | 🌐 C++ | 📅 2026-11-01 - Firmware for LibreSolar MPPT/PWM charge controllers.
 * [rdtools](https://github.com/NREL/rdtools) ⭐ 190 | 🐛 41 | 🌐 Python | 📅 2026-10-20 - An open source library to support reproducible technical analysis of time series data from photovoltaic energy systems.
-* [SOLECTRUS](https://github.com/solectrus/solectrus) ⭐ 166 | 🐛 49 | 🌐 Ruby | 📅 2026-11-28 - An alternative photovoltaic dashboard that visualizes the yield and consumption.
+* [SOLECTRUS](https://github.com/solectrus/solectrus) ⭐ 166 | 🐛 49 | 🌐 Ruby | 📅 2026-11-29 - An alternative photovoltaic dashboard that visualizes the yield and consumption.
 * [MPPT-Solar-Charger](https://github.com/danjulio/MPPT-Solar-Charger) ⭐ 164 | 🐛 3 | 🌐 C | 📅 2023-12-29 - Supporting documentation and software for the MPPT Solar Charger.
 * [Quartz Solar Forecast](https://github.com/openclimatefix/Open-Source-Quartz-Solar-Forecast) ⭐ 163 | 🐛 76 | 🌐 Jupyter Notebook | 📅 2026-09-06 - The aim of the project is to build an open source PV forecast that is free and easy to use.
 * [solcore5](https://github.com/qpv-research-group/solcore5) ⭐ 161 | 🐛 45 | 🌐 Python | 📅 2026-08-31 - A multi-scale, Python-based library for the modeling of solar cells and semiconductor materials.
-* [solarthing](https://github.com/wildmountainfarms/solarthing) ⭐ 154 | 🐛 36 | 🌐 Java | 📅 2026-11-22 - An application that can monitor data from a variety of solar charge controllers and inverters.
+* [solarthing](https://github.com/wildmountainfarms/solarthing) ⭐ 154 | 🐛 36 | 🌐 Java | 📅 2026-11-28 - An application that can monitor data from a variety of solar charge controllers and inverters.
 * [A Global Inventory of Commercial-, Industrial-, and Utility-Scale Photovoltaic Solar Generating Units](https://github.com/Lkruitwagen/solar-pv-global-inventory) ⭐ 152 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2021-11-25 - Used to produce a global inventory of utility-scale solar photovoltaic generating station.
 * [gsee](https://github.com/renewables-ninja/gsee) ⭐ 149 | 🐛 5 | 🌐 Python | 📅 2026-09-01 - Global Solar Energy Estimator.
 * [pvanalytics](https://github.com/pvlib/pvanalytics) ⭐ 147 | 🐛 41 | 🌐 Python | 📅 2026-07-08 - Quality control, filtering, feature labeling, and other tools for working with data from photovoltaic energy systems.
@@ -190,9 +190,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 <!--lint ignore awesome-spell-check-->
 
-* [OpenDTU](https://github.com/tbnobody/OpenDTU) ⭐ 2,218 | 🐛 193 | 🌐 C++ | 📅 2026-11-23 - An alternative open source software for communicating with Hoymiles solar inverters, which synchronises everything with the s-Miles cloud.
-* [Anker Solix Integration for Home Assistant](https://github.com/thomluther/ha-anker-solix) ⭐ 1,139 | 🐛 17 | 🌐 Python | 📅 2026-11-28 - Home Assistant integration for Anker Solix Power devices.
-* [huawei\_solar](https://github.com/wlcrs/huawei_solar) ⭐ 955 | 🐛 9 | 🌐 Python | 📅 2026-11-24 - This integration exposes the information and functions made available by Huawei Solar inverters directly via one of its Modbus interfaces in Home Assistant.
+* [OpenDTU](https://github.com/tbnobody/OpenDTU) ⭐ 2,219 | 🐛 194 | 🌐 C++ | 📅 2026-11-23 - An alternative open source software for communicating with Hoymiles solar inverters, which synchronises everything with the s-Miles cloud.
+* [Anker Solix Integration for Home Assistant](https://github.com/thomluther/ha-anker-solix) ⭐ 1,140 | 🐛 17 | 🌐 Python | 📅 2026-11-28 - Home Assistant integration for Anker Solix Power devices.
+* [huawei\_solar](https://github.com/wlcrs/huawei_solar) ⭐ 955 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - This integration exposes the information and functions made available by Huawei Solar inverters directly via one of its Modbus interfaces in Home Assistant.
 * [Solarman integration](https://github.com/StephanJoubert/home_assistant_solarman) ⚠️ Archived - Home Assistant component for interacting with Solarman data collectors used with a variety of inverters.
 * [Sunsynk-Power-Flow-Card](https://github.com/slipx06/sunsynk-power-flow-card) ⭐ 410 | 🐛 98 | 🌐 TypeScript | 📅 2026-10-31 - A customizable Home Assistant card to emulate the Sunsynk System flow that's displayed on the Inverter screen.
 * [Sunalyzer](https://github.com/BorisBrock/Sunalyzer) ⭐ 84 | 🐛 3 | 🌐 CSS | 📅 2026-10-05 - A free, open source and vendor independent solar monitoring system. It collects relevant data from your inverter/smart meter and stores them safely in a data base.
@@ -203,7 +203,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [forecast-solar](https://github.com/home-assistant-libs/forecast_solar) ⭐ 33 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - Asynchronous Python client for getting solarpanels forecast information.
 * [OpenPV](https://github.com/open-pv/website) ⭐ 24 | 🐛 34 | 🌐 JavaScript | 📅 2026-11-21 - A website to simulate shading and annual PV yield based on 3D building data in the browser.
 * [GMSEUS](https://github.com/stidjaco/GMSEUS) ⭐ 22 | 🐛 0 | 🌐 HTML | 📅 2026-11-25 - A comprehensive ground-mounted solar energy dataset with sub-array design metadata in the United States.
-* [EarthPV](https://github.com/open-energy-transition/earthpv) ⭐ 22 | 🐛 34 | 🌐 Python | 📅 2026-11-27 - Free, Open and Global Mapping of Photovoltaic Systems Above 10 kWp, including capacity, growth and orientation.
+* [EarthPV](https://github.com/open-energy-transition/earthpv) ⭐ 22 | 🐛 35 | 🌐 Python | 📅 2026-11-27 - Free, Open and Global Mapping of Photovoltaic Systems Above 10 kWp, including capacity, growth and orientation.
 * [InSPIRE](https://github.com/NREL/InSPIRE) ⭐ 16 | 🐛 0 | 🌐 HTML | 📅 2026-11-25 - Here we will collect scripts, trainings, studies, and any other open-source material that can help further the understanding and research of agrivoltaics.
 * [Net Zero Citizens](https://github.com/Iniciativa-Climatica-Mexico/Net-Zero-Citizens) ⭐ 14 | 🐛 0 | 🌐 Kotlin | 📅 2023-10-28 -  Through this web and mobile applications, users in Mexico can effortlessly connect with solar panel installers and photovoltaic panel sellers, making the switch to solar energy seamless and straightforward.
 * [twoaxistracking](https://github.com/pvlib/twoaxistracking) ⭐ 13 | 🐛 6 | 🌐 Python | 📅 2026-03-30 - A Python package for simulating two-axis tracking solar collectors, particularly self-shading.
@@ -227,8 +227,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [OpenWindSCADA](https://github.com/sltzgs/OpenWindSCADA) ⭐ 267 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-19Ac - Repository of openly available wind turbine SCADA datasets with high-level descriptions, reusable data loaders for convenient CSV import, and a platform for documenting insights related to data quality and malfunctions.
 * [OpenOA](https://github.com/NREL/OpenOA) ⭐ 258 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-19 - This library provides a framework for working with large time series data from wind plants, such as SCADA.
 * [SHARPy](https://github.com/ImperialCollegeLondon/sharpy) ⭐ 199 | 🐛 27 | 🌐 Python | 📅 2026-10-12 - Simulation of High Aspect Ratio aeroplanes and wind turbines in Python.
-* [amr-wind](https://github.com/Exawind/amr-wind) ⭐ 190 | 🐛 17 | 🌐 C++ | 📅 2026-11-25 - A massively parallel, block-structured adaptive-mesh, incompressible flow solver for wind turbine and wind farm simulations.
-* [WISDEM](https://github.com/WISDEM/WISDEM) ⭐ 188 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - Wind Plant Integrated System Design and Engineering Model.
+* [amr-wind](https://github.com/Exawind/amr-wind) ⭐ 191 | 🐛 16 | 🌐 C++ | 📅 2026-11-25 - A massively parallel, block-structured adaptive-mesh, incompressible flow solver for wind turbine and wind farm simulations.
+* [WISDEM](https://github.com/WISDEM/WISDEM) ⭐ 188 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - Wind Plant Integrated System Design and Engineering Model.
 * [ROSCO](https://github.com/NREL/ROSCO) ⭐ 183 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2026-09-29 - NREL's Reference OpenSource Controller for wind turbine applications.
 * [nalu-wind](https://github.com/Exawind/nalu-wind) ⭐ 170 | 🐛 15 | 🌐 C | 📅 2026-11-25 - Solver for wind farm simulations targeting exascale computational platforms.
 * [turbinesFoam](https://github.com/turbinesFoam/turbinesFoam) ⭐ 160 | 🐛 151 | 🌐 C++ | 📅 2026-04-04 - A library for simulating wind and marine hydrokinetic turbines in OpenFOAM using the actuator line method.
@@ -238,7 +238,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [NREL Wind Turbine Power Curve Archive](https://github.com/NREL/turbine-models) ⭐ 96 | 🐛 17 | 🌐 Python | 📅 2026-04-03 - The purpose of this archive is to compile public wind turbine data in one place for easy access.
 * [CCBlade.jl](https://github.com/byuflowlab/CCBlade.jl) ⭐ 91 | 🐛 5 | 🌐 Julia | 📅 2026-09-24 - A blade element momentum method for propellers and turbines.
 * [wtphm](https://github.com/lkev/wtphm) ⭐ 88 | 🐛 3 | 🌐 Python | 📅 2021-01-07 - The Wind Turbine Prognostics and Health Management library processes wind turbine events data, as well as operational SCADA data for easier fault detection, prognostics or reliability research.
-* [Energy Research and Forecasting](https://github.com/erf-model/ERF) ⭐ 87 | 🐛 12 | 🌐 C++ | 📅 2026-11-28 - Designed to provide a flexible computational framework for the exploration and investigation of different physics parameterizations and numerical strategies, and to characterize the flow field that impacts the ability of wind turbines to extract wind energy.
+* [Energy Research and Forecasting](https://github.com/erf-model/ERF) ⭐ 87 | 🐛 12 | 🌐 C++ | 📅 2026-11-29 - Designed to provide a flexible computational framework for the exploration and investigation of different physics parameterizations and numerical strategies, and to characterize the flow field that impacts the ability of wind turbines to extract wind energy.
 * [brightwind](https://github.com/brightwind-dev/brightwind) ⭐ 80 | 🐛 145 | 🌐 Python | 📅 2026-11-24 - A Python library aims to empower wind resource analysts and establish a common industry standard toolset.
 * [WEIS](https://github.com/WISDEM/WEIS) ⭐ 76 | 🐛 16 | 🌐 Python | 📅 2026-11-24 - WEIS is a framework that combines multiple tools to enable design optimization of floating offshore wind turbines.
 * [ANYstructure](https://github.com/audunarn/ANYstructure) ⭐ 73 | 🐛 3 | 🌐 Python | 📅 2026-11-12 - Offshore Steel structure calculation tool with automatic optimization and report generation.
@@ -251,7 +251,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [foxes](https://github.com/FraunhoferIWES/foxes) ⭐ 41 | 🐛 0 | 🌐 Python | 📅 2026-11-25 - A modular wind farm simulation and wake modelling toolbox which is based on engineering wake models.
 * [WOMBAT](https://github.com/WISDEM/WOMBAT) ⭐ 35 | 🐛 23 | 🌐 Python | 📅 2026-11-18 - Windfarm Operations & Maintenance cost-Benefit Analysis Tool.
 * [windfarmGA](https://github.com/YsoSirius/windfarmGA) ⭐ 32 | 🐛 0 | 🌐 R | 📅 2026-09-14 - Genetic algorithm to optimize the layout of wind farms.
-* [wind-up](https://github.com/resgroup/wind-up) ⭐ 31 | 🐛 15 | 🌐 Python | 📅 2026-11-26 - A tool to assess yield uplift of wind turbines.
+* [wind-up](https://github.com/resgroup/wind-up) ⭐ 31 | 🐛 16 | 🌐 Python | 📅 2026-11-26 - A tool to assess yield uplift of wind turbines.
 * [pyNuMAD](https://github.com/sandialabs/pyNuMAD) ⭐ 27 | 🐛 14 | 🌐 Python | 📅 2026-03-24 - An object-oriented, open-source software written in Python which facilitates the creation and analysis of three-dimensional models of wind turbine blades.
 * [ORBIT](https://github.com/WISDEM/ORBIT) ⭐ 23 | 🐛 20 | 🌐 Python | 📅 2026-11-07 - Offshore Renewable Balance-of-system Installation Tool computes capital costs and activity times for offshore wind plant balance-of-system (everything besides the turbine) costs.
 * [NRWAL](https://github.com/NREL/NRWAL) ⭐ 22 | 🐛 2 | 🌐 Python | 📅 2025-08-13 - A library of offshore wind cost equations.
@@ -277,7 +277,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate and model waves, their interactions, and hydrodynamic forces; forecast energy production; facilitate data collection and visualization; and perform quality control of hydrological systems.
 
-* [fairchem](https://github.com/facebookresearch/fairchem) ⭐ 2,376 | 🐛 37 | 🌐 Python | 📅 2026-11-27 - Use AI to model and discover new catalysts for use in renewable energy storage to help in addressing climate change.
+* [fairchem](https://github.com/facebookresearch/fairchem) ⭐ 2,377 | 🐛 38 | 🌐 Python | 📅 2026-11-27 - Use AI to model and discover new catalysts for use in renewable energy storage to help in addressing climate change.
 * [Capytaine](https://github.com/capytaine/capytaine) ⭐ 240 | 🐛 26 | 🌐 Python | 📅 2026-11-27 - A Python package for the simulation of the interaction between water waves and floating bodies in frequency domain.
 * [WEC-Sim](https://github.com/WEC-Sim/WEC-Sim) ⭐ 198 | 🐛 13 | 🌐 MATLAB | 📅 2026-11-18 - Wave Energy Converter Simulator is an open source code for simulating wave energy converters.
 * [BEMRosetta](https://github.com/BEMRosetta/BEMRosetta) ⭐ 124 | 🐛 7 | 🌐 C++ | 📅 2026-10-28 - Used to model hydrodynamic forces in offshore devices like ships, offshore wind platforms and wave energy converters.
@@ -304,7 +304,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [pygfunction](https://github.com/MassimoCimmino/pygfunction) ⭐ 75 | 🐛 34 | 🌐 Python | 📅 2026-09-12 - An open source toolbox for the evaluation of thermal response factors of geothermal borehole fields.
 * [fractoolbox](https://github.com/ICWallis/fractoolbox) ⭐ 72 | 🐛 1 | 🌐 Python | 📅 2026-05-22 - Python tools for structural geology and borehole image analysis which includes data handling, frequency and geometric analysis, and reservoir geomechanics.
 * [FEHM](https://github.com/lanl/FEHM) ⭐ 71 | 🐛 40 | 🌐 GLSL | 📅 2026-11-16 - Has proved to be a valuable asset on a variety of projects of national interest including Environmental Remediation of the Nevada Test Site, the LANL Groundwater Protection Program, geologic CO2 sequestration, Enhanced Geothermal Energy programs, Oil and Gas production, Nuclear Waste Isolation, and Arctic Permafrost.
-* [GEOPHIRES-X](https://github.com/NREL/GEOPHIRES-X) ⭐ 67 | 🐛 86 | 🌐 Python | 📅 2026-11-28 - Combines reservoir, wellbore, surface plant, and economic models to estimate the capital and operation and maintenance costs, instantaneous and lifetime energy production, and overall levelized cost of energy of a geothermal plant.
+* [GEOPHIRES-X](https://github.com/NREL/GEOPHIRES-X) ⭐ 67 | 🐛 86 | 🌐 Python | 📅 2026-11-29 - Combines reservoir, wellbore, surface plant, and economic models to estimate the capital and operation and maintenance costs, instantaneous and lifetime energy production, and overall levelized cost of energy of a geothermal plant.
 * [waiwera](https://github.com/waiwera/waiwera) ⭐ 62 | 🐛 6 | 🌐 Fortran | 📅 2026-11-27 - A parallel, open-source geothermal flow simulator.
 * [GOLEM](https://github.com/ajacquey/golem) ⭐ 51 | 🐛 2 | 🌐 C++ | 📅 2024-05-09 - A numerical simulator for modelling coupled Thermo-Hydro-Mechanical processes in faulted geothermal reservoirs.
 * [GHEtool](https://github.com/wouterpeere/GHEtool) ⭐ 48 | 🐛 19 | 🌐 Python | 📅 2026-11-16 - GHEtool is an open source Python package that contains all the functionalities needed to deal with borefield design.
@@ -323,12 +323,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help forecast and refine biogas production; simulate and analyze bioreactors; and facilitate compliance with biofuel laws and regulations.
 
-* [biosteam](https://github.com/BioSTEAMDevelopmentGroup/biosteam) ⭐ 282 | 🐛 12 | 🌐 Python | 📅 2026-11-28 - The Biorefinery Simulation and Techno-Economic Analysis Modules.
-* [BiRD](https://github.com/NREL/BioReactorDesign) ⭐ 49 | 🐛 10 | 🌐 Liquid | 📅 2026-10-23 - A toolbox to simulate and analyze different designs of bioreactors in OpenFOAM.
+* [biosteam](https://github.com/BioSTEAMDevelopmentGroup/biosteam) ⭐ 282 | 🐛 12 | 🌐 Python | 📅 2026-11-29 - The Biorefinery Simulation and Techno-Economic Analysis Modules.
+* [BiRD](https://github.com/NREL/BioReactorDesign) ⭐ 50 | 🐛 10 | 🌐 Liquid | 📅 2026-10-23 - A toolbox to simulate and analyze different designs of bioreactors in OpenFOAM.
 * [BETYdb](https://github.com/PecanProject/bety) ⭐ 21 | 🐛 172 | 🌐 Ruby | 📅 2026-04-01 - Web-interface to the Biofuel Ecophysiological Traits and Yields Database.
 * [biogas](https://github.com/sashahafner/biogas) ⭐ 17 | 🐛 40 | 🌐 R | 📅 2026-03-17 - Tools for biogas research in R: process biogas data and predict biogas production.
 * [bioenergy.org](https://github.com/bioenergy-research-centers/bioenergy.org) ⭐ 11 | 🐛 21 | 🌐 JavaScript | 📅 2026-11-16 - A site dedicated to creating FAIR datasets to share across bioenergy research centers and to the global research community.
-* [Low Carbon Fuel Standard](https://github.com/bcgov/lcfs) ⭐ 8 | 🐛 318 | 🌐 Python | 📅 2026-11-28 - An online application for fuel suppliers to manage their compliance obligations under the Low Carbon Fuels Act.
+* [Low Carbon Fuel Standard](https://github.com/bcgov/lcfs) ⭐ 7 | 🐛 318 | 🌐 Python | 📅 2026-11-28 - An online application for fuel suppliers to manage their compliance obligations under the Low Carbon Fuels Act.
 
 ## Energy Storage
 
@@ -340,8 +340,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help model and simulate electrochemical processes and battery interactions; monitor and control battery management systems; and analyze battery lifetime consumption and degradation.
 
-* [Battery-Emulator](https://github.com/dalathegreat/Battery-Emulator) ⭐ 3,057 | 🐛 186 | 🌐 C++ | 📅 2026-11-28 - This software enables EV battery packs to be used for stationary storage in combination with solar inverters.
-* [PyBaMM](https://github.com/pybamm-team/PyBaMM) ⭐ 1,746 | 🐛 310 | 🌐 Python | 📅 2026-11-28 - Fast and flexible physics-based battery models in Python.
+* [Battery-Emulator](https://github.com/dalathegreat/Battery-Emulator) ⭐ 3,057 | 🐛 185 | 🌐 C++ | 📅 2026-11-29 - This software enables EV battery packs to be used for stationary storage in combination with solar inverters.
+* [PyBaMM](https://github.com/pybamm-team/PyBaMM) ⭐ 1,747 | 🐛 310 | 🌐 Python | 📅 2026-11-28 - Fast and flexible physics-based battery models in Python.
 * [BatteryML](https://github.com/microsoft/BatteryML) ⚠️ Archived -  An Open-Source Tool for Machine Learning on Battery Degradation.
 * [Homeassistant E3DC Integration](https://github.com/fl4p/batmon-ha) ⭐ 537 | 🐛 12 | 🌐 Python | 📅 2026-11-24 - Monitor and control various Battery management systems (BMS) over Bluetooth and send the results to Home Assistant.
 * [BatterySense](https://github.com/rlogiacco/BatterySense) ⭐ 451 | 🐛 1 | 🌐 C++ | 📅 2026-05-23 - A simple Arduino library to monitor battery consumption of your battery powered projects, being LiPo, LiIon, NiCd or any other battery type, single or multiple cells: if it can power your Arduino you can monitor it.
@@ -356,16 +356,16 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [LIONSIMBA](https://github.com/lionsimbatoolbox/LIONSIMBA) ⭐ 138 | 🐛 5 | 🌐 MATLAB | 📅 2021-05-14 - A Matlab framework based on a finite volume model suitable for Li-ion battery design, simulation, and control.
 * [equiv-circ-model](https://github.com/batterysim/equiv-circ-model) ⭐ 124 | 🐛 5 | 🌐 Python | 📅 2023-08-03 - An equivalent circuit model for a battery cell, module, and pack.
 * [liionpack](https://github.com/pybamm-team/liionpack) ⭐ 121 | 🐛 26 | 🌐 Python | 📅 2026-11-23 - A battery pack simulation tool that uses the PyBaMM framework.
-* [cellpy](https://github.com/jepegit/cellpy) ⭐ 112 | 🐛 43 | 🌐 Python | 📅 2026-11-27 - Extract and tweak data from electro-chemical tests of battery cells.
+* [cellpy](https://github.com/jepegit/cellpy) ⭐ 112 | 🐛 43 | 🌐 Python | 📅 2026-11-29 - Extract and tweak data from electro-chemical tests of battery cells.
 * [universal-battery-database](https://github.com/Samuel-Buteau/universal-battery-database) ⭐ 104 | 🐛 38 | 🌐 Python | 📅 2022-12-08 - The Universal Battery Database is an open source software for managing Lithium-ion cell data.
 * [BLAST-Lite](https://github.com/NREL/BLAST-Lite) ⭐ 81 | 🐛 5 | 🌐 Python | 📅 2026-11-03 - Battery Lifetime Analysis and Simulation Toolsuite provides a library of battery lifetime and degradation models for various commercial lithium-ion batteries from recent years.
 * [Battery Pass Data Model](https://github.com/batterypass/BatteryPassDataModel) ⭐ 71 | 🐛 31 | 🌐 HTML | 📅 2026-09-14 - Standardizing and streamlining the exchange of battery-related information across the value chain to allow informed stakeholder decisions for sustainable circular economy.
-* [BattMo](https://github.com/BattMoTeam/BattMo) ⭐ 62 | 🐛 11 | 🌐 MATLAB | 📅 2026-11-27 - The Battery Modelling Toolbox (BattMo) is a resource for continuum modelling of electrochemical devices in MATLAB.
+* [BattMo](https://github.com/BattMoTeam/BattMo) ⭐ 62 | 🐛 11 | 🌐 MATLAB | 📅 2026-11-29 - The Battery Modelling Toolbox (BattMo) is a resource for continuum modelling of electrochemical devices in MATLAB.
 * [Battery Data Toolkit](https://github.com/ROVI-org/battery-data-toolkit) ⭐ 58 | 🐛 40 | 🌐 Jupyter Notebook | 📅 2025-08-19 - Converts battery testing data from native formats to a standardized HDF5 file.
 * [PyProBE](https://github.com/ImperialCollegeLondon/PyProBE) ⭐ 58 | 🐛 52 | 🌐 Python | 📅 2026-11-24 - A Python package designed to simplify and accelerate the process of analysing data from battery cyclers.
 * [FAIR-Battery](https://github.com/SanliFaez/FAIR-Battery) ⭐ 49 | 🐛 0 | 🌐 Python | 📅 2025-06-06 - We seek to present an open-hardware platform for a versatile battery technology and make the platform radically accessible.
 * [MPET](https://github.com/TRI-AMDD/mpet) ⭐ 43 | 🐛 12 | 🌐 Python | 📅 2024-12-17 - Run simulations of batteries with porous electrodes using porous electrode theory, which is a volume-averaged, multiscale approach to capture the coupled behavior of electrolyte and active material within electrodes.
-* [APIS](https://github.com/hyphae/APIS) ⭐ 42 | 🐛 60 | 🌐 Makefile | 📅 2026-08-18 - Autonomous Power Interchange System is an innovative open-source platform that enables Physical Peer-to-Peer (PP2P) energy sharing between distributed batteries in microgrids.
+* [APIS](https://github.com/hyphae/APIS) ⭐ 43 | 🐛 60 | 🌐 Makefile | 📅 2026-08-18 - Autonomous Power Interchange System is an innovative open-source platform that enables Physical Peer-to-Peer (PP2P) energy sharing between distributed batteries in microgrids.
 * [LiBRA](https://github.com/BradyPlanden/LiiBRA.jl) ⭐ 35 | 🐛 10 | 🌐 Julia | 📅 2024-08-18 - Create reduced-order state-space models for lithium-ion batteries utilising realisation algorithms.
 * [Ampere](https://github.com/nealde/Ampere) ⭐ 22 | 🐛 8 | 🌐 Jupyter Notebook | 📅 2023-07-06 - Advanced Model Package for ElectRochemical Experiments.
 * [galpynostatic](https://github.com/fernandezfran/galpynostatic) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2026-09-09 - A Python/C++ package with physics-based models to predict optimal conditions for fast-charging lithium-ion batteries.
@@ -387,7 +387,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate and model hydrogen fuel cells and hybrid systems; analyze hydrogen production, storage, and infrastructure; assess safety and risk scenarios; and optimize hydrogen integration into gas and multi-energy networks.
 
-* [pandapipes](https://github.com/e2nIEE/pandapipes) ⭐ 248 | 🐛 86 | 🌐 Jupyter Notebook | 📅 2026-11-27 - A pipeflow calculation tool that complements pandapower in the simulation of multi energy grids, in particular heat and gas networks.
+* [pandapipes](https://github.com/e2nIEE/pandapipes) ⭐ 248 | 🐛 87 | 🌐 Jupyter Notebook | 📅 2026-11-27 - A pipeflow calculation tool that complements pandapower in the simulation of multi energy grids, in particular heat and gas networks.
 * [OPEM](https://github.com/ECSIM/opem) ⭐ 235 | 🐛 3 | 🌐 Python | 📅 2026-11-16 - A modeling tool for evaluating the performance of proton exchange membrane fuel cells.
 * [pem-dataset1](https://github.com/ECSIM/pem-dataset1) ⭐ 120 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-04-20 - Proton Exchange Membrane Fuel Cell Dataset.
 * [GasModels.jl](https://github.com/lanl-ansi/GasModels.jl) ⭐ 83 | 🐛 52 | 🌐 Julia | 📅 2026-11-16 - A Julia/JuMP Package for Gas Network Optimization.
@@ -410,18 +410,18 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools enable real-time and historical monitoring of electricity, temperature, and other environmental metrics; integrate with smart meters, IoT sensors, and home automation platforms; provide dashboards for users to optimize energy use and costs; and support forecasting, scheduling, and load management for energy assets.
 
-* [PowerCalc](https://github.com/bramstroker/homeassistant-powercalc) ⭐ 1,662 | 🐛 58 | 🌐 Python | 📅 2026-11-28 - Custom component for Home Assistant to estimate the power consumption (as virtual meters) of lights, fans, smart speakers and other devices, which don't have a built-in power meter.
-* [OpenEMS](https://github.com/OpenEMS/openems) ⭐ 1,638 | 🐛 69 | 🌐 Java | 📅 2026-11-26 - Open Source Energy Management System.
+* [PowerCalc](https://github.com/bramstroker/homeassistant-powercalc) ⭐ 1,664 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - Custom component for Home Assistant to estimate the power consumption (as virtual meters) of lights, fans, smart speakers and other devices, which don't have a built-in power meter.
+* [OpenEMS](https://github.com/OpenEMS/openems) ⭐ 1,640 | 🐛 66 | 🌐 Java | 📅 2026-11-29 - Open Source Energy Management System.
 * [Emoncms](https://github.com/emoncms/emoncms) ⭐ 1,323 | 🐛 27 | 🌐 PHP | 📅 2026-11-13 - A powerful open source web application for processing, logging and visualizing energy, temperature and other environmental data.
 * [Home Assistant Glow](https://github.com/klaasnicolaas/home-assistant-glow) ⭐ 1,281 | 🐛 15 | 📅 2026-11-23 - Makes a (not so) smart meter without a P1 port easily readable, reading the pulse LED that is always present in most cases and it works with ESPHome!
-* [Home Assistant Octopus Energy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) ⭐ 1,057 | 🐛 71 | 🌐 Python | 📅 2026-11-28 - Bring your Octopus Energy details into Home Assistant to help you towards a more energy efficient (and or cheaper) home.
-* [EHMASS](https://github.com/davidusb-geek/emhass) ⭐ 754 | 🐛 26 | 🌐 Python | 📅 2026-11-28 - Energy Management for Home Assistant, is a Python module designed to optimize your home energy interfacing with Home Assistant.
+* [Home Assistant Octopus Energy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) ⭐ 1,057 | 🐛 72 | 🌐 Python | 📅 2026-11-29 - Bring your Octopus Energy details into Home Assistant to help you towards a more energy efficient (and or cheaper) home.
+* [EHMASS](https://github.com/davidusb-geek/emhass) ⭐ 755 | 🐛 35 | 🌐 Python | 📅 2026-11-28 - Energy Management for Home Assistant, is a Python module designed to optimize your home energy interfacing with Home Assistant.
 * [Sankey Chart Card](https://github.com/MindFreeze/ha-sankey-chart) ⭐ 686 | 🐛 27 | 🌐 TypeScript | 📅 2026-11-27 - A Home Assistant lovelace card to display a sankey chart showing energy, power and water consumption.
 * [EmonLib](https://github.com/openenergymonitor/EmonLib) ⭐ 628 | 🐛 34 | 🌐 C++ | 📅 2023-05-08 - Arduino Energy Monitoring Library.
 * [emonpi](https://github.com/openenergymonitor/emonpi) ⭐ 280 | 🐛 21 | 🌐 C++ | 📅 2026-10-11 - The OpenEnergyMonitor system has the capability to monitor electrical energy use / generation, temperature and humidity.
 * [opendsm](https://github.com/opendsm/opendsm) ⭐ 244 | 🐛 34 | 🌐 Python | 📅 2026-11-14 (formerly *eemeter*) - An open source Python package for implementing and developing standard methods for calculating normalized metered energy consumption and avoided energy use.
-* [myenergi for Home Assistant](https://github.com/CJNE/ha-myenergi) ⭐ 220 | 🐛 33 | 🌐 Python | 📅 2026-10-16 - Home Assistant integration for MyEnergi renewable energy products and ev chargers.
-* [FlexMeasures](https://github.com/FlexMeasures/flexmeasures) ⭐ 218 | 🐛 263 | 🌐 Python | 📅 2026-11-28 - A platform for building energy flexibility services with forecasting and scheduling, written in Python & offering a USEF-conform API.
+* [myenergi for Home Assistant](https://github.com/CJNE/ha-myenergi) ⭐ 220 | 🐛 34 | 🌐 Python | 📅 2026-10-16 - Home Assistant integration for MyEnergi renewable energy products and ev chargers.
+* [FlexMeasures](https://github.com/FlexMeasures/flexmeasures) ⭐ 218 | 🐛 255 | 🌐 Python | 📅 2026-11-29 - A platform for building energy flexibility services with forecasting and scheduling, written in Python & offering a USEF-conform API.
 * [homeassistant-alphaESS](https://github.com/CharlesGillanders/homeassistant-alphaESS) ⭐ 148 | 🐛 62 | 🌐 Python | 📅 2026-11-13 - Monitor your energy generation, storage, and usage data using the official Open API from Alpha ESS.
 * [Open Energy Dashboard](https://github.com/OpenEnergyDashboard/OED) ⭐ 120 | 🐛 163 | 🌐 JavaScript | 📅 2026-11-13 - Open Energy Dashboard is a user-friendly way to display energy information from smart energy meter.
 * [STM32 Energy Monitoring](https://github.com/openenergymonitor/STM32) ⭐ 92 | 🐛 1 | 🌐 C++ | 📅 2021-04-16 - The following resources are a work in progress guide to using the STM32 platform for energy monitoring, being written as part of development work into the next generation of OpenEnergyMonitor hardware.
@@ -439,11 +439,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help model and perform cost-benefit analysis and investment plans to support decarbonisation and electrification pathways; simulate and optimize energy system operations; and incorporate geospatial information for efficient land planning.
 
-* [PyPSA](https://github.com/PyPSA/PyPSA) ⭐ 2,263 | 🐛 189 | 🌐 Python | 📅 2026-11-28 - A free software toolbox for simulating and optimizing modern power systems that include features such as conventional generators with unit commitment, variable wind and solar generation, storage units, coupling to other energy sectors, and mixed alternating and direct current networks.
+* [PyPSA](https://github.com/PyPSA/PyPSA) ⭐ 2,263 | 🐛 191 | 🌐 Python | 📅 2026-11-29 - A free software toolbox for simulating and optimizing modern power systems that include features such as conventional generators with unit commitment, variable wind and solar generation, storage units, coupling to other energy sectors, and mixed alternating and direct current networks.
 
 * [AkkudoktorEOS](https://github.com/Akkudoktor-EOS/EOS) ⭐ 1,734 | 🐛 49 | 🌐 Python | 📅 2026-11-28 - An open-source energy optimization system that integrates renewable energy sources, such as photovoltaic (PV) systems, battery storage, and smart load management solutions.
 
-* [pandapower](https://github.com/e2nIEE/pandapower) ⭐ 1,338 | 🐛 141 | 🌐 Python | 📅 2026-11-27 - An easy to use open source tool for power system modeling, analysis and optimization with a high degree of automation.
+* [pandapower](https://github.com/e2nIEE/pandapower) ⭐ 1,339 | 🐛 142 | 🌐 Python | 📅 2026-11-27 - An easy to use open source tool for power system modeling, analysis and optimization with a high degree of automation.
 
 * [matpower](https://github.com/MATPOWER/matpower) ⭐ 607 | 🐛 19 | 🌐 MATLAB | 📅 2026-11-16 - A package of M-files for solving power flow, continuation power flow and optimal power flow problems using MATLAB or Octave.
 
@@ -453,7 +453,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [oemof-solph](https://github.com/oemof/oemof-solph) ⭐ 433 | 🐛 107 | 🌐 Python | 📅 2026-11-28 - A model generator for energy system modeling and optimization.
 
-* [ANDES](https://github.com/curent/andes) ⭐ 393 | 🐛 14 | 🌐 Python | 📅 2026-11-16 - Power system transient dynamics simulation with symbolic modeling and numerical analysis.
+* [ANDES](https://github.com/curent/andes) ⭐ 394 | 🐛 14 | 🌐 Python | 📅 2026-11-16 - Power system transient dynamics simulation with symbolic modeling and numerical analysis.
 
 * [Calliope](https://github.com/calliope-project/calliope) ⭐ 381 | 🐛 31 | 🌐 Python | 📅 2026-11-22 - A framework to develop energy system models, with a focus on flexibility, high spatial and temporal resolution, the ability to execute many runs based on the same base model, and a clear separation of framework and model.
 
@@ -469,17 +469,17 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [urbs](https://github.com/tum-ens/urbs) ⭐ 211 | 🐛 32 | 🌐 Python | 📅 2026-11-24 - A linear optimization model for distributed energy systems.
 
-* [OSeMOSYS](https://github.com/OSeMOSYS/OSeMOSYS) ⭐ 198 | 🐛 47 | 📅 2025-10-22 - An open source modeling system for long-run integrated assessment and energy planning. It has been employed to develop energy systems models from the scale of continents (African Power Pools, South America, EU28+2) down to the scale of countries, regions and villages.
+* [PowSyBl](https://github.com/powsybl/powsybl-core) ⭐ 199 | 🐛 199 | 🌐 Java | 📅 2026-11-27 - An open source framework written in Java, that makes it easy to write complex software for power systems simulations and analysis.
 
-* [PowSyBl](https://github.com/powsybl/powsybl-core) ⭐ 198 | 🐛 197 | 🌐 Java | 📅 2026-11-27 - An open source framework written in Java, that makes it easy to write complex software for power systems simulations and analysis.
+* [OSeMOSYS](https://github.com/OSeMOSYS/OSeMOSYS) ⭐ 198 | 🐛 47 | 📅 2025-10-22 - An open source modeling system for long-run integrated assessment and energy planning. It has been employed to develop energy systems models from the scale of continents (African Power Pools, South America, EU28+2) down to the scale of countries, regions and villages.
 
 * [energy-py](https://github.com/ADGEfficiency/energy-py) ⭐ 193 | 🐛 1 | 🌐 Python | 📅 2025-05-19 - Reinforcement learning for energy systems.
 
-* [tsam](https://github.com/FZJ-IEK3-VSA/tsam) ⭐ 182 | 🐛 39 | 🌐 Python | 📅 2026-11-22 - A Python package which uses different machine learning algorithms for the aggregation of time series.
+* [tsam](https://github.com/FZJ-IEK3-VSA/tsam) ⭐ 182 | 🐛 40 | 🌐 Python | 📅 2026-11-22 - A Python package which uses different machine learning algorithms for the aggregation of time series.
 
-* [HELICS](https://github.com/GMLC-TDC/HELICS) ⭐ 180 | 🐛 83 | 🌐 C++ | 📅 2026-11-28 - Today the core uses are in the energy domain, where there is extensive and growing support for a wide-range of electric power system, natural gas, communications and control-schemes, transportation, buildings, and related domain tools.
+* [HELICS](https://github.com/GMLC-TDC/HELICS) ⭐ 180 | 🐛 83 | 🌐 C++ | 📅 2026-11-29 - Today the core uses are in the energy domain, where there is extensive and growing support for a wide-range of electric power system, natural gas, communications and control-schemes, transportation, buildings, and related domain tools.
 
-* [PySAM](https://github.com/NatLabRockies/pysam) ⭐ 158 | 🐛 17 | 🌐 C | 📅 2026-11-27 - A Python package for the National Renewable Energy Laboratory’s System Advisor Model.
+* [PySAM](https://github.com/NatLabRockies/pysam) ⭐ 158 | 🐛 17 | 🌐 C | 📅 2026-11-29 - A Python package for the National Renewable Energy Laboratory’s System Advisor Model.
 
 * [oemof](https://github.com/oemof/oemof) ⭐ 152 | 🐛 33 | 🌐 Python | 📅 2025-09-16 - Open Energy Modelling Framework - A Python toolbox for energy system modeling and optimization. A community driven, modular, flexible and generic software project.
 
@@ -489,13 +489,13 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [GridPath](https://github.com/blue-marble/gridpath) ⭐ 138 | 🐛 58 | 🌐 Python | 📅 2026-11-19 - A versatile simulation and optimization platform for power-system planning and operations.
 
-* [Open-TYNDP](https://github.com/open-energy-transition/open-tyndp) ⭐ 136 | 🐛 150 | 🌐 Python | 📅 2026-11-27 - Explore and consider the adoption of PyPSA in the Ten-Year Network Development Plan of European Network of Transmission System Operators for Electricity (ENTSO-E) by building a workflow based on PyPSA-Eur.
+* [Open-TYNDP](https://github.com/open-energy-transition/open-tyndp) ⭐ 136 | 🐛 150 | 🌐 Python | 📅 2026-11-29 - Explore and consider the adoption of PyPSA in the Ten-Year Network Development Plan of European Network of Transmission System Operators for Electricity (ENTSO-E) by building a workflow based on PyPSA-Eur.
 
 * [REopt\_API](https://github.com/NREL/REopt_API) ⭐ 129 | 🐛 54 | 🌐 Python | 📅 2026-11-25 - Offers a subset of features from NREL's more comprehensive REopt model. Both models provide concurrent, multiple technology integration and optimization capabilities to help organizations meet their cost savings and energy performance goals.
 
 * [Open Modeling Framework](https://github.com/dpinney/omf) ⭐ 128 | 🐛 1 | 🌐 Python | 📅 2026-11-17 - A set of Python libraries for simulating power systems behavior with an emphasis on cost-benefit analysis of emerging technologies.
 
-* [Temoa](https://github.com/TemoaProject/temoa) ⭐ 116 | 🐛 32 | 🌐 Python | 📅 2026-11-28 - Tools for Energy Model Optimization and Analysis (Temoa) is an open source modeling framework for conducting energy system analysis.
+* [Temoa](https://github.com/TemoaProject/temoa) ⭐ 116 | 🐛 35 | 🌐 Python | 📅 2026-11-28 - Tools for Energy Model Optimization and Analysis (Temoa) is an open source modeling framework for conducting energy system analysis.
 
 * [Dynaωo](https://github.com/dynawo/dynawo) ⭐ 113 | 🐛 281 | 🌐 Modelica | 📅 2026-11-28 - Aims at providing power system stakeholders with a transparent, flexible, interoperable and robust suite of simulation tools that could ease collaboration and cooperation in the power system community.
 
@@ -519,15 +519,15 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [RAMP](https://github.com/RAMP-project/RAMP) ⭐ 85 | 🐛 34 | 🌐 Python | 📅 2025-05-25 - A bottom-up stochastic model for the generation of high-resolution multi-energy profiles, conceived for application in contexts where only rough information about users' behaviour are obtainable.
 
-* [PowSyBl Open Load Flow](https://github.com/powsybl/powsybl-open-loadflow) ⭐ 84 | 🐛 108 | 🌐 Java | 📅 2026-11-27 - An open source library written in Java, that makes it easy to write complex software for power systems simulations and analysis.
+* [PowSyBl Open Load Flow](https://github.com/powsybl/powsybl-open-loadflow) ⭐ 84 | 🐛 108 | 🌐 Java | 📅 2026-11-29 - An open source library written in Java, that makes it easy to write complex software for power systems simulations and analysis.
 
 * [PSP-UFU](https://github.com/Thales1330/PSP) ⭐ 84 | 🐛 16 | 🌐 C++ | 📅 2026-11-26 - Open-Source Software with advanced GUI features and CAD tools for electrical power system studies.
 
 * [SpineOpt.jl](https://github.com/spine-tools/SpineOpt.jl) ⭐ 84 | 🐛 146 | 🌐 Julia | 📅 2026-11-27 - A highly adaptable modelling framework for multi-energy systems written in Julia.
 
-* [Tulipa Energy Model](https://github.com/TulipaEnergy/TulipaEnergyModel.jl) ⭐ 81 | 🐛 28 | 🌐 Julia | 📅 2026-11-22 - An energy system modelling framework for investment (expansion) and dispatch (operations) optimisations using mixed-integer linear programming (MILP) - primarily for informing policy-maker & stakeholder decisions in the energy transition. Focuses on generalized & compact formulations (peer-reviewed publications) and efficient code implementation to handle large-scale problems (i.e. European) while maintaining sufficient granularity.
+* [Tulipa Energy Model](https://github.com/TulipaEnergy/TulipaEnergyModel.jl) ⭐ 81 | 🐛 28 | 🌐 Julia | 📅 2026-11-29 - An energy system modelling framework for investment (expansion) and dispatch (operations) optimisations using mixed-integer linear programming (MILP) - primarily for informing policy-maker & stakeholder decisions in the energy transition. Focuses on generalized & compact formulations (peer-reviewed publications) and efficient code implementation to handle large-scale problems (i.e. European) while maintaining sufficient granularity.
 
-* [Open Energy Benchmark](https://github.com/open-energy-transition/solver-benchmark) ⭐ 79 | 🐛 36 | 🌐 Jupyter Notebook | 📅 2026-11-27 - This repository contains code for benchmarking optimization solvers on problems from the energy planning domain, and an interactive website for analyzing the results.
+* [Open Energy Benchmark](https://github.com/open-energy-transition/solver-benchmark) ⭐ 79 | 🐛 37 | 🌐 Jupyter Notebook | 📅 2026-11-27 - This repository contains code for benchmarking optimization solvers on problems from the energy planning domain, and an interactive website for analyzing the results.
 
 * [AnyMOD.jl](https://github.com/leonardgoeke/AnyMOD.jl) ⭐ 77 | 🐛 4 | 🌐 Julia | 📅 2026-10-12 - Creating large scale energy system models with multiple periods of capacity expansion formulated as linear optimization problems.
 
@@ -549,7 +549,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [Macro](ps://github.com/macroenergy/MacroEnergy.jl) ⭐ 60 | 🐛 38 | 🌐 Julia | 📅 2026-11-10 - Allows you to optimize the design and operations of large multi-sector energy systems.
 
-* [openTEPES](https://github.com/IIT-EnergySystemModels/openTEPES) ⭐ 57 | 🐛 4 | 🌐 Python | 📅 2026-11-28 - Determines the investment plans of new facilities (generators, ESS and lines) for supplying the forecasted demand at minimum cost.
+* [openTEPES](https://github.com/IIT-EnergySystemModels/openTEPES) ⭐ 57 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - Determines the investment plans of new facilities (generators, ESS and lines) for supplying the forecasted demand at minimum cost.
 
 * [ETM Pro](https://github.com/quintel/etmodel) ⭐ 55 | 🐛 138 | 🌐 CoffeeScript | 📅 2026-11-25 - Professional interface of the Energy Transition model.
 
@@ -579,7 +579,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [FlexiGIS](https://github.com/FlexiGIS/FlexiGIS) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2024-01-15 - Extracts, filters and categorizes the geo-referenced urban energy infrastructure and allocates the required decentralized storage in urban settings.
 
-* [energyRt](https://github.com/optimal2050/energyRt) ⭐ 27 | 🐛 0 | 🌐 R | 📅 2026-11-25 - Making Energy Systems Modeling as simple as a linear regression in R.
+* [energyRt](https://github.com/optimal2050/energyRt) ⭐ 27 | 🐛 0 | 🌐 R | 📅 2026-11-29 - Making Energy Systems Modeling as simple as a linear regression in R.
 
 * [open-energy-modeling-benchmarks](https://github.com/jump-dev/open-energy-modeling-benchmarks) ⭐ 27 | 🐛 6 | 🌐 MATLAB | 📅 2025-07-21 - The purpose of this repository is to collate a collection of benchmarks related to open energy modeling in JuMP.
 
@@ -593,7 +593,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [xl2times](https://github.com/etsap-TIMES/xl2times) ⭐ 24 | 🐛 48 | 🌐 Python | 📅 2026-11-12 - An open source tool to convert TIMES models specified in Excel to a format ready for processing by GAMS.
 
-* [PyPSA-SPICE](https://github.com/agoenergy/pypsa-spice) ⭐ 24 | 🐛 15 | 🌐 Python | 📅 2026-11-26 - PyPSA-based Scenario Planning and Integrated Capacity Expansion Model Builder.
+* [PyPSA-SPICE](https://github.com/agoenergy/pypsa-spice) ⭐ 24 | 🐛 15 | 🌐 Python | 📅 2026-11-29 - PyPSA-based Scenario Planning and Integrated Capacity Expansion Model Builder.
 
 * [antaresViz](https://github.com/rte-antares-rpackage/antaresViz) ⭐ 23 | 🐛 2 | 🌐 R | 📅 2025-01-03 - Visualize the results of Antares, an Open Source power system simulator meant to be used by anybody placing value in quantifying the adequacy or the economic performance of interconnected energy systems, at short or remote time horizons.
 
@@ -672,7 +672,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools model and simulate energy markets to, for instance, optimize renewable energy portfolios; handle energy attribute certificates; and help interface with energy marketplaces.
 
 * [ASSUME](https://github.com/assume-framework/assume) ⭐ 129 | 🐛 58 | 🌐 Python | 📅 2026-11-27 - An open-source toolbox for agent-based simulations of European electricity markets, with a primary focus on the German market setup.
-* [EpexPredictor](https://github.com/b3nn0/EpexPredictor) ⭐ 112 | 🐛 4 | 🌐 Python | 📅 2026-11-22 - Predicts day-ahead electricity prices for various countries in Europe.
+* [EpexPredictor](https://github.com/b3nn0/EpexPredictor) ⭐ 112 | 🐛 4 | 🌐 Python | 📅 2026-11-29 - Predicts day-ahead electricity prices for various countries in Europe.
 * [origin](https://github.com/energywebfoundation/origin) ⭐ 109 | 🐛 72 | 🌐 TypeScript | 📅 2026-11-24 - A set of toolkits that together provide a system for issuance and management of Energy Attribute Certificates.
 * [POMATO](https://github.com/richard-weinhold/pomato) ⭐ 101 | 🐛 6 | 🌐 Python | 📅 2025-08-12 - An easy to use tool for the comprehensive analysis of the modern electricity market.
 * [Grid Singularity Energy Exchange](https://github.com/gridsingularity/gsy-e) ⭐ 91 | 🐛 11 | 🌐 Python | 📅 2026-11-03 - An interface to download and deploy interconnected, grid-aware energy marketplaces.
@@ -683,7 +683,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [JulES](https://github.com/NVE/JulES) ⭐ 27 | 🐛 1 | 🌐 Julia | 📅 2026-11-24 - A fundamental energy market simulation model for operational planning, that uses TuLiPa as building blocks.
 * [openCEM](https://github.com/openCEMorg/openCEM) ⭐ 19 | 🐛 3 | 🌐 Python | 📅 2023-07-06 - Capacity Expansion Model and Optimiser for the Australian National Energy Market.
 * [pommesdispatch](https://github.com/pommes-public/pommesdispatch) ⭐ 10 | 🐛 3 | 🌐 Python | 📅 2024-04-13 - A bottom-up fundamental power market model for the German electricity sector.
-* [Econobis](https://github.com/Ecodenl/econobis?tab=License-1-ov-file#readme) ⭐ 9 | 🐛 919 | 🌐 JavaScript | 📅 2026-11-27 - The CRM and administration system for energy cooperatives, municipalities and cooperatives.
+* [Econobis](https://github.com/Ecodenl/econobis?tab=License-1-ov-file#readme) ⭐ 9 | 🐛 919 | 🌐 JavaScript | 📅 2026-11-29 - The CRM and administration system for energy cooperatives, municipalities and cooperatives.
 * [odys](https://github.com/ramirocrc/odys) ⭐ 3 | 🐛 50 | 🌐 Python | 📅 2026-11-27 - Schedules a portfolio of generators, batteries, electric vehicles and loads across several electricity markets, maximizing expected profit over price scenarios, with day-ahead positions fixed before prices are known and an optional CVaR risk term.
 * [AMIRIS-Py](https://gitlab.com/dlr-ve/esy/amiris/amiris-py) - Python tools for the electricity market model AMIRIS.
 * [Shyft](https://gitlab.com/shyft-os/shyft) - A cross-platform framework built around high-performancetime-series storage and analysis, providing the computational foundation for hydrological forecasting and energy-market modelling.
@@ -695,11 +695,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help access, standardize, and clean energy data, and provide API endpoints for regional and national scales.
 
 * [entsoe-py](https://github.com/EnergieID/entsoe-py) ⭐ 752 | 🐛 12 | 🌐 Python | 📅 2026-11-24 - A Python client for the ENTSO-E API (European Network of Transmission System Operators for Electricity).
-* [The Public Utility Data Liberation Project](https://github.com/catalyst-cooperative/pudl) ⭐ 623 | 🐛 523 | 🌐 Python | 📅 2026-11-28 - Makes the US' energy data easier to access and use.
+* [The Public Utility Data Liberation Project](https://github.com/catalyst-cooperative/pudl) ⭐ 623 | 🐛 524 | 🌐 Python | 📅 2026-11-29 - Makes the US' energy data easier to access and use.
 * [gridstatus](https://github.com/gridstatus/gridstatus) ⭐ 457 | 🐛 43 | 🌐 Python | 📅 2026-11-25 - Provides standardized API to access energy data from the major Independent System Operators in the United States.
 * [energy-data](https://github.com/owid/energy-data) ⭐ 444 | 🐛 0 | 📅 2026-10-01 - Data on global energy consumption (primary energy, per capita, and growth rates), energy mix, electricity mix and other relevant metrics.
 * [Global Power Plant Database](https://github.com/wri/global-power-plant-database) ⭐ 382 | 🐛 26 | 🌐 HTML | 📅 2022-01-26 - A comprehensive, global and open source database of power plants.
-* [powerplantmatching](https://github.com/PyPSA/powerplantmatching) ⭐ 237 | 🐛 31 | 🌐 Python | 📅 2026-11-27 - A toolset for cleaning, standardizing and combining multiple power plant databases.
+* [powerplantmatching](https://github.com/PyPSA/powerplantmatching) ⭐ 237 | 🐛 32 | 🌐 Python | 📅 2026-11-27 - A toolset for cleaning, standardizing and combining multiple power plant databases.
 * [PowerGenome](https://github.com/PowerGenome/PowerGenome) ⭐ 236 | 🐛 95 | 🌐 Python | 📅 2026-11-24 - A tool to quickly and easily create inputs for power systems models.
 * [Global Renewables Watch](https://github.com/microsoft/global-renewables-watch) ⭐ 188 | 🐛 1 | 🌐 Python | 📅 2026-09-25 - A comprehensive global temporal dataset of commercial solar photovoltaic (PV) farms and onshore wind turbines, derived from high-resolution satellite imagery analyzed quarterly from the fourth quarter of 2017 to the second quarter of 2024.
 * [time series](https://github.com/Open-Power-System-Data/time_series) ⭐ 152 | 🐛 6 | 🌐 Python | 📅 2020-10-06 - Contains scripts that compile time series data of the European power system.
@@ -718,7 +718,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [conventional power plants](https://github.com/Open-Power-System-Data/conventional_power_plants) ⭐ 54 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2020-10-01 - Contains data on conventional power plants for Germany as well as other selected European countries. The data include individual power plants with their technical characteristics.
 * [EIA](https://github.com/ropensci/eia) ⭐ 52 | 🐛 0 | 🌐 R | 📅 2025-06-20 - An R package wrapping the US Energy Information Administration open data API.
 * [Annual Technology Baseline Calculators](https://github.com/NREL/ATB-calc) ⭐ 46 | 🐛 3 | 🌐 Python | 📅 2026-10-12 - To inform electric and transportation sector analysis in the United States, each year NREL provides a robust set of modeling input assumptions for energy technologies and a diverse set of potential electricity generation futures or modeling scenarios.
-* [PowerIO](https://github.com/eigenergy/powerio) ⭐ 39 | 🐛 57 | 🌐 Rust | 📅 2026-11-28 - Parses power system case files into a typed Network, converts between formats, and builds sparse matrices and graph representations for solver and analysis code.
+* [PowerIO](https://github.com/eigenergy/powerio) ⭐ 39 | 🐛 58 | 🌐 Rust | 📅 2026-11-29 - Parses power system case files into a typed Network, converts between formats, and builds sparse matrices and graph representations for solver and analysis code.
 * [eGRID](https://github.com/USEPA/egrid) ⭐ 34 | 🐛 7 | 🌐 R | 📅 2026-04-23 - A comprehensive source of data from EPA's Clean Air and Power Division (CAPD) on the environmental characteristics of almost all electric power generated in the United State.
 * [pyEIA](https://github.com/thomastu/pyEIA) ⭐ 31 | 🐛 5 | 🌐 Python | 📅 2025-11-06 - An Energy Information Administration API Python client for researchers who need data.
 * [ENERGYDATA.INFO](https://github.com/energy-data/energydata.info) ⭐ 29 | 🐛 6 | 🌐 CSS | 📅 2017-12-07 - An open data platform created by the World Bank, providing access to datasets and data analytics that are relevant to the energy sector.
@@ -729,6 +729,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [eiapy](https://github.com/systemcatch/eiapy) ⭐ 24 | 🐛 10 | 🌐 Python | 📅 2022-07-18 - A simple wrapper for the U.S. Energy Information Administration API.
 * [elexonpy](https://github.com/openclimatefix/Elexonpy) ⭐ 23 | 🐛 14 | 🌐 Python | 📅 2025-01-26 - A Python package that provides a convenient interface to the ELEXON API suite, which provides data published by the UK energy data provider as received.
 * [Open Data Access Tools](https://github.com/openEDI/open-data-access-tools) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2026-10-30 - Aims to improve and automate access to high-value energy datasets across the U.S. Department of Energy's programs, offices, and national laboratories, and help researchers and industry to accelerate analysis and advance innovation.
+* [InfDB](https://github.com/tum-ens/InfDB) ⭐ 15 | 🐛 3 | 🌐 Python | 📅 2026-11-19 - A modular, easy-to-configure open-source data and tool infrastructure for energy and infrastructure data that minimizes the effort required for data management in energy system research.
 * [EIAdata](https://github.com/Matt-Brigida/EIAdata) ⭐ 12 | 🐛 1 | 🌐 R | 📅 2023-09-08 - Provides programmatic access to the Energy Information Administration's API.
 * [GEEST](https://github.com/worldbank/GEEST) ⭐ 12 | 🐛 28 | 🌐 Python | 📅 2026-11-25 - Aims to propose a novel methodology and generate a geospatial open-source tool for mapping the enabling environments for women in a country that can inform new energy projects to support the advancement of women's economic empowerment in small island developing states while contributing to closing gender gaps in employment in the renewable energy sector.
 * [Rewiring America](https://github.com/rewiringamerica/api.rewiringamerica.org) ⭐ 11 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-16 - Contains structured data about home electrification incentives in the US, and an API server that calculates which incentives a user is eligible for.
@@ -764,11 +765,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Open Infrastructure Map](https://github.com/openinframap/openinframap) ⭐ 709 | 🐛 89 | 🌐 TypeScript | 📅 2026-11-24 - A view of the world's energy and water infrastructure mapped in the OpenStreetMap database.
 * [VeraGrid](https://github.com/SanPen/VeraGrid) ⭐ 645 | 🐛 14 | 🌐 Python | 📅 2026-11-25 - Aims to be a complete platform for power systems research and simulation.
 * [Grid2Op](https://github.com/Grid2op/grid2op) ⭐ 494 | 🐛 65 | 🌐 Python | 📅 2026-11-23 - A testbed platform to model sequential decision making in power systems.
-* [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl) ⭐ 488 | 🐛 93 | 🌐 Julia | 📅 2026-10-28 - Designed to enable computational evaluation of emerging power network formulations and algorithms in a common platform.
+* [PowerModels.jl](https://github.com/lanl-ansi/PowerModels.jl) ⭐ 488 | 🐛 94 | 🌐 Julia | 📅 2026-11-29 - Designed to enable computational evaluation of emerging power network formulations and algorithms in a common platform.
 * [Power Grid Lib](https://github.com/power-grid-lib/pglib-opf) ⭐ 434 | 🐛 16 | 🌐 MATLAB | 📅 2023-07-24 - This benchmark library is curated and maintained by the IEEE PES Task Force on Benchmarks for Validation of Emerging Power System Algorithms and is designed to evaluate a well established version of the AC Optimal Power Flow problem.
 * [RTS-GMLC](https://github.com/GridMod/RTS-GMLC) ⭐ 270 | 🐛 30 | 🌐 HTML | 📅 2025-10-23 - Reliability Test System of the Grid Modernization Lab Consortium.
 * [Power Grid Model](https://github.com/PowerGridModel/power-grid-model) ⭐ 262 | 🐛 123 | 🌐 C++ | 📅 2026-11-27 -  A library for steady-state distribution power system analysis distributed for Python and C.
-* [GElectrical](https://github.com/manuvarkey/GElectrical) ⭐ 203 | 🐛 7 | 🌐 Python | 📅 2026-11-28 - A free and opensource electrical system analysis software for LV/MV electrical distribution networks.
+* [GElectrical](https://github.com/manuvarkey/GElectrical) ⭐ 204 | 🐛 5 | 🌐 Python | 📅 2026-11-29 - A free and opensource electrical system analysis software for LV/MV electrical distribution networks.
 * [Egret](https://github.com/grid-parity-exchange/Egret) ⭐ 174 | 🐛 57 | 🌐 Python | 📅 2026-11-08 - A Python-based package for electrical grid optimization based on the Pyomo optimization modeling language.
 * [SimBench](https://github.com/e2nIEE/simbench) ⭐ 151 | 🐛 7 | 🌐 Python | 📅 2026-09-22 - The objective of the research project SimBench is the development of a benchmark dataset to support research in grid planning and operation.
 * [PowerDynamics.jl](https://github.com/JuliaEnergy/PowerDynamics.jl) ⭐ 141 | 🐛 14 | 🌐 Julia | 📅 2026-11-28 - Provides all the tools you need to create a dynamic power grid model and analyze it.
@@ -789,7 +790,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ERAD](https://github.com/NREL-Distribution-Suites/erad) ⭐ 27 | 🐛 1 | 🌐 Python | 📅 2026-11-04 - Graph based Python library for computing resilience metrics for power distribution systems.
 * [FlexPlan.jl](https://github.com/Electa-Git/FlexPlan.jl) ⭐ 26 | 🐛 2 | 🌐 Julia | 📅 2026-10-02 - An open-source Julia tool for transmission and distribution expansion planning considering storage and demand flexibility.
 * [HVDC-Wise lib](https://github.com/HVDC-WISE/HVDC-Wise_lib) ⭐ 23 | 🐛 6 | 🌐 MATLAB | 📅 2025-02-18 - Hosts a library of HVDC equipment models for model exchange, based on the IEC CIM/CGMES standard format.
-* [GridLAB-D](https://github.com/arras-energy/gridlabd) ⭐ 19 | 🐛 77 | 🌐 C++ | 📅 2026-11-24 - A simulation platform for future electricity distribution power systems.
+* [GridLAB-D](https://github.com/arras-energy/gridlabd) ⭐ 19 | 🐛 79 | 🌐 C++ | 📅 2026-11-29 - A simulation platform for future electricity distribution power systems.
 * [DISPATCHES](https://github.com/gmlc-dispatches/dispatches) ⭐ 17 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2024-09-12 - Developed and used to identify and optimize Integrated Energy Systems for operation within the bulk power system via energy market signals.
 * [OSMoGrid](https://github.com/ie3-institute/OSMoGrid) ⭐ 12 | 🐛 22 | 🌐 Scala | 📅 2026-11-24 - A java tool to generate life like electrical grid models based on publicly available data, mainly OpenStreetMap and a special focus on low voltage grids.
 * [EMMA](https://neon.energy/emma/) - A techno-economic model of the north-west European power market covering France, Benelux, Germany and Poland.
@@ -832,12 +833,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help predict future electricity demands and loads on short-term and long-term timescales.
 
-* [CityLearn](https://github.com/intelligent-environments-lab/CityLearn) ⭐ 663 | 🐛 13 | 🌐 Python | 📅 2026-11-28 - Official reinforcement learning environment for demand response and load shaping.
+* [CityLearn](https://github.com/intelligent-environments-lab/CityLearn) ⭐ 663 | 🐛 12 | 🌐 Python | 📅 2026-11-29 - Official reinforcement learning environment for demand response and load shaping.
 * [load\_forecasting](https://github.com/pyaf/load_forecasting) ⭐ 652 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-03-25 - Load forecasting on Delhi area electric power load using ARIMA, RNN, LSTM and GRU models.
 * [OpenSTEF](https://github.com/OpenSTEF/openstef) ⭐ 186 | 🐛 63 | 🌐 Python | 📅 2026-11-27 - A Python package which is used to make short term forecasts for the energy sector.
 * [Probabilistic Resource Adequacy Suite](https://github.com/NatLabRockies/PRAS) ⭐ 79 | 🐛 27 | 🌐 Julia | 📅 2026-11-16 - The Probabilistic Resource Adequacy Suite (PRAS) is a collection of tools for bulk power system resource adequacy analysis and capacity credit calculation.
 * [demandlib](https://github.com/oemof/demandlib) ⭐ 76 | 🐛 15 | 🌐 Python | 📅 2026-11-28 - With the demandlib you can create power and heat profiles for various sectors by scaling them to your desired demand.
-* [Electricity Demand Data](https://github.com/open-energy-transition/demandcast) ⭐ 48 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - A Python-based project focused on collecting, processing, and forecasting hourly electricity demand data.
+* [Electricity Demand Data](https://github.com/open-energy-transition/demandcast) ⭐ 48 | 🐛 3 | 🌐 Python | 📅 2026-11-29 - A Python-based project focused on collecting, processing, and forecasting hourly electricity demand data.
 * [disaggregator](https://github.com/DemandRegioTeam/disaggregator) ⭐ 38 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2024-08-05 - A set of tools for processing of spatial and temporal disaggregations of demands of electricity, heat and natural gas.
 * [tell](https://github.com/IMMM-SFA/tell) ⭐ 33 | 🐛 4 | 🌐 Python | 📅 2025-07-08 - An open-source Python package to model future hourly total electricity loads.
 * [dsgrid](https://github.com/dsgrid/dsgrid) ⭐ 33 | 🐛 72 | 🌐 Python | 📅 2026-11-20 - Enables the compilation of high-resolution load datasets suitable for forward-looking power system and other analyses.
@@ -852,9 +853,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help model, simulate, and optimize entire energy systems; predict future scenarios; and analyze transition pathways.
 
 * [PyPSA-Eur](https://github.com/PyPSA/pypsa-eur) ⭐ 646 | 🐛 182 | 🌐 Python | 📅 2026-11-28 - A Sector-Coupled Open Optimization Model of the European Transmission System.
-* [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth) ⭐ 388 | 🐛 356 | 🌐 Python | 📅 2026-11-27 - An Open Optimisation Model of the Earth Energy System.
+* [PyPSA-Earth](https://github.com/pypsa-meets-earth/pypsa-earth) ⭐ 389 | 🐛 358 | 🌐 Python | 📅 2026-11-27 - An Open Optimisation Model of the Earth Energy System.
 * [ReEDS](https://github.com/NREL/ReEDS-2.0) ⚠️ Archived - A capacity planning and dispatch model for the North American electricity system.
-* [pypsa-usa](https://github.com/PyPSA/pypsa-usa) ⭐ 154 | 🐛 97 | 🌐 Python | 📅 2026-11-27 - An open-source power systems model of the bulk transmission systems in the United States.
+* [pypsa-usa](https://github.com/PyPSA/pypsa-usa) ⭐ 154 | 🐛 100 | 🌐 Python | 📅 2026-11-27 - An open-source power systems model of the bulk transmission systems in the United States.
 * [PyPSA-GB](https://github.com/andrewlyden/PyPSA-GB) ⭐ 103 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - An open dataset and power dispatch model of the GB transmission network using country-specific data over historical years and for future energy scenarios.
 * [nempy](https://github.com/UNSW-CEEM/nempy) ⭐ 71 | 🐛 10 | 🌐 Python | 📅 2025-10-22 - Aims to enhance the Australian electricity industries modeling and analytical capabilities.
 * [PyPSA-DE](https://github.com/PyPSA/pypsa-de) ⭐ 54 | 🐛 34 | 🌐 Python | 📅 2026-11-27 - High resolution, sector-coupled model of the German Energy System.
@@ -917,19 +918,19 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools enable building energy planning, management, and control; improve building energy and heating systems performance; and help estimate load curves and usage for optimized home and building stock usage.
 
 * [EnergyPlus](https://github.com/NREL/EnergyPlus) ⭐ 1,635 | 🐛 876 | 🌐 C++ | 📅 2026-11-24 - A whole building energy simulation program that engineers, architects, and researchers use to model both energy consumption and water usage in buildings.
-* [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) ⭐ 1,584 | 🐛 68 | 🌐 Python | 📅 2026-11-26 - This custom component for Home Assistant will add crucial features to your climate-controlling Thermostatic Radiator Valves to save you the work of creating automations to make it smart.
-* [Versatile Thermostat](https://github.com/jmcollin78/versatile_thermostat) ⭐ 1,302 | 🐛 14 | 🌐 Python | 📅 2026-11-28 - A full featured Thermostat for Home Assistant: presets, window, motion, presence and overpowering management.
+* [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) ⭐ 1,587 | 🐛 70 | 🌐 Python | 📅 2026-11-26 - This custom component for Home Assistant will add crucial features to your climate-controlling Thermostatic Radiator Valves to save you the work of creating automations to make it smart.
+* [Versatile Thermostat](https://github.com/jmcollin78/versatile_thermostat) ⭐ 1,305 | 🐛 13 | 🌐 Python | 📅 2026-11-29 - A full featured Thermostat for Home Assistant: presets, window, motion, presence and overpowering management.
 * [NILM](https://github.com/nilmtk/nilmtk) ⭐ 963 | 🐛 130 | 🌐 Python | 📅 2026-07-20 - Non-Intrusive Load Monitoring is the process of estimating the energy consumed by individual appliances given just a whole-house power meter reading.
 * [MyEMS](https://github.com/MyEMS/myems) ⭐ 771 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - Suitable for collecting, analyzing, and reporting energy and carbon emissions such as electricity, water, gas, cooling, and heating in buildings.
 * [DSMR-reader](https://github.com/dsmrreader/dsmr-reader) ⭐ 496 | 🐛 7 | 🌐 Python | 📅 2026-11-24 - Used for reading the smart meter DSMR (Dutch Smart Meter Requirements) P1 port yourself at your home.
-* [tespy](https://github.com/oemof/tespy) ⭐ 441 | 🐛 64 | 🌐 Python | 📅 2026-11-28 - Provides a powerful simulation toolkit for thermal engineering plants such as power plants, district heating systems or heat pumps.
+* [tespy](https://github.com/oemof/tespy) ⭐ 441 | 🐛 70 | 🌐 Python | 📅 2026-11-29 - Provides a powerful simulation toolkit for thermal engineering plants such as power plants, district heating systems or heat pumps.
 * [Brick](https://github.com/BrickSchema/Brick) ⭐ 413 | 🐛 103 | 🌐 Python | 📅 2026-11-24 - An open-source effort to standardize semantic descriptions of the physical, logical and virtual assets in buildings and the relationships between them.
 * [Modelica Buildings library](https://github.com/lbl-srg/modelica-buildings) ⭐ 368 | 🐛 212 | 🌐 Modelica | 📅 2026-11-27 - A free and open source library with dynamic simulation models for building energy and control systems.
 * [The Building Data Genome 2 Data-Set](https://github.com/buds-lab/building-data-genome-project-2) ⭐ 336 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2023-10-14 - Whole building non-residential hourly energy meter data from the Great Energy Predictor III competition.
 * [City Energy Analyst](https://github.com/architecture-building-systems/CityEnergyAnalyst) ⭐ 289 | 🐛 136 | 🌐 Python | 📅 2026-11-19 - Helps you to analyze the effects of building retrofits, land-use planning, district heating and cooling and renewable energy on the future costs, emissions and energy consumption of neighborhoods and districts.
 * [ModBus Measurement Daemon](https://github.com/volkszaehler/mbmd) ⭐ 281 | 🐛 19 | 🌐 Go | 📅 2026-11-09 - A daemon for collecting measurement data from smart meters and grid inverters over modbus.
+* [pythermalcomfort](https://github.com/CenterForTheBuiltEnvironment/pythermalcomfort) ⭐ 242 | 🐛 89 | 🌐 Python | 📅 2026-11-25 - Package to calculate several thermal comfort indices (e.g. PMV, PPD, SET, adaptive) and convert physical variables.
 * [Sinergym](https://github.com/ugr-sail/sinergym) ⭐ 242 | 🐛 3 | 🌐 Python | 📅 2026-11-17 - Gym environment for building simulation and control using reinforcement learning.
-* [pythermalcomfort](https://github.com/CenterForTheBuiltEnvironment/pythermalcomfort) ⭐ 241 | 🐛 89 | 🌐 Python | 📅 2026-11-25 - Package to calculate several thermal comfort indices (e.g. PMV, PPD, SET, adaptive) and convert physical variables.
 * [volkszaehler.org](https://github.com/volkszaehler/volkszaehler.org) ⭐ 235 | 🐛 35 | 🌐 PHP | 📅 2026-11-22 - A free smart meter implementation with focus on data privacy.
 * [AixLib](https://github.com/RWTH-EBC/AixLib) ⭐ 224 | 🐛 74 | 🌐 Modelica | 📅 2026-11-10 - A Modelica model library for building performance simulations.
 * [BOxCrete](https://github.com/facebookresearch/SustainableConcrete) ⭐ 215 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2026-11-16 - An open-source Bayesian optimization framework for probabilistic strength curve prediction and sustainable mix design of concrete.
@@ -957,11 +958,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [scout](https://github.com/trynthink/scout) ⭐ 69 | 🐛 117 | 🌐 Jupyter Notebook | 📅 2026-11-24 - A tool for estimating the future energy use, carbon emissions, and capital and operating cost impacts of energy efficiency and demand flexibility technologies in the U.S. residential and commercial building sectors.
 * [LoadProfileGenerator](https://github.com/FZJ-IEK3-VSA/LoadProfileGenerator) ⭐ 68 | 🐛 4 | 🌐 C# | 📅 2026-11-17 - A program for generating load curves for residential consumers. Agent-based and extremely detailed.
 * [pyBuildingEnergy](https://github.com/EURAC-EEBgroup/pyBuildingEnergy) ⭐ 61 | 🐛 3 | 🌐 HTML | 📅 2026-11-27 - Provides an assessment of building performance through a methodology that must take into account various aspects such as the thermal characteristics of the building, the use of renewable energy sources, building automation and control systems.
-* [ComStock](https://github.com/NREL/ComStock) ⭐ 53 | 🐛 76 | 🌐 Ruby | 📅 2026-11-27 - National scale modeling of the U.S. commercial building stock supported by U.S. DOE, LADWP, and others and maintained by NREL.
+* [ComStock](https://github.com/NREL/ComStock) ⭐ 53 | 🐛 76 | 🌐 Ruby | 📅 2026-11-29 - National scale modeling of the U.S. commercial building stock supported by U.S. DOE, LADWP, and others and maintained by NREL.
 * [BuildSysPro](https://github.com/EDF-Lab/BuildSysPro) ⭐ 49 | 🐛 3 | 🌐 Modelica | 📅 2025-01-16 - EDF's Modelica library for buildings, districts and energy systems modeling.
 * [BETTER](https://github.com/LBNL-JCI-ICF/better) ⭐ 49 | 🐛 9 | 🌐 Python | 📅 2025-12-19 - Building Efficiency Targeting Tool for Energy Retrofits.
 * [DHNx](https://github.com/oemof/DHNx) ⭐ 46 | 🐛 37 | 🌐 Python | 📅 2026-11-25 - This package provides an open toolbox for district heating and cooling network optimization and simulation models.
-* [HiSim](https://github.com/FZJ-IEK3-VSA/HiSim) ⭐ 46 | 🐛 94 | 🌐 Python | 📅 2026-11-28 - Simulation and analysis of household scenarios using modern components as alternative to fossil fuel based ones.
+* [HiSim](https://github.com/FZJ-IEK3-VSA/HiSim) ⭐ 46 | 🐛 93 | 🌐 Python | 📅 2026-11-29 - Simulation and analysis of household scenarios using modern components as alternative to fossil fuel based ones.
 * [EUReCA](https://github.com/BETALAB-team/EUReCA) ⭐ 42 | 🐛 2 | 🌐 Python | 📅 2026-11-18 - Provides an efficient and reliable Urban Building Energy Modeling platform, entirely developed in Python, aiming at simulating and predicting cities and urban areas energy consumption.
 * [BEMServer](https://github.com/HIT2GAP-EU-PROJECT/bemserver) ⚠️ Archived - An open source Python server to deploy energy management solutions for buildings.
 * [CarboLifeCalc](https://github.com/DavidVeld/CarboLifeCalc) ⭐ 40 | 🐛 0 | 🌐 C# | 📅 2026-11-09 - An embodied carbon calculator for the built environment.
@@ -977,8 +978,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [nmecr](https://github.com/kW-Labs/nmecr) ⭐ 26 | 🐛 2 | 🌐 HTML | 📅 2026-06-04 - Builds upon the energy efficiency community's past efforts to model complex and nuanced building energy use profiles.
 * [tsib](https://github.com/FZJ-IEK3-VSA/tsib) ⭐ 22 | 🐛 1 | 🌐 Python | 📅 2023-03-22 - A Python package that builds up on different databases and models for creating consistent demand and production time series of residential buildings.
 * [HPWHsim](https://github.com/bigladder/HPWHsim) ⭐ 21 | 🐛 21 | 🌐 C++ | 📅 2026-11-22 - An open source simulation model for Heat Pump Water Heaters (HPWH).
+* [SAM](https://github.com/HoareLea/SAM) ⭐ 20 | 🐛 73 | 🌐 C# | 📅 2026-10-06 - An open-source software designed to help engineers create analytical models of energy-efficient buildings.
 * [NYCBuildingEnergyUse](https://github.com/mdh266/NYCBuildingEnergyUse) ⭐ 19 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-09-01 - Predict the emission of greenhouse gases from buildings by looking at their age, and water consumption as well as other energy consumption metrics.
-* [SAM](https://github.com/HoareLea/SAM) ⭐ 19 | 🐛 73 | 🌐 C# | 📅 2026-10-06 - An open-source software designed to help engineers create analytical models of energy-efficient buildings.
 * [PointER](https://github.com/kdmayer/PointER) ⭐ 16 | 🐛 0 | 🌐 Python | 📅 2023-10-06 - A LiDAR-Derived Point Cloud Dataset of One Million English Buildings Linked to Energy Characteristics.
 * [ebcpy](https://github.com/RWTH-EBC/ebcpy) ⭐ 13 | 🐛 8 | 🌐 Python | 📅 2026-05-29 - Provides generic functions and classes commonly used for the analysis and optimization of energy systems, buildings and indoor climate.
 * [URBANopt CLI](https://github.com/urbanopt/urbanopt-cli) ⭐ 12 | 🐛 23 | 🌐 Ruby | 📅 2026-10-01 - An EnergyPlus- and OpenStudio-based simulation platform for district, campus, and neighborhood-scale energy modeling, including thermal and electrical analysis.
@@ -1001,8 +1002,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate and optimize fleet operations; facilitate access and use of ride- and vehicle-sharing; predict human mobility; and provide datasets, firmware, and models of electrical charging.
 
-* [A/B Street](https://github.com/a-b-street/abstreet) ⭐ 8,201 | 🐛 235 | 🌐 Rust | 📅 2025-09-10 - A traffic simulation game exploring how small changes to roads affect cyclists, transit users, pedestrians, and drivers.
-* [EVCC](https://github.com/evcc-io/evcc) ⭐ 7,664 | 🐛 215 | 🌐 Go | 📅 2026-11-28 - An extensible EV Charge Controller with PV integration implemented in Go.
+* [A/B Street](https://github.com/a-b-street/abstreet) ⭐ 8,203 | 🐛 235 | 🌐 Rust | 📅 2025-09-10 - A traffic simulation game exploring how small changes to roads affect cyclists, transit users, pedestrians, and drivers.
+* [EVCC](https://github.com/evcc-io/evcc) ⭐ 7,666 | 🐛 239 | 🌐 Go | 📅 2026-11-29 - An extensible EV Charge Controller with PV integration implemented in Go.
 * [Transportr](https://github.com/grote/Transportr) ⭐ 1,174 | 🐛 114 | 🌐 Kotlin | 📅 2026-10-30 - The public transport companion that respects your privacy and your freedom.
 * [SteVe](https://github.com/steve-community/steve) ⭐ 1,154 | 🐛 99 | 🌐 Java | 📅 2026-11-28 - Provides basic functions for the administration of charge points, user data and RFID cards for user authentication and was tested successfully in operation.
 * [ocpp](https://github.com/mobilityhouse/ocpp) ⭐ 1,053 | 🐛 19 | 🌐 Python | 📅 2026-11-28 - Python implementation of the Open Charge Point Protocol.
@@ -1018,17 +1019,17 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Public Transport Enabler](https://github.com/schildbach/public-transport-enabler) ⭐ 456 | 🐛 229 | 🌐 Java | 📅 2026-11-23 - Unleash public transport data in your Java project.
 * [stplanr](https://github.com/ropensci/stplanr) ⭐ 443 | 🐛 25 | 🌐 R | 📅 2025-04-28 - A package for sustainable transport planning with R.
 * [Gym Electric Motor](https://github.com/upb-lea/gym-electric-motor) ⭐ 439 | 🐛 35 | 🌐 Python | 📅 2025-12-19 - An OpenAI Gym Environment for Electric Motors.
-* [Bike Index](https://github.com/bikeindex/bike_index) ⭐ 308 | 🐛 46 | 🌐 Ruby | 📅 2026-11-28 - Bike registration that works: online, powerful, free.
-* [EVerest](https://github.com/EVerest/everest) ⭐ 302 | 🐛 285 | 🌐 C++ | 📅 2026-11-28 - An open source software stack for EV charging infrastructure from firmware to cloud: OCPP, ISO 15118, SunSpec, Modbus, energy management and load balancing and an entire flexible middle-ware framework based on MQTT. Part of the Linux Foundation Energy ecosystem.
+* [Bike Index](https://github.com/bikeindex/bike_index) ⭐ 308 | 🐛 43 | 🌐 Ruby | 📅 2026-11-29 - Bike registration that works: online, powerful, free.
+* [EVerest](https://github.com/EVerest/everest) ⭐ 302 | 🐛 285 | 🌐 C++ | 📅 2026-11-29 - An open source software stack for EV charging infrastructure from firmware to cloud: OCPP, ISO 15118, SunSpec, Modbus, energy management and load balancing and an entire flexible middle-ware framework based on MQTT. Part of the Linux Foundation Energy ecosystem.
 * [CyclOSM](https://github.com/cyclosm/cyclosm-cartocss-style) ⭐ 285 | 🐛 89 | 🌐 CartoCSS | 📅 2026-11-07 - A CartoCSS map style designed with cycling in mind.
 * [EVMap](https://github.com/ev-map/EVMap) ⭐ 285 | 🐛 52 | 🌐 Kotlin | 📅 2026-11-17 - Android app to access the goingelectric.de electric vehicle charging station directory.
 * [RISE-V2G](https://github.com/SwitchEV/RISE-V2G) ⭐ 260 | 🐛 22 | 🌐 Java | 📅 2025-12-19 - The only fully-featured reference implementation of the Vehicle-2-Grid communication interface ISO 15118.
-* [icare](https://github.com/diowa/icare) ⭐ 253 | 🐛 36 | 🌐 Ruby | 📅 2025-11-25 - An open source carpooling platform used as a basis for our commercial product Company Carpool.
+* [icare](https://github.com/diowa/icare) ⭐ 252 | 🐛 36 | 🌐 Ruby | 📅 2025-11-25 - An open source carpooling platform used as a basis for our commercial product Company Carpool.
 * [NoiseModelling](https://github.com/Universite-Gustave-Eiffel/NoiseModelling) ⭐ 247 | 🐛 127 | 🌐 Java | 📅 2026-11-25 - A free and open source model to compute noise maps.
 * [EVNotify](https://github.com/EVNotify/EVNotify) ⭐ 233 | 🐛 84 | 🌐 Vue | 📅 2026-11-27 - Allows you to monitor your electric vehicle and lets you notify when the specified preset state of charge has been achieved.
 * [Complete\_Street\_Rule](https://github.com/d-wasserman/Complete_Street_Rule) ⭐ 218 | 🐛 2 | 🌐 Python | 📅 2026-11-12 - An ArcGIS CityEngine scenario oriented design tool intended to enable users to quickly create procedural generated multimodal streets.
-* [OpenEVSE](https://github.com/OpenEVSE/open_evse) ⭐ 205 | 🐛 8 | 🌐 C | 📅 2026-11-24 - Firmware for OpenEVSE: Open Source Hardware J1772 Electric Vehicle Supply Equipment.
-* [goat](https://github.com/plan4better/goat) ⭐ 183 | 🐛 8 | 🌐 Python | 📅 2026-11-28 - A tool capable of modeling walking and cycling accessibility.
+* [OpenEVSE](https://github.com/OpenEVSE/open_evse) ⭐ 206 | 🐛 8 | 🌐 C | 📅 2026-11-24 - Firmware for OpenEVSE: Open Source Hardware J1772 Electric Vehicle Supply Equipment.
+* [goat](https://github.com/plan4better/goat) ⭐ 183 | 🐛 8 | 🌐 Python | 📅 2026-11-29 - A tool capable of modeling walking and cycling accessibility.
 * [DeepMove](https://github.com/vonfeng/DeepMove) ⭐ 156 | 🐛 6 | 🌐 Python | 📅 2025-01-23 - Predicting Human Mobility with Attentional Recurrent Networks.
 * [Open Charge Map](https://github.com/openchargemap/ocm-system) ⭐ 154 | 🐛 49 | 🌐 C# | 📅 2026-11-06 - The global public registry of electric vehicle charging locations.
 * [BEAM](https://github.com/LBNL-UCB-STI/beam) ⭐ 148 | 🐛 148 | 🌐 Jupyter Notebook | 📅 2026-11-27 - The Framework for Modeling Behavior, Energy, Autonomy, and Mobility in Transportation Systems.
@@ -1052,7 +1053,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [CO2MPAS-TA](https://github.com/JRCSTU/CO2MPAS-TA) ⭐ 27 | 🐛 32 | 🌐 Python | 📅 2023-11-15 - CO2MPAS is backward-looking longitudinal-dynamics CO2 and fuel-consumption simulator for light-duty vehicles.
 * [PCT](https://github.com/ITSLeeds/pct/) ⭐ 21 | 🐛 3 | 🌐 TeX | 📅 2025-03-04 - The goal is to increase the accessibility and reproducibility of the data produced by the Propensity to Cycle Tool (PCT).
 * [MaaS Global](https://github.com/maasglobal/maas-schemas) ⭐ 18 | 🐛 17 | 🌐 TypeScript | 📅 2025-01-22 - Mobility as a Service API - data model, tests and validation.
-* [ChargyDesktopApp](https://github.com/OpenChargingCloud/ChargyDesktopApp) ⭐ 11 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-27 - Chargy is a transparency software for secure and transparent e-mobility charging processes, as defined by the German 'Eichrecht'.
+* [ChargyDesktopApp](https://github.com/OpenChargingCloud/ChargyDesktopApp) ⭐ 11 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-29 - Chargy is a transparency software for secure and transparent e-mobility charging processes, as defined by the German 'Eichrecht'.
 * [WWCP\_Core](https://github.com/OpenChargingCloud/WWCP_Core) ⭐ 7 | 🐛 4 | 🌐 C# | 📅 2026-11-28 - The World Wide Charging Protocol Suite is a collection of protocols in order to connect market actors in the field of e-mobility solutions via scalable and secure Internet protocols.
 * [BikeshareClient](https://github.com/andmos/BikeshareClient) ⭐ 7 | 🐛 9 | 🌐 C# | 📅 2024-01-08 - Dotnet library for integrating with GBFS bikeshare systems.
 * [quetzal\_germany](https://github.com/marlinarnz/quetzal_germany) ⭐ 5 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-07-23 - A four step transport model for Germany using the quetzal transport modeling suite.
@@ -1064,14 +1065,14 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 <!--lint ignore awesome-spell-check-->
 
-* [OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) ⭐ 2,786 | 🐛 173 | 🌐 Java | 📅 2026-11-27 - An open source multi-modal trip planner, focusing on travel by scheduled public transportation in combination with bicycling, walking, and mobility services including bike share and ride hailing.
-* [nammayatri](https://github.com/nammayatri/nammayatri) ⭐ 2,585 | 🐛 1,413 | 🌐 Haskell | 📅 2026-11-28 - A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.
-* [ha-evcc](https://github.com/marq24/ha-evcc) ⭐ 751 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - Home Assistant integration for evcc optimized charging of electric vehicles, connecting your EV charger with your PV system.
-* [3Dstreet](https://github.com/3DStreet/3dstreet) ⭐ 367 | 🐛 242 | 🌐 JavaScript | 📅 2026-11-26 - Creates 3D visualizations of your 2D Streetmix.net streets.
+* [OpenTripPlanner](https://github.com/opentripplanner/OpenTripPlanner) ⭐ 2,788 | 🐛 177 | 🌐 Java | 📅 2026-11-27 - An open source multi-modal trip planner, focusing on travel by scheduled public transportation in combination with bicycling, walking, and mobility services including bike share and ride hailing.
+* [nammayatri](https://github.com/nammayatri/nammayatri) ⭐ 2,586 | 🐛 1,414 | 🌐 Haskell | 📅 2026-11-29 - A Direct-to-Driver open mobility platform powering the next-generation of mobility applications in India.
+* [ha-evcc](https://github.com/marq24/ha-evcc) ⭐ 760 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - Home Assistant integration for evcc optimized charging of electric vehicles, connecting your EV charger with your PV system.
+* [3Dstreet](https://github.com/3DStreet/3dstreet) ⭐ 367 | 🐛 244 | 🌐 JavaScript | 📅 2026-11-29 - Creates 3D visualizations of your 2D Streetmix.net streets.
 * [motulator](https://github.com/aalto-electric-drives/motulator) ⭐ 272 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - Simulation models for an induction motor, a synchronous reluctance motor, and a permanent-magnet synchronous motor.
 * [EV2Gym](https://github.com/StavrosOrf/EV2Gym) ⭐ 251 | 🐛 5 | 🌐 Python | 📅 2026-09-15 - A V2G Simulation Environment for large scale EV charging optimization.
-* [Transitland](https://github.com/transitland/transitland-atlas) ⭐ 200 | 🐛 49 | 🌐 Python | 📅 2026-11-28 -  An open data platform that collects GTFS, GTFS Realtime, and other open data feeds from transit providers around the world.
-* [lowtrip](https://github.com/XavB64/lowtrip) ⭐ 74 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-24 - A web app to compute travel CO2eq for different means of transport worldwide.
+* [Transitland](https://github.com/transitland/transitland-atlas) ⭐ 200 | 🐛 49 | 🌐 Python | 📅 2026-11-29 -  An open data platform that collects GTFS, GTFS Realtime, and other open data feeds from transit providers around the world.
+* [lowtrip](https://github.com/XavB64/lowtrip) ⭐ 74 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-24 - A web app to compute travel CO2eq for different means of transport worldwide.
 * [accessibility](https://github.com/ipeaGIT/accessibility) ⭐ 72 | 🐛 6 | 🌐 R | 📅 2026-11-09 - Given a pre-computed travel cost matrix and a land use dataset (containing the location of jobs, healthcare and population, for example), the package allows one to calculate accessibility levels and accessibility poverty and inequality.
 * [Mobility](https://github.com/mobility-team/mobility) ⭐ 33 | 🐛 86 | 🌐 Python | 📅 2026-11-26 - An open-source solution to compute the carbon emissions due to the mobility of a local population.
 * [SpiceEV](https://github.com/rl-institut/spice_ev) ⭐ 32 | 🐛 23 | 🌐 Python | 📅 2026-11-25 - Simulation Program for Individual Charging Events of Electric Vehicles.
@@ -1098,7 +1099,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate and optimize the energy efficiency of current and alternative industrial processes, and facilitate fuel switching scenarios.
 
-* [OpenModelica](https://github.com/OpenModelica/OpenModelica) ⭐ 1,505 | 🐛 1,472 | 🌐 Modelica | 📅 2026-11-28 - An open source Modelica-based modeling and simulation environment intended for industrial and academic usage.
+* [OpenModelica](https://github.com/OpenModelica/OpenModelica) ⭐ 1,506 | 🐛 1,479 | 🌐 Modelica | 📅 2026-11-29 - An open source Modelica-based modeling and simulation environment intended for industrial and academic usage.
 * [CalTRACK](https://github.com/opendsm/caltrack) ⭐ 59 | 🐛 2 | 🌐 Dockerfile | 📅 2026-11-12 - Methods are developed in an open and transparent stakeholder process that uses empirical testing to define replicable methods for calculating normalized metered energy consumption using either monthly or interval data from an existing conditions baseline.
 * [btp-ai-sustainability-bootcamp](https://github.com/SAP-samples/btp-ai-sustainability-bootcamp) ⚠️ Archived - Showcasing SAP partners how to add Intelligence and Sustainability into your industry cloud solutions on SAP Business Technology Platform.
 * [AMO-Tools-Desktop](https://github.com/ORNL-AMO/AMO-Tools-Desktop) ⭐ 53 | 🐛 437 | 🌐 TypeScript | 📅 2026-11-25 -  An energy efficiency calculation application for use with industrial equipment such as pumps, furnaces, fans, and motors, as well as for industrial systems such as steam.
@@ -1112,8 +1113,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help estimate and monitor the energy and water consumption and carbon emissions of software and digital infrastructure; optimize where and when to run computing jobs to minimize energy usage and carbon intensity; and facilitate more sustainable developer and operations workflows on local and cloud platforms.
 
 * [Scaphandre](https://github.com/hubblo-org/scaphandre) ⭐ 2,018 | 🐛 103 | 🌐 Rust | 📅 2026-07-19 - An open source software agent to track energy consumption of ICT services from the servers.
-* [CodeCarbon](https://github.com/mlco2/codecarbon) ⭐ 1,956 | 🐛 137 | 🌐 Python | 📅 2026-11-22 - Track emissions from Compute and recommend ways to reduce their impact on the environment.
-* [Kepler](https://github.com/sustainable-computing-io/kepler) ⭐ 1,607 | 🐛 79 | 🌐 Go | 📅 2026-11-27 - Uses eBPF to probe energy related system stats and exports as Prometheus metrics.
+* [CodeCarbon](https://github.com/mlco2/codecarbon) ⭐ 1,956 | 🐛 138 | 🌐 Python | 📅 2026-11-22 - Track emissions from Compute and recommend ways to reduce their impact on the environment.
+* [Kepler](https://github.com/sustainable-computing-io/kepler) ⭐ 1,607 | 🐛 80 | 🌐 Go | 📅 2026-11-27 - Uses eBPF to probe energy related system stats and exports as Prometheus metrics.
 * [kube-green](https://github.com/kube-green/kube-green) ⭐ 1,390 | 🐛 59 | 🌐 Go | 📅 2026-09-02 - A Kubernetes operator to reduce CO2 footprint of your clusters.
 * [Cloud Carbon Footprint](https://github.com/cloud-carbon-footprint/cloud-carbon-footprint) ⭐ 1,053 | 🐛 207 | 🌐 TypeScript | 📅 2026-04-23 - A tool to estimate energy use (kilowatt-hours) and carbon emissions (metric tons CO2e) from public cloud usage.
 * [Energy-Languages](https://github.com/greensoftwarelab/Energy-Languages) ⭐ 714 | 🐛 12 | 🌐 C | 📅 2023-10-12 - The complete set of tools for energy consumption analysis of programming languages, using Computer Language Benchmark Game.
@@ -1129,7 +1130,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Eco2AI](https://github.com/sb-ai-lab/Eco2AI) ⭐ 282 | 🐛 2 | 🌐 Python | 📅 2026-11-03 - A Python library which accumulates statistics about power consumption and CO2 emission during running code.
 * [Power Monitor](https://github.com/SAP/power-monitoring-tool-for-macos) ⭐ 281 | 🐛 0 | 🌐 Objective-C | 📅 2026-11-20 - An application that measures and reports the power consumption of a Mac, giving you real-time insight into your device's energy consumption and carbon footprint based on your location.
 * [impact](https://github.com/mlco2/impact/) ⭐ 273 | 🐛 12 | 🌐 HTML | 📅 2026-11-27 - Compute your ML model's emissions with our calculator and add the results to your paper with our generated LaTeX template.
-* [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) ⭐ 260 | 🐛 58 | 🌐 Python | 📅 2026-11-28 - An open source suite to measure, display and compare software energy and CO2 consumption for containerized software. External power meters as well as RAPL and also ML-estimation models are supported.
+* [Green Metrics Tool](https://github.com/green-coding-solutions/green-metrics-tool) ⭐ 260 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - An open source suite to measure, display and compare software energy and CO2 consumption for containerized software. External power meters as well as RAPL and also ML-estimation models are supported.
 * [claude-carbon](https://github.com/gwittebolle/claude-carbon) ⭐ 256 | 🐛 2 | 🌐 Shell | 📅 2026-11-23 - Tracks the carbon footprint of Claude Code agent sessions with a live CO2 status line, per-model reports and shareable report cards.
 * [PowerAPI](https://github.com/powerapi-ng/powerapi) ⭐ 255 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - A middleware toolkit for building software-defined power meters.
 * [The Low Impact Website](https://github.com/Organic-Basics/ob-low-impact-website) ⭐ 227 | 🐛 17 | 🌐 Vue | 📅 2023-01-26 - Reduces data transfer by up to 70% in comparison to our regular website.
@@ -1188,13 +1189,13 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help simulate, predict, and optimize for agricultural demand and yield; enable access to food and agriculture databases; encourage sustainable eating; and facilitate efficient and resilient farm management and planning.
 
 * [OpenFarm](https://github.com/openfarmcc/OpenFarm) ⚠️ Archived - A free and open database and web application for farming and gardening knowledge.
-* [openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,305 | 🐛 639 | 🌐 Ruby | 📅 2026-11-27 - An online marketplace for local food. It enables a network of independent online food stores that connects farmers and food hubs with individuals and local businesses.
-* [openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) ⭐ 1,220 | 🐛 1,929 | 🌐 HTML | 📅 2026-11-28 - Open Food Facts is a collaborative, free and open database of food products from around the world.
+* [openfoodnetwork](https://github.com/openfoodfoundation/openfoodnetwork) ⭐ 1,307 | 🐛 639 | 🌐 Ruby | 📅 2026-11-27 - An online marketplace for local food. It enables a network of independent online food stores that connects farmers and food hubs with individuals and local businesses.
+* [openfoodfacts-server](https://github.com/openfoodfacts/openfoodfacts-server) ⭐ 1,219 | 🐛 1,939 | 🌐 HTML | 📅 2026-11-29 - Open Food Facts is a collaborative, free and open database of food products from around the world.
 * [Farmbot](https://github.com/FarmBot/Farmbot-Web-App) ⭐ 981 | 🐛 40 | 🌐 TypeScript | 📅 2026-11-25 - Humanity's open-source CNC farming machine.
 * [FarmVibes.AI](https://github.com/microsoft/farmvibes-ai) ⭐ 916 | 🐛 34 | 🌐 Jupyter Notebook | 📅 2026-11-03 - Can develop rich geospatial insights for agriculture and sustainability.
 * [Trefle](https://github.com/treflehq/trefle-api) ⭐ 590 | 🐛 58 | 🌐 Ruby | 📅 2026-11-10 - A botanical JSON REST API for plants species, allowing you to search and query over all the registered species, and build the next gardening apps and farming robots.
 * [Is-Vegan](https://github.com/hmontazeri/is-vegan) ⭐ 491 | 🐛 9 | 🌐 TypeScript | 📅 2025-11-18 - Helps you to find out which food ingredients are vegan / non-vegan.
-* [Growstuff](https://github.com/Growstuff/growstuff) ⭐ 477 | 🐛 244 | 🌐 Ruby | 📅 2026-11-27 - Open source and open data platform that can predict when your plantings will be ready to harvest.
+* [Growstuff](https://github.com/Growstuff/growstuff) ⭐ 477 | 🐛 245 | 🌐 Ruby | 📅 2026-11-29 - Open source and open data platform that can predict when your plantings will be ready to harvest.
 * [Karrot](https://github.com/karrot-dev/karrot-frontend) ⚠️ Archived - Web application for organization of foodsaving groups worldwide.
 * [PCSE](https://github.com/ajwdewit/pcse) ⭐ 298 | 🐛 0 | 🌐 Python | 📅 2026-11-19 - A framework developed for implementing crop simulation models developed in Wageningen.
 * [HappyPlants](https://github.com/morkro/happy-plants) ⭐ 296 | 🐛 56 | 🌐 Vue | 📅 2026-02-15 - Creating your own plant database in a visual way.
@@ -1204,7 +1205,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [DSSAT Cropping System Model](https://github.com/DSSAT/dssat-csm-os) ⭐ 240 | 🐛 62 | 🌐 Fortran | 📅 2026-10-03 - Has been used for many applications ranging from on-farm and precision management to regional assessments of the impact of climate variability and climate change.
 * [BreizhCrops](https://github.com/dl4sits/BreizhCrops) ⭐ 226 | 🐛 16 | 🌐 Jupyter Notebook | 📅 2022-05-11 - A Satellite Time Series Dataset for Crop Type Identification.
 * [EuroCrops](https://github.com/maja601/EuroCrops) ⭐ 226 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-03-11 - A dataset collection combining all publicly available self-declared crop reporting datasets from countries of the European Union.
-* [ApsimX](https://github.com/APSIMInitiative/ApsimX) ⭐ 221 | 🐛 551 | 🌐 Jupyter Notebook | 📅 2026-11-27 - An agricultural modeling framework used extensively worldwide.
+* [ApsimX](https://github.com/APSIMInitiative/ApsimX) ⭐ 221 | 🐛 552 | 🌐 Jupyter Notebook | 📅 2026-11-27 - An agricultural modeling framework used extensively worldwide.
 * [PyETo](https://github.com/woodcrafty/PyETo) ⭐ 179 | 🐛 5 | 🌐 Python | 📅 2022-08-31 - A Python library for calculating reference crop evapotranspiration, sometimes referred to as potential evapotranspiration.
 * [AquaCrop](https://github.com/aquacropos/aquacrop) ⭐ 173 | 🐛 31 | 🌐 Python | 📅 2026-11-16 - A free open-source tool for assessing climate and water impacts on agriculture.
 * [Grimgrains](https://github.com/hundredrabbits/Grimgrains) ⭐ 173 | 🐛 3 | 🌐 HTML | 📅 2026-10-30 - A Plant-based cooking website.
@@ -1241,7 +1242,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 <!--lint ignore awesome-spell-check-->
 
 * [The Farmer Journal](https://github.com/usetania/tania-core) ⭐ 827 | 🐛 37 | 🌐 Go | 📅 2026-03-03 - A farm management software for the hobbyist and smallholder farmer.
-* [AgIsoStack-plus-plus](https://github.com/Open-Agriculture/AgIsoStack-plus-plus) ⭐ 415 | 🐛 81 | 🌐 C++ | 📅 2026-11-26 - ISO-11783 stack for smart agricultural machinery communication.
+* [AgIsoStack-plus-plus](https://github.com/Open-Agriculture/AgIsoStack-plus-plus) ⭐ 415 | 🐛 82 | 🌐 C++ | 📅 2026-11-26 - ISO-11783 stack for smart agricultural machinery communication.
 * [AgML](https://github.com/Project-AgML/AgML) ⭐ 356 | 🐛 14 | 🌐 Python | 📅 2026-11-24 - Provides access to public agricultural datasets for common agricultural deep learning tasks, with standard benchmarks and pretrained models, as well the ability to generate synthetic data and annotations.
 * [Food Expiration Dates](https://github.com/lorenzovngl/FoodExpirationDates) ⭐ 231 | 🐛 23 | 🌐 Kotlin | 📅 2026-11-27 - This simple app helps you avoid forgetting to consume foods that are about to expire.
 * [Broccoli](https://github.com/flauschtrud/broccoli) ⭐ 167 | 🐛 69 | 🌐 Java | 📅 2026-11-24 - A free eco-friendly recipe app for building your recipe collection, distraction free cooking and seasonal ingredients.
@@ -1251,7 +1252,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [AgML](https://github.com/WUR-AI/AgML-CY-Bench) ⭐ 57 | 🐛 37 | 🌐 Jupyter Notebook | 📅 2026-07-20 - Aspires to identify key research gaps and opportunities at the intersection of agricultural modelling and machine learning research and support enhanced collaboration and engagement between experts in these disciplines.
 * [rnassqs](https://github.com/ropensci/rnassqs) ⭐ 48 | 🐛 2 | 🌐 R | 📅 2025-09-22 - Allows users to access the USDA's National Agricultural Statistics Service Quick Stats data through their API.
 * [Cropbox.jl](https://github.com/cropbox/Cropbox.jl) ⭐ 27 | 🐛 2 | 🌐 Julia | 📅 2026-11-28 - Provides a domain specific language for developing crop models.
-* [Carob](https://github.com/carob-data/carob) ⭐ 25 | 🐛 3 | 🌐 R | 📅 2026-11-28 - Create reproducible workflows that reshape primary agricultural research data from experiments and surveys into a standard format, and to aggregate individual data sets into larger collections that can be used in further research.
+* [Carob](https://github.com/carob-data/carob) ⭐ 25 | 🐛 3 | 🌐 R | 📅 2026-11-29 - Create reproducible workflows that reshape primary agricultural research data from experiments and surveys into a standard format, and to aggregate individual data sets into larger collections that can be used in further research.
 * [PyCrop2ML](https://github.com/AgriculturalModelExchangeInitiative/PyCrop2ML) ⭐ 21 | 🐛 30 | 🌐 Python | 📅 2026-10-23 - A free, open-source library for defining and sharing CropML models used to represent the various biological processes involved in crop models.
 * [fiboa](https://github.com/fiboa/specification) ⭐ 18 | 🐛 4 | 📅 2025-08-27 - The Field Boundaries for Agriculture project is focused on making field boundary data openly available in a unified format on a global scale.
 * [MAIZSIM](https://github.com/USDA-ARS-ACSL/MAIZSIM) ⭐ 17 | 🐛 0 | 🌐 Fortran | 📅 2026-11-24 - A mechanistic model of maize growth, development and yield.
@@ -1265,7 +1266,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [PASTIS](https://github.com/VSainteuf/pastis-benchmark) ⭐ 294 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2024-08-20 - A benchmark dataset for panoptic and semantic segmentation of agricultural parcels from satellite time series.
 * [Fields of The World](https://github.com/fieldsoftheworld/ftw-baselines) ⭐ 164 | 🐛 55 | 🌐 Jupyter Notebook | 📅 2026-11-25 -  A comprehensive benchmark dataset designed to enhance the development of machine learning models for instance segmentation of agricultural field boundaries.
-* [CSA Admin](https://github.com/csa-admin-org/csa-admin) ⭐ 82 | 🐛 0 | 🌐 Ruby | 📅 2026-11-28 - Offers you a wide range of features specifically developed for the needs of Community Supported Agriculture.
+* [CSA Admin](https://github.com/csa-admin-org/csa-admin) ⭐ 82 | 🐛 0 | 🌐 Ruby | 📅 2026-11-29 - Offers you a wide range of features specifically developed for the needs of Community Supported Agriculture.
 * [HarvestStat](https://github.com/HarvestStat/HarvestStat-Africa) ⭐ 42 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-10-01 - Contains cleaned and harmonized subnational global crop production data from various sources, including the Famine Early Warning Systems Network (FEWS NET) of the United States Agency for International Development (USAID) and the Food and Agriculture Organization (FAO).
 * [Landbruget.dk](https://github.com/Klimabevaegelsen/landbruget.dk) ⭐ 38 | 🐛 43 | 🌐 Python | 📅 2026-11-16 - Organizes data from 18+ Danish government sources into a single, queryable platform to collect, clean, and publish agricultural, environmental, and regulatory data so that journalists, researchers, and citizens can hold the industry accountable.
 * [EuroCropsML](https://github.com/dida-do/eurocropsml) ⭐ 33 | 🐛 19 | 🌐 Python | 📅 2026-01-16 - A pre-processed and ready-to-use machine learning dataset for crop type classification of agricultural parcels in Europe.
@@ -1273,10 +1274,10 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [gleam](https://github.com/un-fao/GLEAM) ⭐ 25 | 🐛 2 | 🌐 R | 📅 2026-11-05 - R package implementing the FAO GLEAM model to simulate livestock systems and estimate emissions based on herd, feed, and energy flows.
 * [Land Griffon](https://github.com/Vizzuality/landgriffon) ⭐ 19 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2025-09-08 - Empowers companies to measure, manage, and transform agricultural supply chain impacts using an open scientific methodology.
 * [street2sat](https://github.com/nasaharvest/street2sat) ⭐ 12 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-10-05 - A framework for obtaining large data sets of geo-referenced crop type labels obtained from vehicle mounted cameras that can be extended to other applications.
-* [Lychen](https://github.com/lychen-lab/lychen) ⭐ 12 | 🐛 46 | 🌐 PHP | 📅 2026-11-28 - An environmental and agricultural symbiosis platform aiming to connect diverse actors across the local territory.
+* [Lychen](https://github.com/lychen-lab/lychen) ⭐ 12 | 🐛 28 | 🌐 PHP | 📅 2026-11-29 - An environmental and agricultural symbiosis platform aiming to connect diverse actors across the local territory.
 * [QBMS](https://github.com/icarda/QBMS) ⭐ 12 | 🐛 5 | 🌐 R | 📅 2026-11-15 - This R package assists breeders in linking data systems with their analytic pipelines, a crucial step in digitizing breeding processes.
 * [Open Traceability](https://github.com/ift-gftc/opentraceability) ⭐ 8 | 🐛 9 | 🌐 C# | 📅 2026-09-24 - Open source Seafood traceability libraries.
-* [XPalm](https://github.com/PalmStudio/XPalm.jl) ⭐ 7 | 🐛 53 | 🌐 Julia | 📅 2026-11-26 - A process-based model for simulating oil palm (Elaeis guineensis) growth and development.
+* [XPalm](https://github.com/PalmStudio/XPalm.jl) ⭐ 7 | 🐛 53 | 🌐 Julia | 📅 2026-11-29 - A process-based model for simulating oil palm (Elaeis guineensis) growth and development.
 * [Brinjel](https://framagit.org/brinjel/brinjel) - Crop planning and recordkeeping software for and by market gardeners.
 
 ## Emissions
@@ -1289,18 +1290,18 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help estimate and reduce the carbon footprint of individuals, travel, services, and products; facilitate comparison of sustainability data and best practices; and optimize carbon planning.
 
-* [Electricity Maps](https://github.com/electricitymaps/electricitymaps-contrib) ⭐ 4,056 | 🐛 88 | 🌐 Python | 📅 2026-11-27 - A real-time visualization of the CO2 emissions from electricity consumption.
-* [NMF.earth app](https://github.com/NMF-earth/nmf-app) ⭐ 538 | 🐛 39 | 🌐 TypeScript | 📅 2026-03-13 - iOS & Android app to understand and reduce your carbon footprint.
+* [Electricity Maps](https://github.com/electricitymaps/electricitymaps-contrib) ⭐ 4,056 | 🐛 89 | 🌐 Python | 📅 2026-11-27 - A real-time visualization of the CO2 emissions from electricity consumption.
+* [NMF.earth app](https://github.com/NMF-earth/nmf-app) ⭐ 539 | 🐛 40 | 🌐 TypeScript | 📅 2026-03-13 - iOS & Android app to understand and reduce your carbon footprint.
 * [Travel Impact Model](https://github.com/google/travel-impact-model) ⭐ 195 | 🐛 1 | 📅 2026-11-04 - Describes the modeling assumptions and input specifications behind the Travel Impact Model (TIM), a state of the art emission estimation model that Google's Travel Sustainability team has compiled from several external data source.
 * [Nos Gestes Climat](https://github.com/incubateur-ademe/nosgestesclimat) ⭐ 168 | 🐛 297 | 🌐 JavaScript | 📅 2026-11-27 - In 10 Minutes,get an estimate of your carbon footprint.
 * [ec0lint](https://github.com/ec0lint/ec0lint) ⭐ 161 | 🐛 0 | 🌐 JavaScript | 📅 2024-02-13 - A static code analysis tool that provides users with hints on how to reduce the carbon footprint of their websites during the development process.
-* [Open Grid Emissions Initiative](https://github.com/singularity-energy/open-grid-emissions) ⭐ 96 | 🐛 96 | 🌐 Python | 📅 2026-11-22 - Seeks to fill a critical need for high-quality, publicly-accessible, hourly grid emissions data that can be used for GHG accounting, policymaking, academic research, and energy attribute certificate markets.
+* [Open Grid Emissions Initiative](https://github.com/singularity-energy/open-grid-emissions) ⭐ 96 | 🐛 98 | 🌐 Python | 📅 2026-11-29 - Seeks to fill a critical need for high-quality, publicly-accessible, hourly grid emissions data that can be used for GHG accounting, policymaking, academic research, and energy attribute certificate markets.
 * [CATS: the Climate-Aware Task Scheduler](https://github.com/GreenScheduler/cats) ⭐ 82 | 🐛 44 | 🌐 Python | 📅 2026-11-26 - A lightweight Python-based tool that calculates the optimal time to run a compute job to minimise its carbon intensity enabling environmentally-conscious scheduling.
 * [OpenClimate](https://github.com/Open-Earth-Foundation/OpenClimate) ⭐ 64 | 🐛 58 | 🌐 TypeScript | 📅 2026-10-24 - Independent Climate Accounting Network in support of Paris Agreement goals.
 * [emit-ghg](https://github.com/emit-sds/emit-ghg) ⭐ 58 | 🐛 10 | 🌐 Python | 📅 2026-11-20 - Mapping of greenhouse gases with EMIT.
+* [Project Eucalyptus](https://github.com/Orbio-Earth/Project-Eucalyptus) ⭐ 48 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-06-26 - Open-source pipelines for satellite-based methane detection that includes trained segmentation models, a synthetic plume generator, and benchmarking tools for Sentinel-2, Landsat 8/9, and EMIT.
 * [EnergyPATHWAYS](https://github.com/energyPATHWAYS/EnergyPATHWAYS) ⚠️ Archived - The energyPATHWAYS Model is a professional, open source energy and carbon planning tool for use in evaluating long-term, economy-wide greenhouse gas mitigation scenarios.
-* [Project Eucalyptus](https://github.com/Orbio-Earth/Project-Eucalyptus) ⭐ 47 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-06-26 - Open-source pipelines for satellite-based methane detection that includes trained segmentation models, a synthetic plume generator, and benchmarking tools for Sentinel-2, Landsat 8/9, and EMIT.
-* [CityCatalyst](https://github.com/Open-Earth-Foundation/CityCatalyst) ⭐ 45 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-27 - Open Source carbon accounting for cities.
+* [CityCatalyst](https://github.com/Open-Earth-Foundation/CityCatalyst) ⭐ 45 | 🐛 64 | 🌐 TypeScript | 📅 2026-11-29 - Open Source carbon accounting for cities.
 * [gridemissions](https://github.com/jdechalendar/gridemissions) ⭐ 43 | 🐛 8 | 🌐 Python | 📅 2024-07-25 - Displays the hourly carbon footprint of the US electricity system.
 * [Scope3](https://github.com/scope3data/methodology) ⭐ 39 | 🐛 19 | 🌐 Python | 📅 2026-07-08 - Build a framework where the media and advertising industry can collaborate on best practices for measuring emissions from the advertising value chain.
 * [Kubernetes Carbon Intensity Exporter](https://github.com/Azure/kubernetes-carbon-intensity-exporter) ⭐ 39 | 🐛 21 | 🌐 Go | 📅 2025-08-04 - Provides a data exporter by which Kubernetes operators can leverage the carbon intensity data from 3rd party for carbon-aware workload scheduling.
@@ -1335,9 +1336,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help quantify and verify greenhouse gas reduction programmes, for instance, through documenting the process lifecycle of carbon credits; assessing forest carbon potential; and facilitating the access and transparency of carbon removal projects and carbon trading data.
 
-* [Guardian](https://github.com/hashgraph/guardian) ⭐ 147 | 🐛 194 | 🌐 TypeScript | 📅 2026-11-26 - Provides auditable, traceable, reproducible records that document the emission process and lifecycle of carbon credits, which reduce fraud in the ESG market.
+* [Guardian](https://github.com/hashgraph/guardian) ⭐ 147 | 🐛 199 | 🌐 TypeScript | 📅 2026-11-29 - Provides auditable, traceable, reproducible records that document the emission process and lifecycle of carbon credits, which reduce fraud in the ESG market.
 * [World Carbon Pricing Database](https://github.com/g-dolphin/WorldCarbonPricingDatabase) ⭐ 106 | 🐛 14 | 📅 2026-11-06 - This dataset contains information on carbon pricing mechanisms (carbon taxes or cap-and-trade) introduced around the world since 1990.
-* [National Carbon Credit Registry](https://github.com/undp/undp-national-carbon-registry) ⭐ 92 | 🐛 41 | 🌐 TypeScript | 📅 2026-11-05 - As an online database using national and international standards for quantifying and verifying greenhouse gas emissions reductions by programmes.
+* [National Carbon Credit Registry](https://github.com/undp/undp-national-carbon-registry) ⭐ 92 | 🐛 42 | 🌐 TypeScript | 📅 2026-11-05 - As an online database using national and international standards for quantifying and verifying greenhouse gas emissions reductions by programmes.
 * [forest-risks](https://github.com/carbonplan/forest-risks) ⭐ 36 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2026-11-23 - Statistical models of forest carbon potential and risks.
 * [elmada](https://github.com/DrafProject/elmada) ⭐ 32 | 🐛 0 | 🌐 Python | 📅 2024-08-28 - Dynamic electricity carbon emission factors and prices for Europe.
 * [Carbon Dioxide Removal Database](https://github.com/carbonplan/cdr-database) ⭐ 29 | 🐛 11 | 🌐 JavaScript | 📅 2026-10-06 - Open science reports on carbon removal projects and technologies.
@@ -1353,7 +1354,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help study the effectiveness of carbon capture technologies; model and perform risk assessment and management; and simulate the geophysical effects of carbon storage.
 
-* [GEOS](https://github.com/GEOS-DEV/GEOS) ⭐ 301 | 🐛 314 | 🌐 C++ | 📅 2026-11-28 - A simulation framework for modeling coupled flow, transport, and geomechanics in the subsurface.
+* [GEOS](https://github.com/GEOS-DEV/GEOS) ⭐ 301 | 🐛 314 | 🌐 C++ | 📅 2026-11-29 - A simulation framework for modeling coupled flow, transport, and geomechanics in the subsurface.
 * [ThermoPack](https://github.com/thermotools/thermopack) ⭐ 108 | 🐛 12 | 🌐 Fortran | 📅 2026-02-26 - A thermodynamic model library for fluid properties and pressure-volume-temperature property calculations.
 * [OceanBioME.jl](https://github.com/OceanBioME/OceanBioME.jl) ⭐ 80 | 🐛 57 | 🌐 Julia | 📅 2026-11-27 - A tool to study the effectiveness and impacts of ocean carbon dioxide removal strategies.
 * [ClimateMARGO.jl](https://github.com/ClimateMARGO/ClimateMARGO.jl) ⭐ 75 | 🐛 20 | 🌐 Julia | 📅 2026-08-17 - A Julia implementation of MARGO, an idealized framework for optimization of climate change control strategies.
@@ -1384,9 +1385,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Methane-detection-from-hyperspectral-imagery](https://github.com/satish1901/Methane-detection-from-hyperspectral-imagery) ⭐ 71 | 🐛 14 | 🌐 Python | 📅 2023-02-02 - Deep Learning based Remote Sensing Methods for Methane Detection in Airborne Hyperspectral Imagery.
 * [stilt](https://github.com/uataq/stilt) ⭐ 64 | 🐛 14 | 🌐 R | 📅 2026-11-27 - An open source Lagrangian particle dispersion model which is widely used to simulate the transport of pollution and greenhouse gases through the atmosphere.
 * [Global Carbon Budget](https://github.com/openclimatedata/global-carbon-budget) ⭐ 57 | 🐛 1 | 🌐 Python | 📅 2026-06-08 - An annual living data publication of carbon cycle sources and sinks, generated from multiple data sources and by multiple organisations and research groups.
+* [eCalc](https://github.com/equinor/ecalc) ⭐ 55 | 🐛 13 | 🌐 Python | 📅 2026-11-27 - A software tool for calculation of energy demand and greenhouse gas emissions from oil and gas production and processing.
 * [FLINT](https://github.com/moja-global/FLINT) ⭐ 55 | 🐛 35 | 🌐 C++ | 📅 2026-01-21 - A modular system to estimate greenhouse gas emissions and removals by the land sector.
-* [eCalc](https://github.com/equinor/ecalc) ⭐ 54 | 🐛 13 | 🌐 Python | 📅 2026-11-27 - A software tool for calculation of energy demand and greenhouse gas emissions from oil and gas production and processing.
-* [Integrated Methane Inversion](https://github.com/geoschem/integrated_methane_inversion) ⭐ 50 | 🐛 34 | 🌐 Jupyter Notebook | 📅 2026-11-24 - Contains the source code for setting up and running the Integrated Methane Inversion with GEOS-Chem.
+* [Integrated Methane Inversion](https://github.com/geoschem/integrated_methane_inversion) ⭐ 50 | 🐛 29 | 🌐 Jupyter Notebook | 📅 2026-11-29 - Contains the source code for setting up and running the Integrated Methane Inversion with GEOS-Chem.
 * [Private Jet Flights](https://github.com/jorgecardleitao/private-jets) ⚠️ Archived - Track and quantify emissions of private jets.
 * [EmissV](https://github.com/atmoschem/EmissV) ⭐ 46 | 🐛 1 | 🌐 R | 📅 2026-04-08 - This package provides some methods to create emissions (with a focus on vehicular emissions) for use in numeric air quality models such as WRF-Chem.
 * [Easy-ERA5-Trck](https://github.com/lzhenn/easy-era5-trck) ⭐ 46 | 🐛 0 | 🌐 Python | 📅 2025-08-18 - A super lightweight Lagrangian model for calculating millions of trajectories using ERA5 data.
@@ -1424,7 +1425,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Klimatkollen](https://github.com/Klimatbyran/frontend) ⭐ 8 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-25 - A web application that displays emissions within municipalities in Sweden, along with a machine learning data pipeline under development, which will find, extract, and list emissions from companies.
 * [OpenMethane](https://github.com/openmethane/openmethane-prior) ⭐ 8 | 🐛 33 | 🌐 Python | 📅 2026-11-26 - Method to calculate a gridded, prior emissions estimate for methane across Australia.
 * [reemission](https://github.com/tomjanus/reemission) ⭐ 8 | 🐛 15 | 🌐 Python | 📅 2025-11-29 - A Python library and a command line interface tool for estimating CO2, CH4 and N2O emissions from water reservoirs.
-* [OpenGHG Inversions](https://github.com/openghg/openghg_inversions) ⭐ 8 | 🐛 264 | 🌐 Python | 📅 2026-11-28 - A Python package that is being developed as part of the OpenGHG project with the aim of merging the data-processing and simulation modelling capabilities of OpenGHG with the atmospheric Bayesian inverse models developed by the Atmospheric Chemistry Research Group at the University of Bristol.
+* [OpenGHG Inversions](https://github.com/openghg/openghg_inversions) ⭐ 8 | 🐛 267 | 🌐 Python | 📅 2026-11-29 - A Python package that is being developed as part of the OpenGHG project with the aim of merging the data-processing and simulation modelling capabilities of OpenGHG with the atmospheric Bayesian inverse models developed by the Atmospheric Chemistry Research Group at the University of Bristol.
 * [Emissions Modeling Framework](https://github.com/USEPA/emf) ⭐ 7 | 🐛 61 | 🌐 Java | 📅 2026-08-28 - A client-server system designed to store information related to emissions modeling, with integrated quality control processes.
 * [Fossil Shipment Tracker](https://github.com/energyandcleanair/fossil_shipment_tracker_r) ⚠️ Archived - A data platform that provides decision-makers, journalists and campaigning organizations with information that helps identify fossil fuel shipments from Russia.
 * [Clean Air Markets API Portal](https://github.com/USEPA/cam-api-portal) ⭐ 5 | 🐛 41 | 🌐 JavaScript | 📅 2026-03-31 - A suite of API's that EPA's Clean Air Markets Division provides to access the data collected to run programs designed to reduce air pollution from power plants.
@@ -1451,9 +1452,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help perform life cycle assessments of products and services; increase understanding and transparency of supply chains and raw materials; and facilitate database access to life cycle information.
 
-* [OpenLCA](https://github.com/GreenDelta/olca-app) ⭐ 272 | 🐛 32 | 🌐 Java | 📅 2026-11-26 - An open source and free software for Sustainability and Life Cycle Assessment.
-* [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) ⭐ 211 | 🐛 85 | 🌐 Python | 📅 2026-11-28 - An open source and free software for Life Cycle Assessment extending the brightway2 framework.
-* [premise](https://github.com/polca/premise) ⭐ 193 | 🐛 22 | 🌐 Python | 📅 2026-11-27 - Coupling Integrated Assessment Models output with Life Cycle Assessment.
+* [OpenLCA](https://github.com/GreenDelta/olca-app) ⭐ 273 | 🐛 32 | 🌐 Java | 📅 2026-11-26 - An open source and free software for Sustainability and Life Cycle Assessment.
+* [Activity Browser](https://github.com/LCA-ActivityBrowser/activity-browser) ⭐ 211 | 🐛 85 | 🌐 Python | 📅 2026-11-29 - An open source and free software for Life Cycle Assessment extending the brightway2 framework.
+* [premise](https://github.com/polca/premise) ⭐ 193 | 🐛 22 | 🌐 Python | 📅 2026-11-29 - Coupling Integrated Assessment Models output with Life Cycle Assessment.
 * [brightway2](https://github.com/brightway-lca/brightway2) ⭐ 147 | 🐛 25 | 🌐 Jupyter Notebook | 📅 2025-04-10 - An open source framework for life cycle assessment.
 * [openlca-python-tutorial](https://github.com/GreenDelta/openlca-python-tutorial) ⭐ 79 | 🐛 30 | 🌐 Jupyter Notebook | 📅 2025-06-26 - Explains the usage of the openLCA API from Python.
 * [LCAx](https://github.com/ocni-dtu/lcax) ⭐ 79 | 🐛 12 | 🌐 Rust | 📅 2026-10-06 - The goal for LCAx is to make an open, machine and human-readable data format for exchanging LCA results, EPD's and assemblies.
@@ -1482,7 +1483,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [CELAVI](https://github.com/NREL/celavi) ⭐ 17 | 🐛 7 | 🌐 Python | 📅 2026-11-04 - The Circular Economy Lifecycle Assessment and VIsualization framework allows stakeholders to quantify and visualize potential regional and sectoral transfers of impacts that could result from transitioning to a circular economy, with particular focus on energy material.
 * [BioSTEAM\_LCA](https://github.com/scyjth/biosteam_lca) ⭐ 16 | 🐛 1 | 🌐 Python | 📅 2021-08-30 - An agile life cycle assessment platform that enables a fast and flexible evaluation of the life cycle environmental impacts of biorefineries under uncertainty.
 * [Doughnut Biotool](https://github.com/NFrancart/doughnut-biotool) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2024-04-30 - A tool to calculate a building project's impacts on biodiversity over the entire life cycle.
-* [Volca](https://github.com/ccomb/volca) ⭐ 12 | 🐛 6 | 🌐 Haskell | 📅 2026-11-28 - An open-source toolkit for inspecting and working with life-cycle inventory databases through CLI, desktop, API/server, Python, and MCP interfaces.
+* [Volca](https://github.com/ccomb/volca) ⭐ 12 | 🐛 4 | 🌐 Haskell | 📅 2026-11-29 - An open-source toolkit for inspecting and working with life-cycle inventory databases through CLI, desktop, API/server, Python, and MCP interfaces.
 * [saleos](https://github.com/Bonface-Osoro/saleos) ⭐ 11 | 🐛 0 | 🌐 Python | 📅 2026-04-29 - Sustainability Analytics for Low Earth Orbit Satellites.
 * [EOS-AYCE](https://gitlab.com/eaternity/eos) - Eaternity's software platform serving as an open-source environmental operating system (EOS) for all you can eat (AYCE) for climate.
 * [Global LCA Data Access Network](https://www.globallcadataaccess.org/) - Gathers life cycle dataset providers and other stakeholders who share the goal of improving sustainability-related decisions through enhanced, interoperable and global access to LCA datasets.
@@ -1515,7 +1516,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help map and classify waste, such as plastic pollution; facilitate recycling and exchange of goods; organize community efforts; and identify circular economy pathway potential.
 
 * [TACO](https://github.com/pedropro/TACO) ⭐ 784 | 🐛 39 | 🌐 Jupyter Notebook | 📅 2026-10-20 - Trash Annotations in Context Dataset Toolkit.
-* [trashnet](https://github.com/garythung/trashnet) ⭐ 737 | 🐛 9 | 🌐 Lua | 📅 2023-06-02 - Dataset of images of trash. Torch-based CNN for garbage image classification.
+* [trashnet](https://github.com/garythung/trashnet) ⭐ 738 | 🐛 9 | 🌐 Lua | 📅 2023-06-02 - Dataset of images of trash. Torch-based CNN for garbage image classification.
 * [Detect waste](https://github.com/wimlds-trojmiasto/detect-waste) ⭐ 226 | 🐛 9 | 🌐 Python | 📅 2023-10-03 - Detecting plastic waste in the environment to combat environmental pollution and promote circular economy.
 * [OpenLitterMap](https://github.com/OpenLitterMap/openlittermap-web) ⭐ 135 | 🐛 75 | 🌐 PHP | 📅 2026-10-11 - An open, interactive and accessible database of the world's litter and plastic pollution.
 * [marine\_debris\_ML](https://github.com/NASA-IMPACT/marine_debris_ML) ⭐ 112 | 🐛 2 | 🌐 Python | 📅 2021-11-05 - Marine debris detection with commercial satellite imagery and deep learning.
@@ -1526,7 +1527,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [OpenSpecy](https://github.com/wincowgerDEV/OpenSpecy-package) ⭐ 46 | 🐛 26 | 🌐 R | 📅 2026-11-25 - Raman and (FT)IR spectral analysis tool for plastic particles and other environmental samples.
 * [RecycleNet](https://github.com/sangminwoo/RecycleNet) ⭐ 41 | 🐛 1 | 🌐 Python | 📅 2021-01-04 - Effective trash classification model using only a small number of annotated images.
 * [The Clothing Loop](https://github.com/the-clothing-loop/website) ⭐ 39 | 🐛 172 | 🌐 TypeScript | 📅 2026-11-24 - An initiative that offers an easy way for people to swap clothes with others in their own neighborhood.
-* [open-dpp](https://github.com/open-dpp/open-dpp) ⭐ 35 | 🐛 217 | 🌐 TypeScript | 📅 2026-11-28 - An open-source platform for managing digital product passports.
+* [open-dpp](https://github.com/open-dpp/open-dpp) ⭐ 35 | 🐛 213 | 🌐 TypeScript | 📅 2026-11-29 - An open-source platform for managing digital product passports.
 * [e-Manifest](https://github.com/USEPA/e-manifest) ⭐ 34 | 🐛 5 | 🌐 HTML | 📅 2026-07-13 - The purpose of e-Manifest is to establish a national information technology system that will enable the Agency and the hazardous waste program's industry and state stakeholders to transition the manifest system from one that is paper-intensive and burdensome to a system that is much more efficient.
 * [restarters.net](https://github.com/TheRestartProject/restarters.net) ⭐ 29 | 🐛 14 | 🌐 PHP | 📅 2026-11-24 - A suite of software for the repair community.
 * [SwolfPy](https://github.com/SwolfPy-Project/swolfpy) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2024-03-04 - A free, multi-platform, Python-based, open-source, SWM LCA optimization framework with built-in parametric and Monte Carlo sensitivity and uncertainty analysis capabilities.
@@ -1556,7 +1557,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help model and monitor bird populations and trajectories; assess risks to birds; and facilitate access to datasets on various species of birds.
 
-* [BirdNET-Analyzer](https://github.com/kahst/BirdNET-Analyzer) ⭐ 1,762 | 🐛 25 | 🌐 Python | 📅 2026-11-25 - A deep learning solution for avian diversity monitoring.
+* [BirdNET-Analyzer](https://github.com/kahst/BirdNET-Analyzer) ⭐ 1,764 | 🐛 24 | 🌐 Python | 📅 2026-11-29 - A deep learning solution for avian diversity monitoring.
 * [palmerpenguins](https://github.com/allisonhorst/palmerpenguins/) ⭐ 1,029 | 🐛 19 | 🌐 R | 📅 2024-09-19 - The palmerpenguins data contains size measurements for three penguin species observed on three islands in the Palmer Archipelago, Antarctica.
 * [birdnet](https://github.com/birdnet-team/birdnet) ⭐ 170 | 🐛 8 | 🌐 Python | 📅 2026-11-27 - The library is geared towards providing a robust workflow for ecological data analysis in bioacoustic projects.
 * [auk](https://github.com/CornellLabofOrnithology/auk) ⭐ 161 | 🐛 9 | 🌐 R | 📅 2026-11-19 - eBird Data Extraction and Processing in R.
@@ -1579,9 +1580,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help detect, process, segment, identify, classify, and analyze sounds and soundscapes collected from various sources such as acoustic environmental sensors.
 
-* [BirdNET-Go](https://github.com/tphakala/birdnet-go) ⭐ 2,485 | 🐛 226 | 🌐 Go | 📅 2026-11-28 - Realtime BirdNET soundscape analyzer.
-* [whoBIRD](https://github.com/woheller69/whoBIRD) ⭐ 932 | 🐛 17 | 🌐 Kotlin | 📅 2026-11-28 - Identify bird sounds in real time with this Android version of BirdNET, a Bird sound recognition for more than 6,000 species worldwide.
-* [Perch](https://github.com/google-research/perch) ⭐ 410 | 🐛 31 | 🌐 Python | 📅 2026-11-13 - A bioacoustics research project that produces a bird species classifier, trained on over 10k species.
+* [BirdNET-Go](https://github.com/tphakala/birdnet-go) ⭐ 2,489 | 🐛 228 | 🌐 Go | 📅 2026-11-28 - Realtime BirdNET soundscape analyzer.
+* [whoBIRD](https://github.com/woheller69/whoBIRD) ⭐ 933 | 🐛 18 | 🌐 Kotlin | 📅 2026-11-29 - Identify bird sounds in real time with this Android version of BirdNET, a Bird sound recognition for more than 6,000 species worldwide.
+* [Perch](https://github.com/google-research/perch) ⭐ 411 | 🐛 31 | 🌐 Python | 📅 2026-11-13 - A bioacoustics research project that produces a bird species classifier, trained on over 10k species.
 * [OpenSoundscape](https://github.com/kitzeslab/opensoundscape) ⭐ 225 | 🐛 102 | 🌐 Python | 📅 2026-10-01 - A free and open source Python utility library analyzing bioacoustic data.
 * [scikit-maad](https://github.com/scikit-maad/scikit-maad) ⭐ 140 | 🐛 12 | 🌐 Python | 📅 2026-05-21 - Enables quantitative analysis of environmental audio, offering tools for processing, segmenting, and computing acoustic features.
 * [BatDetect2](https://github.com/macaodha/batdetect2) ⭐ 112 | 🐛 25 | 🌐 Python | 📅 2026-09-02 -  Code for detecting and classifying bat echolocation calls in high frequency audio recordings.
@@ -1595,7 +1596,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [acoupi](https://github.com/acoupi/acoupi) ⭐ 49 | 🐛 21 | 🌐 Python | 📅 2026-08-17 - A Python package that streamlines bioacoustic classifier deployment on edge devices like the Raspberry Pi.
 * [birdnetR](https://github.com/birdnet-team/birdnetR) ⭐ 34 | 🐛 6 | 🌐 R | 📅 2026-11-27 - Is geared towards providing a robust workflow for ecological data analysis in bioacoustic projects.
 * [wildRtrax](https://github.com/ABbiodiversity/wildRtrax) ⭐ 20 | 🐛 3 | 🌐 R | 📅 2026-10-23 - An R package for environmental sensor data management and analytics.
-* [Project Echo](https://github.com/DataBytes-Organisation/Project-Echo) ⭐ 14 | 🐛 41 | 🌐 Jupyter Notebook | 📅 2026-11-28 - Develop an AI/ML solution to detect and classify the density of noisy animals in rainforests, providing conservationists with an efficient and non-invasive tool to monitor threatened animal populations over time.
+* [Project Echo](https://github.com/DataBytes-Organisation/Project-Echo) ⭐ 14 | 🐛 42 | 🌐 Jupyter Notebook | 📅 2026-11-29 - Develop an AI/ML solution to detect and classify the density of noisy animals in rainforests, providing conservationists with an efficient and non-invasive tool to monitor threatened animal populations over time.
 * [baRulho](https://github.com/maRce10/baRulho) ⭐ 10 | 🐛 2 | 🌐 HTML | 📅 2026-10-13 - An R package to quantify habitat-induced degradation of (animal) acoustic signals.
 * [Arbimon](https://github.com/rfcx/arbimon) - Ecoacoustic analysis platform empowering conservationists to analyze acoustic data and to derive insights about the ecosystem at scale.
 
@@ -1627,7 +1628,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [Biodiverse](https://github.com/shawnlaffan/biodiverse) ⭐ 82 | 🐛 60 | 🌐 Perl | 📅 2026-11-26 - A tool for the spatial analysis of diversity using indices based on taxonomic, phylogenetic, trait and matrix-based relationships, as well as related environmental and temporal variations.
 * [biodivMapR](https://github.com/jbferet/biodivMapR) ⭐ 65 | 🐛 0 | 🌐 R | 📅 2026-11-23 - An R package for α- and β-diversity mapping using remotely-sensed images.
-* [mapme.biodiversity](https://github.com/mapme-initiative/mapme.biodiversity) ⭐ 52 | 🐛 17 | 🌐 R | 📅 2026-11-28 - Efficient analysis of spatial biodiversity datasets for global portfolios.
+* [mapme.biodiversity](https://github.com/mapme-initiative/mapme.biodiversity) ⭐ 52 | 🐛 17 | 🌐 R | 📅 2026-11-29 - Efficient analysis of spatial biodiversity datasets for global portfolios.
 * [ENMTML](https://github.com/andrefaa/ENMTML) ⭐ 49 | 🐛 12 | 🌐 R | 📅 2023-11-09 - An R package for an integrated construction of Ecological Niche Models.
 * [ade4](https://github.com/sdray/ade4) ⭐ 46 | 🐛 13 | 🌐 R | 📅 2026-03-21 - Analysis of Ecological Data for Exploratory and Euclidean Methods in Environmental Sciences.
 * [fundiversity](https://github.com/funecology/fundiversity) ⭐ 45 | 🐛 10 | 🌐 R | 📅 2026-08-20 - Provides a lightweight package to compute common functional diversity indices.
@@ -1661,12 +1662,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [iNaturalist](https://github.com/inaturalist/inaturalist) ⭐ 878 | 🐛 577 | 🌐 JavaScript | 📅 2026-11-28 - Helps you identify the plants and animals around you.
 * [pyinaturalist](https://github.com/pyinat/pyinaturalist) ⭐ 190 | 🐛 10 | 🌐 Python | 📅 2026-11-28 - Python client for iNaturalist, a community science platform that helps people get involved in the natural world by observing and identifying the living things around them.
-* [iNaturalistReactNative](https://github.com/inaturalist/iNaturalistReactNative) ⭐ 135 | 🐛 101 | 🌐 Fluent | 📅 2026-11-28 - Official iNaturalist client written in React Native that will eventually replace our existing iOS and Android apps.
+* [iNaturalistReactNative](https://github.com/inaturalist/iNaturalistReactNative) ⭐ 134 | 🐛 103 | 🌐 Fluent | 📅 2026-11-29 - Official iNaturalist client written in React Native that will eventually replace our existing iOS and Android apps.
 * [Panoptes](https://github.com/zooniverse/Panoptes) ⭐ 116 | 🐛 117 | 🌐 Ruby | 📅 2026-11-19 - Zooniverse API to support user defined volunteer research projects.
 * [Naturtag](https://github.com/pyinat/naturtag) ⭐ 55 | 🐛 72 | 🌐 Python | 📅 2026-11-01 - A tool for nature photographers that adds useful metadata to describe the organisms in your photos.
-* [Arena](https://github.com/openforis/arena) ⭐ 28 | 🐛 177 | 🌐 TypeScript | 📅 2026-11-28 - A cloud-based platform that enables fast, flexible setup and data entry for various field surveys, including biophysical, socio-economic, and biodiversity inventories.
+* [Arena](https://github.com/openforis/arena) ⭐ 28 | 🐛 176 | 🌐 TypeScript | 📅 2026-11-29 - A cloud-based platform that enables fast, flexible setup and data entry for various field surveys, including biophysical, socio-economic, and biodiversity inventories.
 * [GeoNature-citizen](https://github.com/PnX-SI/GeoNature-citizen) ⭐ 27 | 🐛 76 | 🌐 TypeScript | 📅 2026-07-01 - A free and Open Source web solution for citizen science projects for biodiversity data collection.
-* [Green Goods](https://github.com/greenpill-dev-guild/green-goods) ⭐ 22 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28 - Measures, tracks, and rewards the impact on gardens with a simple Progressive Web App.
+* [Green Goods](https://github.com/greenpill-dev-guild/green-goods) ⭐ 22 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-29 - Measures, tracks, and rewards the impact on gardens with a simple Progressive Web App.
 * [DigiVol](https://github.com/AtlasOfLivingAustralia/volunteer-portal) ⭐ 16 | 🐛 29 | 🌐 JavaScript | 📅 2026-11-11 - Harness the power of online volunteers to digitise biodiversity data that is locked up in biodiversity collections, field notebooks and survey sheets.
 * [biocollect](https://github.com/AtlasOfLivingAustralia/biocollect) ⭐ 14 | 🐛 414 | 🌐 Groovy | 📅 2026-11-26 - An advanced, but simple-to-use data collection tool for biodiversity science.
 * [Gottesanbeterin Gesucht](https://github.com/opendata-apps/mantis) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2026-10-11 - An interactive web application to track Mantis Religiosa sightings in Brandenburg.
@@ -1683,13 +1684,13 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [BioCLIP](https://github.com/Imageomics/bioclip) ⭐ 287 | 🐛 3 | 🌐 Python | 📅 2026-09-29 - A foundation model for the tree of life, leveraging the unique properties of biology captured by TreeOfLife-10M, namely the abundance and variety of images of plants, animals, and fungi, together with the availability of rich structured biological knowledge.
 * [rgbif](https://github.com/ropensci/rgbif) ⭐ 186 | 🐛 43 | 🌐 R | 📅 2026-10-28 - Interface to the Global Biodiversity Information Facility API.
 * [pygbif](https://github.com/gbif/pygbif) ⭐ 160 | 🐛 38 | 🌐 Python | 📅 2026-11-06 - Making the data of the Global Biodiversity Information Facility API accessible via Python.
-* [Global Biotic Interactions](https://github.com/globalbioticinteractions/globalbioticinteractions) ⭐ 145 | 🐛 450 | 🌐 Java | 📅 2026-11-23 - Global Biotic Interactions provides access to existing species interaction datasets.
-* [IPT](https://github.com/gbif/ipt) ⭐ 143 | 🐛 225 | 🌐 Java | 📅 2026-11-28 - Global Biodiversity Information Facility and used to publish and share biodiversity datasets through the GBIF network.
+* [Global Biotic Interactions](https://github.com/globalbioticinteractions/globalbioticinteractions) ⭐ 146 | 🐛 450 | 🌐 Java | 📅 2026-11-23 - Global Biotic Interactions provides access to existing species interaction datasets.
+* [IPT](https://github.com/gbif/ipt) ⭐ 143 | 🐛 225 | 🌐 Java | 📅 2026-11-29 - Global Biodiversity Information Facility and used to publish and share biodiversity datasets through the GBIF network.
 * [Open Tree of Life](https://github.com/OpenTreeOfLife/opentree) ⭐ 131 | 🐛 305 | 🌐 JavaScript | 📅 2026-06-09 - Constructs a comprehensive, dynamic and digitally-available tree of life by synthesizing published phylogenetic trees along with taxonomic data.
 * [spocc](https://github.com/ropensci/spocc) ⭐ 127 | 🐛 21 | 🌐 R | 📅 2025-12-06 - An R package to query and collect species occurrence data from many sources.
 * [wildflow](https://github.com/wildflowai/platform) ⭐ 127 | 🐛 0 | 🌐 JavaScript | 📅 2025-01-26 - Open marine biodiversity data platform aiming to protect oceans by accelerating research and conservation.
-* [TaxonWorks](https://github.com/SpeciesFileGroup/taxonworks) ⭐ 117 | 🐛 842 | 🌐 Ruby | 📅 2026-11-28 - An integrated web-based workbench for taxonomists and biodiversity scientists.
-* [specify7](https://github.com/specify/specify7) ⭐ 108 | 🐛 1,059 | 🌐 TypeScript | 📅 2026-11-28 - A biological collections data management platform.
+* [TaxonWorks](https://github.com/SpeciesFileGroup/taxonworks) ⭐ 117 | 🐛 842 | 🌐 Ruby | 📅 2026-11-29 - An integrated web-based workbench for taxonomists and biodiversity scientists.
+* [specify7](https://github.com/specify/specify7) ⭐ 108 | 🐛 1,059 | 🌐 TypeScript | 📅 2026-11-29 - A biological collections data management platform.
 * [rinat](https://github.com/ropensci/rinat) ⭐ 70 | 🐛 14 | 🌐 R | 📅 2025-08-30 - R wrapper for iNaturalist APIs for accessing the observations.
 * [pybioclip](https://github.com/Imageomics/pybioclip) ⭐ 68 | 🐛 19 | 🌐 Python | 📅 2026-08-15 - Python package that simplifies using the BioCLIP foundation model.
 * [rredlist](https://github.com/ropensci/rredlist) ⭐ 65 | 🐛 1 | 🌐 R | 📅 2025-09-04 - An R client for the IUCN Red List of threatened and endangered species.
@@ -1713,7 +1714,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [BioCube](https://github.com/BioDT/bfm-data) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-09-10 - Contains the code used to engineer BioCube: A Multimodal Dataset for Biodiversity Research.
 * [b3gbi](https://github.com/b-cubed-eu/b3gbi) ⭐ 10 | 🐛 0 | 🌐 R | 📅 2026-11-27 - Analyze biodiversity trends and spatial patterns from GBIF data cubes, using flexible indicators like richness, evenness, and more.
 * [rvertnet](https://github.com/ropensci/rvertnet) ⭐ 7 | 🐛 0 | 🌐 R | 📅 2024-10-19 - An R Wrapper to the VertNet API, a collaborative project that makes biodiversity data free and available on the web.
-* [CafriplotsR](https://github.com/umr-amap/cafriplotsR) ⭐ 5 | 🐛 0 | 🌐 HTML | 📅 2026-11-28 - Provides tools for querying a PostgreSQL database containing forest inventories data from Tropical Africa.
+* [CafriplotsR](https://github.com/umr-amap/cafriplotsR) ⭐ 5 | 🐛 0 | 🌐 HTML | 📅 2026-11-29 - Provides tools for querying a PostgreSQL database containing forest inventories data from Tropical Africa.
 * [GFBio Data Submission and Brokerage System](https://github.com/gfbio/gfbio-data-submission) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2026-11-20 - Provides the central entry point for the submission services provided by GFBio e.V. for the long-term data archival and publication of biodiversity, ecology and environmental science data.
 * [EcoReleve](https://gitlab.com/natural-solutions/reneco/ecoreleve-data) - A free and open source biodiversity data entry software.
 * [OpenDataBio](https://gitlab.com/opendatabio/opendatabio) - A system for storing and retrieving biological data - floristics, ecology and monitoring.
@@ -1725,7 +1726,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help systematize and streamline biodiversity data review and aggregation; perform quality assurance; and verify data against scientific databases.
 
-* [Darwin Core](https://github.com/tdwg/dwc) ⭐ 271 | 🐛 139 | 🌐 Python | 📅 2026-11-05 - Standard for sharing of information about biological diversity.
+* [Darwin Core](https://github.com/tdwg/dwc) ⭐ 272 | 🐛 139 | 🌐 Python | 📅 2026-11-05 - Standard for sharing of information about biological diversity.
 * [CoordinateCleaner](https://github.com/ropensci/CoordinateCleaner) ⭐ 87 | 🐛 35 | 🌐 HTML | 📅 2025-05-27 - Automated flagging of common spatial and temporal errors in biological and palaeontological collection data, for the use in conservation, ecology and palaeontology.
 * [SMBD](https://github.com/ioos/bio_data_guide) ⭐ 57 | 🐛 135 | 🌐 Jupyter Notebook | 📅 2026-11-17 - Facilitate a community of practice for aligning marine biological data to Darwin Core for sharing to Ocean Biodiversity Information System (OBIS).
 * [GNparser](https://github.com/gnames/gnparser) ⭐ 57 | 🐛 14 | 🌐 Go | 📅 2026-10-09 - Normalises scientific names, as used in biodiversity, and extracts their semantic elements.
@@ -1774,7 +1775,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [Continuous Reforestation](https://github.com/protontypes/continuous-reforestation) ⭐ 193 | 🐛 5 | 🌐 Python | 📅 2024-08-08 - A GitHub Action for planting trees within your development workflow using the Reforestation as a Service (RaaS) API developed by DigitalHumani.
 * [Treetracker](https://github.com/Greenstand/treetracker-android) ⭐ 102 | 🐛 199 | 🌐 Kotlin | 📅 2026-11-28 - Coordinates the digital capture of tree growth data in the field, allowing to establish employment for people living in extreme poverty based on tree planting.
-* [datazoom.amazonia](https://github.com/datazoompuc/datazoom.amazonia) ⭐ 65 | 🐛 10 | 🌐 R | 📅 2026-11-27 - Facilitates access to official Brazilian Amazon data, including agriculture, deforestation, production.
+* [datazoom.amazonia](https://github.com/datazoompuc/datazoom.amazonia) ⭐ 65 | 🐛 9 | 🌐 R | 📅 2026-11-29 - Facilitates access to official Brazilian Amazon data, including agriculture, deforestation, production.
 * [whisp](https://github.com/forestdatapartnership/whisp) ⭐ 44 | 🐛 74 | 🌐 Python | 📅 2026-11-23 - The Forest Data Partnership promotes a Convergence of Evidence approach for Forest and Commodities Monitoring.
 * [Plant-for-the-Planet](https://github.com/Plant-for-the-Planet-org/planet-webapp) ⭐ 42 | 🐛 75 | 🌐 TypeScript | 📅 2026-11-27 - Allows you to plant trees with over 100 reforestation projects around the world.
 * [FSDL Deforestation Detection](https://github.com/karthikraja95/fsdl_deforestation_detection) ⭐ 40 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2023-01-13 - A deep learning approach to detecting deforestation risk, using satellite images and a deep learning model.
@@ -1791,7 +1792,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Whisp](https://github.com/forestdatapartnership/whisp-app) ⭐ 10 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-26 - Geospatial Analysis Tool for Zero-Deforestation Claims.
 * [se.plan](https://github.com/sepal-contrib/se.plan) ⭐ 10 | 🐛 21 | 🌐 Python | 📅 2026-11-20 - This mapping tool combines ecological data on forest restoration with data on restoration’s benefits, costs, and risks.
 * [Seedlot Selection Tool](https://github.com/consbio/seedlot-selection-tool) ⭐ 6 | 🐛 9 | 🌐 TypeScript | 📅 2026-11-06 - A GIS mapping program designed to help forest managers match seedlots with planting sites based on climatic information.
-* [Planting Optimisation Tool](https://github.com/Chameleon-company/Planting-Optimisation-Tool) ⭐ 4 | 🐛 109 | 🌐 Jupyter Notebook | 📅 2026-11-28 - A data-driven recommendation system designed to support sustainable reforestation and agroforestry planning in Timor-Leste.
+* [Planting Optimisation Tool](https://github.com/Chameleon-company/Planting-Optimisation-Tool) ⭐ 4 | 🐛 110 | 🌐 Jupyter Notebook | 📅 2026-11-28 - A data-driven recommendation system designed to support sustainable reforestation and agroforestry planning in Timor-Leste.
 
 ### Ecological and Environmental Modeling
 
@@ -1800,8 +1801,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools facilitate the spatial analysis and modelling of ecological systems, such as simulating and forecasting population dynamics.
 
 * [vegan](https://github.com/vegandevs/vegan) ⭐ 555 | 🐛 39 | 🌐 R | 📅 2026-11-21 - Ordination methods, diversity analysis and other functions for community and vegetation ecologists.
-* [PEcAn](https://github.com/PecanProject/pecan) ⭐ 254 | 🐛 518 | 🌐 R | 📅 2026-11-27 - The Predictive Ecosystem Analyzer is an integrated ecological bioinformatics toolbox.
-* [mvgam](https://github.com/nicholasjclark/mvgam) ⭐ 186 | 🐛 5 | 🌐 R | 📅 2026-11-27 - Dynamic generalised additive models for forecasting discrete ecological time series.
+* [PEcAn](https://github.com/PecanProject/pecan) ⭐ 255 | 🐛 527 | 🌐 R | 📅 2026-11-29 - The Predictive Ecosystem Analyzer is an integrated ecological bioinformatics toolbox.
+* [mvgam](https://github.com/nicholasjclark/mvgam) ⭐ 186 | 🐛 4 | 🌐 R | 📅 2026-11-29 - Dynamic generalised additive models for forecasting discrete ecological time series.
 * [spatialEco](https://github.com/jeffreyevans/spatialEco) ⭐ 126 | 🐛 4 | 🌐 R | 📅 2026-05-19 - R package for spatial analysis and modelling of ecological systems.
 * [NicheMapR](https://github.com/mrke/NicheMapR) ⭐ 92 | 🐛 2 | 🌐 HTML | 📅 2026-11-16 - Modelling the thermodynamic constraints on life.
 * [ctmm](https://github.com/ctmm-initiative/ctmm) ⭐ 61 | 🐛 15 | 🌐 R | 📅 2026-11-26 - Continuous-Time Movement Modeling functions for identifying, fitting, and applying continuous-space, continuous-time stochastic movement models to animal tracking data.
@@ -1876,9 +1877,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help process and extract meaningful information from aerial imagery such as RGB, hyperspectral, laser scanner, and LiDAR measurements.
 
-* [DeepForest](https://github.com/weecology/DeepForest) ⭐ 792 | 🐛 103 | 🌐 Python | 📅 2026-11-26 - Python Package for Tree Crown Detection in Airborne RGB imagery.
+* [DeepForest](https://github.com/weecology/DeepForest) ⭐ 792 | 🐛 101 | 🌐 Python | 📅 2026-11-28 - Python Package for Tree Crown Detection in Airborne RGB imagery.
 * [lidR](https://github.com/r-lidar/lidR) ⭐ 717 | 🐛 15 | 🌐 R | 📅 2026-11-18 - An R package for airborne LiDAR data manipulation and visualization for forestry application.
-* [DetecTree](https://github.com/martibosch/detectree) ⭐ 284 | 🐛 6 | 🌐 Python | 📅 2026-11-23 - A Pythonic library to classify tree/non-tree pixels from aerial imagery.
+* [DetecTree](https://github.com/martibosch/detectree) ⭐ 285 | 🐛 6 | 🌐 Python | 📅 2026-11-23 - A Pythonic library to classify tree/non-tree pixels from aerial imagery.
 * [Detectree2](https://github.com/PatBall1/detectree2) ⭐ 277 | 🐛 32 | 🌐 Python | 📅 2026-03-16 - Automatic tree crown delineation based on the Detectron2 implementation of Mask R-CNN.
 * [treeseg](https://github.com/apburt/treeseg/) ⭐ 257 | 🐛 14 | 🌐 C++ | 📅 2023-03-20 - Developed to near-automatically extract tree-level point clouds from high-density larger-area lidar point clouds acquired in forests.
 * [TreeQSM](https://github.com/InverseTampere/TreeQSM) ⭐ 233 | 🐛 22 | 🌐 MATLAB | 📅 2023-05-11 - Quantitative Structure Models of Single Trees from Laser Scanner Data.
@@ -1911,7 +1912,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [rTwig](https://github.com/aidanmorales/rTwig) ⭐ 23 | 🐛 1 | 🌐 C++ | 📅 2026-10-16 - A method for correcting unrealistic cylinders in quantitative structure models (QSMs) due to technical limitations of current LiDAR sensor technology in forestry measurements.
 * [FuelDeep3D](https://github.com/venkatasivanaga/FuelDeep3D) ⭐ 22 | 🐛 0 | 🌐 R | 📅 2026-03-04 - Provides tools for processing, feature extraction, and classification of 3D forest point clouds for fuel assessment application.
 * [forestlas](https://github.com/philwilkes/forestlas) ⭐ 20 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2019-12-16 - Code for generating metrics of forest vertical structure from airborne LiDAR data.
-* [Deadtrees.earth](https://github.com/Deadwood-ai/deadtrees) ⭐ 7 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-28 - An open database for accessing, contributing, analyzing, and visualizing remote sensing-based tree mortality data.
+* [Deadtrees.earth](https://github.com/Deadwood-ai/deadtrees) ⭐ 7 | 🐛 15 | 🌐 TypeScript | 📅 2026-11-29 - An open database for accessing, contributing, analyzing, and visualizing remote sensing-based tree mortality data.
 
 ### Marine Life and Fishery
 
@@ -1920,7 +1921,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools facilitate access to marine life and fishery data and surveys; perform stock assessment; simulate the impacts of climate change and ocean warming on marine life; and help in managing marine ecosystems.
 
 * [VIAME](https://github.com/VIAME/VIAME) ⭐ 345 | 🐛 49 | 🌐 Python | 📅 2026-11-28 - Video and Image Analytics for Marine Environments.
-* [Echopype](https://github.com/OSOceanAcoustics/echopype) ⭐ 143 | 🐛 121 | 🌐 Python | 📅 2026-11-26 - A package built to enable interoperability and scalability in ocean sonar data processing.
+* [Echopype](https://github.com/OSOceanAcoustics/echopype) ⭐ 143 | 🐛 122 | 🌐 Python | 📅 2026-11-26 - A package built to enable interoperability and scalability in ocean sonar data processing.
 * [rfishbase](https://github.com/ropensci/rfishbase) ⭐ 129 | 🐛 5 | 🌐 R | 📅 2026-09-05 - An R interface to the fishbase.org database.
 * [TagLab](https://github.com/cnr-isti-vclab/TagLab) ⭐ 127 | 🐛 91 | 🌐 Python | 📅 2026-11-04 - A CNN based image segmentation tool oriented to marine data analysis.
 * [PlanktoScope](https://github.com/PlanktoScope/PlanktoScope) ⭐ 94 | 🐛 175 | 🌐 Python | 📅 2026-11-26 - A modular, open-source hardware and software platform that allows for high-throughput quantitative imaging of plankton samples in aquatic biology and ecology.
@@ -1928,7 +1929,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [DAS4Whales](https://github.com/DAS4Whales/DAS4Whales) ⭐ 82 | 🐛 3 | 🌐 Python | 📅 2026-08-20 - Python library to analyze Distributed Acoustic Sensing data for marine bioacoustics.
 * [Fisheries Stock Assessment](https://github.com/fishR-Core-Team/FSA) ⭐ 77 | 🐛 1 | 🌐 R | 📅 2026-11-26 - Provides R functions to conduct typical introductory fisheries analyses.
 * [CoralNet](https://github.com/coralnet/coralnet) ⭐ 72 | 🐛 165 | 🌐 Python | 📅 2026-11-16 - A repository and resource for benthic image analysis.
-* [OrcaHello](https://github.com/orcasound/aifororcas-livesystem) ⭐ 62 | 🐛 77 | 🌐 C# | 📅 2026-11-28 - A real-time AI-assisted killer whale notification system.
+* [OrcaHello](https://github.com/orcasound/aifororcas-livesystem) ⭐ 62 | 🐛 76 | 🌐 C# | 📅 2026-11-29 - A real-time AI-assisted killer whale notification system.
 * [CoralNet-Toolbox](https://github.com/Jordan-Pierce/CoralNet-Toolbox) ⭐ 59 | 🐛 3 | 🌐 Python | 📅 2026-11-23 - Tools for panoptic segmentation and developing machine learning models for benthic imagery.
 * [Aqualink](https://github.com/aqualinkorg/aqualink-app) ⭐ 50 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-27 - A philanthropically funded system to help people manage their local marine ecosystems in the face of increasing Ocean temperatures.
 * [r4ss](https://github.com/r4ss/r4ss) ⭐ 48 | 🐛 145 | 🌐 R | 📅 2026-11-21 - A fisheries stock assessment model written by Rick Methot.
@@ -1950,9 +1951,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [FishGlob\_data](https://github.com/AquaAuma/FishGlob_data) ⭐ 27 | 🐛 6 | 🌐 R | 📅 2026-08-28 - An integrated database of fish biodiversity sampled with scientific bottom trawl survey.
 * [OSMOSE](https://github.com/osmose-model/osmose) ⭐ 26 | 🐛 27 | 🌐 Java | 📅 2026-06-30 - A multispecies and individual-based model which focuses on fish species.
 * [WhaleMap](https://github.com/hansenjohnson/WhaleMap) ⭐ 23 | 🐛 20 | 🌐 R | 📅 2026-11-14 - The goal of this software is to rapidly and effectively collect and share whale survey information within and between research, government, industry, and public sectors.
-* [echoSMs](https://github.com/ices-tools-dev/echoSMs) ⭐ 23 | 🐛 12 | 🌐 Python | 📅 2026-11-28 - Making acoustic scattering models available to fisheries and plankton scientists.
+* [echoSMs](https://github.com/ices-tools-dev/echoSMs) ⭐ 23 | 🐛 11 | 🌐 Python | 📅 2026-11-28 - Making acoustic scattering models available to fisheries and plankton scientists.
 * [SSMSE](https://github.com/nmfs-fish-tools/SSMSE) ⭐ 22 | 🐛 29 | 🌐 R | 📅 2026-11-20 - R package for performing Management Strategy Evaluation using Stock Synthesis.
-* [pacea](https://github.com/pbs-assess/pacea) ⭐ 21 | 🐛 51 | 🌐 HTML | 📅 2026-11-28 - An R package of Pacific ecosystem information to help facilitate an ecosystem approach to fisheries management.
+* [pacea](https://github.com/pbs-assess/pacea) ⭐ 21 | 🐛 51 | 🌐 HTML | 📅 2026-11-29 - An R package of Pacific ecosystem information to help facilitate an ecosystem approach to fisheries management.
 * [RSP](https://github.com/YuriNiella/RSP) ⭐ 20 | 🐛 8 | 🌐 R | 📅 2025-11-25 - Refining the Shortest Paths of animals tracked with acoustic transmitters in estuarine regions.
 * [POSEIDON](https://github.com/poseidon-fisheries/POSEIDON) ⭐ 19 | 🐛 0 | 🌐 Java | 📅 2026-11-27 - A fishery agent-based model.
 * [frasyr](https://github.com/ichimomo/frasyr) ⭐ 18 | 🐛 60 | 🌐 R | 📅 2026-11-17 - The Japanese Fisheries Research Agency provides the method for calculating sustainable yield with R.
@@ -1998,11 +1999,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [PlantCV](https://github.com/danforthcenter/plantcv) ⭐ 846 | 🐛 35 | 🌐 Python | 📅 2026-11-27 - Plant phenotyping using computer vision.
 * [greenR](https://github.com/sachit27/greenR) ⭐ 189 | 🐛 0 | 🌐 R | 📅 2026-10-02 - An R package that enables the quantification, analysis, and visualization of urban greenness within city networks.
 * [Deep Plant Phenomics](https://github.com/p2irc/deepplantphenomics) ⭐ 139 | 🐛 0 | 🌐 Python | 📅 2021-03-05 - A platform for plant phenotyping using deep learning.
-* [Helios](https://github.com/PlantSimulationLab/Helios) ⭐ 117 | 🐛 4 | 🌐 C++ | 📅 2026-11-27 - Generate and manipulate plant and other geometric objects, which can feed into biophysical model plug-ins such as radiation transfer, photosynthesis, and evapotranspiration.
-* [L-Py](https://github.com/openalea/lpy) ⭐ 101 | 🐛 17 | 🌐 C++ | 📅 2026-11-23 - L-systems were conceived as a mathematical framework for modeling growth of plants.
+* [Helios](https://github.com/PlantSimulationLab/Helios) ⭐ 118 | 🐛 4 | 🌐 C++ | 📅 2026-11-29 - Generate and manipulate plant and other geometric objects, which can feed into biophysical model plug-ins such as radiation transfer, photosynthesis, and evapotranspiration.
+* [L-Py](https://github.com/openalea/lpy) ⭐ 102 | 🐛 17 | 🌐 C++ | 📅 2026-11-23 - L-systems were conceived as a mathematical framework for modeling growth of plants.
 * [phenofit](https://github.com/eco-hydro/phenofit/) ⭐ 96 | 🐛 3 | 🌐 R | 📅 2026-07-09 - A state-of-the-art remote sensing vegetation phenology extraction package.
-* [CRootBox](https://github.com/Plant-Root-Soil-Interactions-Modelling/CPlantBox) ⭐ 81 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - The focus of CRootBox is the simulation of different types of root architecture, and to provide a generic interface for coupling with arbitrary soil/environmental models, e.g., in order to determine the impact of specific root architectures on function.
-* [plant](https://github.com/traitecoevo/plant) ⭐ 56 | 🐛 22 | 🌐 C++ | 📅 2026-11-24 - A package for modeling forest trait ecology and evolution.
+* [CRootBox](https://github.com/Plant-Root-Soil-Interactions-Modelling/CPlantBox) ⭐ 81 | 🐛 1 | 🌐 Python | 📅 2026-11-29 - The focus of CRootBox is the simulation of different types of root architecture, and to provide a generic interface for coupling with arbitrary soil/environmental models, e.g., in order to determine the impact of specific root architectures on function.
+* [plant](https://github.com/traitecoevo/plant) ⭐ 56 | 🐛 25 | 🌐 C++ | 📅 2026-11-29 - A package for modeling forest trait ecology and evolution.
 * [BioCro](https://github.com/biocro/biocro) ⭐ 52 | 🐛 30 | 🌐 C++ | 📅 2026-10-08 - A model that predicts plant growth over time given crop-specific parameters and environmental data as input.
 * [phenor](https://github.com/bluegreen-labs/phenor) ⭐ 51 | 🐛 4 | 🌐 R | 📅 2026-02-10 - The framework leverages measurements of vegetation phenology from four common phenology observation datasets combined with global retrospective and projected climate data.
 * [RBIEN](https://github.com/bmaitner/RBIEN) ⭐ 51 | 🐛 34 | 🌐 HTML | 📅 2026-04-30 - Tools for accessing the Botanical Information and Ecology Network database.
@@ -2065,12 +2066,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [MegaDetector](https://github.com/microsoft/CameraTraps/) ⭐ 1,092 | 🐛 1 | 🌐 HTML | 📅 2026-11-17 - Deep learning tools that accelerate the review of motion-triggered wildlife camera images.
 * [SpeciesNet](https://github.com/google/cameratrapai) ⭐ 594 | 🐛 2 | 🌐 Python | 📅 2026-11-25 - AI models trained to classify species in images from motion-triggered wildlife cameras.
-* [Annotation Interface for Data-driven Ecology](https://github.com/microsoft/aerial_wildlife_detection) ⭐ 250 | 🐛 29 | 🌐 Python | 📅 2026-06-10 - Tools for detecting wildlife in aerial images using active learning.
+* [Annotation Interface for Data-driven Ecology](https://github.com/microsoft/aerial_wildlife_detection) ⭐ 251 | 🐛 29 | 🌐 Python | 📅 2026-06-10 - Tools for detecting wildlife in aerial images using active learning.
 * [WildlifeDatasets](https://github.com/WildlifeDatasets/wildlife-datasets) ⭐ 221 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2026-11-27 - Pipeline for wildlife re-identification including dataset zoo, training tools and trained models.
-* [EcoAssist](https://github.com/PetervanLunteren/EcoAssist) ⭐ 208 | 🐛 1 | 🌐 Python | 📅 2026-11-27 - An open-source application designed to streamline the work of ecologists dealing with camera trap images.
+* [EcoAssist](https://github.com/PetervanLunteren/EcoAssist) ⭐ 208 | 🐛 1 | 🌐 Python | 📅 2026-11-29 - An open-source application designed to streamline the work of ecologists dealing with camera trap images.
 * [Zamba](https://github.com/drivendataorg/zamba) ⭐ 164 | 🐛 68 | 🌐 Python | 📅 2026-11-04 - A Python package for identifying hundreds of kinds of animals, training custom models, and estimating distance from camera trap videos and images.
 * [Circuitscape](https://github.com/Circuitscape/Circuitscape.jl) ⭐ 150 | 🐛 0 | 🌐 Julia | 📅 2026-11-21 - Modeling movement and gene flow of plants and animals, as well as identifying areas important for connectivity conservation.
-* [Wildbook](https://github.com/WildMeOrg/Wildbook) ⭐ 145 | 🐛 228 | 🌐 Java | 📅 2026-11-28 - Blends structured wildlife research with artificial intelligence, citizen science, and computer vision to speed population analysis and develop new insights to help fight extinction.
+* [Wildbook](https://github.com/WildMeOrg/Wildbook) ⭐ 145 | 🐛 229 | 🌐 Java | 📅 2026-11-28 - Blends structured wildlife research with artificial intelligence, citizen science, and computer vision to speed population analysis and develop new insights to help fight extinction.
 * [WildBook-ia](https://github.com/WildMeOrg/wildbook-ia) ⭐ 100 | 🐛 15 | 🌐 Python | 📅 2026-09-06 -  Builds open software and artificial intelligence for the conservation research community; pairs with the Wildbook project.
 * [PAMGuard](https://github.com/PAMGuard/PAMGuard) ⭐ 76 | 🐛 33 | 🌐 Java | 📅 2026-11-23 - World leading software for the Detection, Classification, and Localisation of marine mammal and other animal sounds.
 * [amt](https://github.com/jmsigner/amt) ⭐ 49 | 🐛 14 | 🌐 R | 📅 2026-11-06 - Make handling and analyzing animal telemetry data easier by providing functions that simplify common tasks, such as data filtering, calculation of path characteristics and home ranges, and the preparing data for more complex analyse.
@@ -2098,7 +2099,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help forecast, simulate, prepare for, manage, and recover from wildfires, and facilitate access to fire data and alerts.
 
 * [WindNinja](https://github.com/firelab/windninja) ⭐ 196 | 🐛 118 | 🌐 C++ | 📅 2026-11-27 - Computes spatially-varying wind fields for wildland fire and other applications requiring high-resolution wind predictions in complex terrain.
-* [ForeFire](https://github.com/forefireAPI/firefront) ⭐ 112 | 🐛 8 | 🌐 C++ | 📅 2026-11-27 - An open-source code for wildland fire spread models.
+* [ForeFire](https://github.com/forefireAPI/firefront) ⭐ 113 | 🐛 8 | 🌐 C++ | 📅 2026-11-27 - An open-source code for wildland fire spread models.
 * [Cell2Fire](https://github.com/cell2fire/Cell2Fire) ⭐ 88 | 🐛 17 | 🌐 Python | 📅 2026-05-15 - A cell-based forest and wildland landscape fire spread simulator.
 * [ELMFIRE](https://github.com/lautenberger/elmfire) ⭐ 75 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2026-10-25 - An operational wildland fire spread model.
 * [Mesogeos](https://github.com/Orion-AI-Lab/mesogeos) ⭐ 69 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2025-01-13 - A multi-purpose dataset for data-driven wildfire modeling in the Mediterranean.
@@ -2106,12 +2107,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Pyrovision](https://github.com/pyronear/pyro-vision) ⚠️ Archived - Computer vision library for wildfire detection.
 * [wildfire forecasting](https://github.com/ECMWFCode4Earth/wildfire-forecasting) ⭐ 57 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2022-01-23 - The project intends to reproduce the Fire Forecasting capabilities of GEFF using Deep Learning and develop further improvements in accuracy, geography and time scale through inclusion of additional variables or optimization of model architecture and hyperparameters.
 * [FIREDpy](https://github.com/earthlab/firedpy) ⭐ 57 | 🐛 29 | 🌐 Python | 📅 2026-10-26 - Classifying fire events from the Collection 6 MODIS Burned Area Product.
-* [SimFire](https://github.com/mitrefireline/simfire) ⭐ 57 | 🐛 8 | 🌐 Python | 📅 2024-11-19 - An open-source wildfire simulator written in Python and meant to be used to train reinforcement learning agents.
+* [SimFire](https://github.com/mitrefireline/simfire) ⭐ 57 | 🐛 9 | 🌐 Python | 📅 2024-11-19 - An open-source wildfire simulator written in Python and meant to be used to train reinforcement learning agents.
 * [nasa-wildfires](https://github.com/datadesk/nasa-wildfires) ⭐ 34 | 🐛 0 | 🌐 Python | 📅 2026-11-18 - Download wildfire hotspots detected by NASA satellites and the Fire Information for Resource Management System (FIRMS).
 * [NFDRS4](https://github.com/firelab/NFDRS4) ⭐ 29 | 🐛 1 | 🌐 C++ | 📅 2026-11-17 - The US National Fire Danger Rating System Version 4.0.
 * [Pyronear Risks](https://github.com/pyronear/pyro-risks) ⭐ 27 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-08-19 - The pyro-risks project aims at providing the pyronear-platform with a machine learning based wildfire forecasting capability.
 * [qgis2fds](https://github.com/firetools/qgis2fds) ⭐ 27 | 🐛 2 | 🌐 Python | 📅 2026-09-01 - Export terrain elevation, landuse, and georeferencing for computational fluid dynamics wildfire or atmospheric pollutants dispersion simulations.
-* [Planscape](https://github.com/OurPlanscape/Planscape) ⭐ 27 | 🐛 4 | 🌐 Python | 📅 2026-11-27 - Help regional planners prioritize landscape treatments for mitigating fire risk, maximizing ecological benefits and helping California′s landscapes adapt to climate change.
+* [Planscape](https://github.com/OurPlanscape/Planscape) ⭐ 27 | 🐛 4 | 🌐 Python | 📅 2026-11-29 - Help regional planners prioritize landscape treatments for mitigating fire risk, maximizing ecological benefits and helping California′s landscapes adapt to climate change.
 * [Pyretechnics](https://github.com/pyregence/pyretechnics) ⭐ 25 | 🐛 4 | 🌐 HTML | 📅 2026-11-26 - Provides modules that implement the fundamental equations used in most operational wildland fire behavior models like GridFire, ELMFIRE, FlamMap, FARSITE, FSIM, and BehavePlus.
 * [rlandfire](https://github.com/bcknr/rlandfire) ⭐ 23 | 🐛 0 | 🌐 R | 📅 2026-03-19 - Provides access to a diverse suite of spatial data layers via the LANDFIRE Product Services (LFPS) API.
 * [caliver](https://github.com/ecmwf/caliver) ⭐ 18 | 🐛 2 | 🌐 R | 📅 2026-11-20 - CALIbration and VERification of gridded fire danger models.
@@ -2134,9 +2135,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [IceNet](https://github.com/tom-andersson/icenet-paper) ⭐ 108 | 🐛 1 | 🌐 Python | 📅 2023-10-10 - Code for Seasonal Arctic sea ice forecasting with probabilistic deep learning.
 * [CICE](https://github.com/CICE-Consortium/CICE) ⭐ 79 | 🐛 105 | 🌐 Fortran | 📅 2026-11-18 - A computationally efficient model for simulating the growth, melting, and movement of polar sea ice.
-* [FESOM2](https://github.com/FESOM/fesom2) ⭐ 74 | 🐛 66 | 🌐 Fortran | 📅 2026-11-27 - Multi-resolution ocean general circulation model that solves the equations of motion describing the ocean and sea ice using finite-element and finite-volume methods on unstructured computational grids.
+* [FESOM2](https://github.com/FESOM/fesom2) ⭐ 74 | 🐛 66 | 🌐 Fortran | 📅 2026-11-29 - Multi-resolution ocean general circulation model that solves the equations of motion describing the ocean and sea ice using finite-element and finite-volume methods on unstructured computational grids.
 * [ClimaOcean.jl](https://github.com/CliMA/ClimaOcean.jl) ⭐ 66 | 🐛 151 | 🌐 Julia | 📅 2026-11-25 - A framework for realistic ocean-only and coupled ocean + sea-ice simulations driven by prescribed atmospheres and based on Oceananigans and ClimaSeaIce.
-* [COSIMA](https://github.com/COSIMA/cosima-recipes) ⭐ 62 | 🐛 36 | 🌐 Jupyter Notebook | 📅 2026-11-28 - Ocean and sea-ice model analysis tools and examples.
+* [COSIMA](https://github.com/COSIMA/cosima-recipes) ⭐ 62 | 🐛 40 | 🌐 Jupyter Notebook | 📅 2026-11-29 - Ocean and sea-ice model analysis tools and examples.
 * [Sea ice drift](https://github.com/nansencenter/sea_ice_drift) ⭐ 52 | 🐛 5 | 🌐 Python | 📅 2026-11-23 - Sea ice drift from Sentinel-1 SAR imagery using open source feature tracking.
 * [openAMUNDSEN](https://github.com/openamundsen/openamundsen) ⭐ 35 | 🐛 26 | 🌐 Python | 📅 2026-10-20 - A fully distributed model, designed primarily for resolving the mass and energy balance of snow and ice covered surfaces in mountain regions.
 * [ClimaSeaIce.jl](https://github.com/CliMA/ClimaSeaIce.jl) ⭐ 31 | 🐛 47 | 🌐 Julia | 📅 2026-11-27 - A library that empowers users to configure and run simulations of sea ice freezing, melting, and horizontal motion on the large time and spatial scales appropriate for climate modeling.
@@ -2161,19 +2162,19 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [PISM](https://github.com/pism/pism) ⭐ 127 | 🐛 44 | 🌐 C++ | 📅 2026-11-13 - The Parallel Ice Sheet Model is an open source, parallel, high-resolution ice sheet model.
 * [icepack](https://github.com/icepack/icepack) ⭐ 101 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2026-11-25 - A library for modeling the flow of ice sheets and glaciers using the finite element method.
 * [IGM](https://github.com/instructed-glacier-model/igm) ⭐ 96 | 🐛 4 | 🌐 Python | 📅 2026-11-26 - Source code of the Instructed Glacier Model (IGM).
-* [ODINN.jl](https://github.com/ODINN-SciML/ODINN.jl) ⭐ 94 | 🐛 85 | 🌐 Julia | 📅 2026-11-27 - Global glacier model using Universal Differential Equations for climate-glacier interactions.
+* [ODINN.jl](https://github.com/ODINN-SciML/ODINN.jl) ⭐ 94 | 🐛 86 | 🌐 Julia | 📅 2026-11-27 - Global glacier model using Universal Differential Equations for climate-glacier interactions.
 * [captoolkit](https://github.com/nasa-jpl/captoolkit) ⭐ 80 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-03 - NASA's Cryosphere Altimetry Processing Toolkit.
 * [PyGEM](https://github.com/PyGEM-Community/PyGEM) ⭐ 67 | 🐛 14 | 🌐 Python | 📅 2026-05-21 - An open-source glacier evolution model coded in Python that models the transient evolution of glacier.
 * [polartoolkit](https://github.com/mdtanker/polartoolkit) ⭐ 65 | 🐛 18 | 🌐 Python | 📅 2026-11-01 - A Python package with the goal of making Polar (i.e. Antarctic, Arctic, Greenland) research more efficient, reproducible, and accessible.
 * [cosipy](https://github.com/cryotools/cosipy) ⭐ 63 | 🐛 38 | 🌐 Python | 📅 2026-04-29 - Solves the energy balance at the surface and is coupled to an adaptive vertical multi-layer subsurface module.
 * [ITS\_LIVE](https://github.com/nasa-jpl/its_live) ⭐ 55 | 🐛 2 | 🌐 Python | 📅 2025-10-09 - Provide automated, low latency, global glacier flow and elevation change datasets.
-* [ISSM](https://github.com/ISSMteam/ISSM) ⭐ 50 | 🐛 0 | 🌐 C++ | 📅 2026-11-28 - A large-scale thermo-mechanical 2D/3D parallelized multi-purpose finite-element software dedicated to ice sheet and sea-level modeling.
+* [ISSM](https://github.com/ISSMteam/ISSM) ⭐ 50 | 🐛 0 | 🌐 C++ | 📅 2026-11-29 - A large-scale thermo-mechanical 2D/3D parallelized multi-purpose finite-element software dedicated to ice sheet and sea-level modeling.
 * [QGreenland](https://github.com/nsidc/qgreenland) ⭐ 49 | 🐛 98 | 🌐 Python | 📅 2026-04-30 - A free mapping tool to support interdisciplinary Greenland-focused research, teaching, decision making, and collaboration.
 * [PyTrx](https://github.com/PennyHow/PyTrx) ⭐ 48 | 🐛 3 | 🌐 Python | 📅 2026-04-15 - Its primary purpose is to obtain velocities, surface areas, and distances from oblique, optical imagery of glacial environments.
 * [DeepBedMap](https://github.com/weiji14/deepbedmap) ⭐ 47 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2022-06-17 - Using a deep neural network to better resolve the bed topography of Antarctica.
 * [ALPGM](https://github.com/JordiBolibar/ALPGM) ⭐ 45 | 🐛 3 | 🌐 Python | 📅 2024-11-06 - Regional glacier evolution model based on deep learning and parametrizations.
 * [Glacier Mapping From Satellite Imagery](https://github.com/krisrs1128/glacier_mapping) ⭐ 45 | 🐛 6 | 🌐 Python | 📅 2023-08-14 - Use computer vision to automatically segment debris and ice glaciers from satellite images.
-* [icepack](https://github.com/CICE-Consortium/Icepack) ⭐ 38 | 🐛 28 | 🌐 Fortran | 📅 2026-11-05 - Finite element modeling of glaciers and ice sheets.
+* [icepack](https://github.com/CICE-Consortium/Icepack) ⭐ 38 | 🐛 29 | 🌐 Fortran | 📅 2026-11-05 - Finite element modeling of glaciers and ice sheets.
 * [ecco\_v4\_py](https://github.com/ECCO-GROUP/ECCOv4-py) ⭐ 36 | 🐛 1 | 🌐 Python | 📅 2026-04-27 - A Python package that includes tools for loading and manipulating the ECCO v4 ocean and sea-ice state estimate.
 * [WAVI.jl](https://github.com/RJArthern/WAVI.jl) ⭐ 35 | 🐛 60 | 🌐 Julia | 📅 2026-10-31 - A fast and friendly ice sheet model, written in Julia.
 * [DeepIceDrain](https://github.com/weiji14/deepicedrain) ⭐ 32 | 🐛 12 | 🌐 Jupyter Notebook | 📅 2022-10-18 - Mapping and monitoring deep subglacial water activity in Antarctica using remote sensing and machine learning.
@@ -2186,11 +2187,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [freshwater](https://github.com/GEUS-Glaciology-and-Climate/freshwater) ⭐ 20 | 🐛 10 | 🌐 TeX | 📅 2026-07-02 - Greenland liquid water runoff from 1958 through 2019.
 * [Yelmo](https://github.com/palma-ice/yelmo) ⭐ 19 | 🐛 4 | 🌐 Fortran | 📅 2026-10-05 - A 3D ice-sheet-shelf model solving for the coupled dynamics and thermodynamics of the ice sheet system.
 * [Glacier Velocity Tracker](https://github.com/cryologger/glacier-velocity-tracker) ⭐ 19 | 🐛 0 | 🌐 C++ | 📅 2026-11-27 - A low-cost, open-source glacier velocity measurement system intended for use with Precise Point Positioning techniques.
-* [SIS2](https://github.com/NOAA-GFDL/SIS2) ⭐ 17 | 🐛 16 | 🌐 Fortran | 📅 2026-11-28 - Calculates the concentration, thickness, temperature, brine content and snow cover of an arbitrary number of ice thickness categories (including open water) as well as the motion of the complete pack.
+* [SIS2](https://github.com/NOAA-GFDL/SIS2) ⭐ 17 | 🐛 18 | 🌐 Fortran | 📅 2026-11-28 - Calculates the concentration, thickness, temperature, brine content and snow cover of an arbitrary number of ice thickness categories (including open water) as well as the motion of the complete pack.
 * [Iceberg Tracking Beacon](https://github.com/cryologger/ice-tracking-beacon) ⭐ 11 | 🐛 0 | 🌐 C++ | 📅 2026-09-10 - A low-cost, robust, and user-friendly ice drift tracking beacon based on the open-source electronics Arduino platform capable of providing long-term cryospheric observations.
 * [LIVVkit](https://github.com/LIVVkit/LIVVkit) ⭐ 9 | 🐛 14 | 🌐 JavaScript | 📅 2026-08-21 - The land ice verification and validation toolkit.
 * [GrIML](https://github.com/GEUS-Glaciology-and-Climate/GrIML) ⭐ 9 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-09-26 -  Investigating Greenland's ice-marginal lakes under a changing climate.
-* [Iceberg Locations](https://github.com/Joel-hanson/Iceberg-locations) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Antarctic large iceberg positions derived from ASCAT and OSCAT-2.
+* [Iceberg Locations](https://github.com/Joel-hanson/Iceberg-locations) ⭐ 6 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Antarctic large iceberg positions derived from ASCAT and OSCAT-2.
 * [SICE](https://github.com/GEUS-SICE/SICE) ⭐ 6 | 🐛 18 | 🌐 Shell | 📅 2024-08-16 - An automated open source processing chain to determine daily albedo and other surface properties of glaciated areas.
 * [GlaThiDa](https://gitlab.com/wgms/glathida) - Glacier Thickness Database.
 * [SICOPOLIS](https://gitlab.awi.de/sicopolis/sicopolis) - A 3-d dynamic/thermodynamic model that simulates the evolution of large ice sheets and ice caps.
@@ -2203,13 +2204,13 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [smrt](https://github.com/smrt-model/smrt) ⭐ 70 | 🐛 12 | 🌐 Python | 📅 2026-11-23 - Snow Microwave Radiative Transfer model to compute thermal emission and backscatter from snowpack.
 * [sar\_snowmelt\_timing](https://github.com/egagli/sar_snowmelt_timing) ⭐ 42 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-08-14 - Contains notebooks and tools to identify snowmelt timing using time series analysis of backscatter of Sentinel-1 C-band SAR.
-* [MuSA](https://github.com/ealonsogzl/MuSA) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2026-11-28 - A flexible data assimilation toolbox for experimental and operational snowpack reanalysis development.
+* [MuSA](https://github.com/ealonsogzl/MuSA) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2026-11-29 - A flexible data assimilation toolbox for experimental and operational snowpack reanalysis development.
 * [FSM2](https://github.com/RichardEssery/FSM2) ⭐ 33 | 🐛 4 | 🌐 Fortran | 📅 2026-04-22 - The Flexible Snow Model is a multi-physics energy balance model of snow accumulation and melt, extending the Factorial Snow Model (Essery, 2015) with additional physics, driving and output options.
 * [deep-snow](https://github.com/geo-smart/deep-snow) ⭐ 26 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-11-04 - An open-source package that provides models and workflows to estimate snow depth from Sentinel-1, Sentinel-2, SNODAS, terrain, and forest-cover inputs.
 * [BioSNICAR](https://github.com/jmcook1186/biosnicar-py) ⭐ 23 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-09-17 - Predicts the spectral albedo of snow and glacier ice between 200nm to 5000nm given information about the illumination conditions, ice structure and the type and concentration particulates.
 * [Planet Snowcover](https://github.com/acannistra/planet-snowcover) ⭐ 21 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2021-12-03 - A project that pairs airborne lidar and Planet Labs satellite imagery with cutting-edge computer vision techniques to identify snow-covered area at unprecedented spatial and temporal resolutions.
 * [Permamodel](https://github.com/permamodel/permamodel) ⭐ 21 | 🐛 7 | 🌐 Python | 📅 2025-04-26 - A collection of numerical permafrost models with a range of capability and complexity.
-* [snotelr](https://github.com/bluegreen-labs/snotelr) ⭐ 20 | 🐛 3 | 🌐 R | 📅 2026-01-11 -  R toolbox to facilitate easy SNOTEL data exploration and downloads through a convenient shiny based GUI.
+* [snotelr](https://github.com/bluegreen-labs/snotelr) ⭐ 21 | 🐛 3 | 🌐 R | 📅 2026-01-11 -  R toolbox to facilitate easy SNOTEL data exploration and downloads through a convenient shiny based GUI.
 * [From Snow to Flow](https://github.com/DOI-USGS/snow-to-flow) ⭐ 14 | 🐛 1 | 🌐 Vue | 📅 2026-09-28 - Describe important dynamics that determine how snow turns into flow, and the charts show the connection between snowpack (measured as snow water equivalent) and streamflow (measured as discharge).
 * [Snowtools](https://github.com/UMR-CNRM/snowtools) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - A Python package for pre- and post-processing of SURFEX-Crocus snow model simulations.
 * [Snow17](https://github.com/NOAA-OWP/snow17) ⭐ 8 | 🐛 21 | 🌐 Fortran | 📅 2026-11-23 - A snow accumulation and melt model that has been used by the National Weather Service since the late 1970s for operational streamflow forecasting.
@@ -2236,8 +2237,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [RiverREM](https://github.com/OpenTopography/RiverREM) ⭐ 250 | 🐛 2 | 🌐 Python | 📅 2025-05-16 - Make river relative elevation models and REM visualizations from an input digital elevation model.
 * [WaterDetect](https://github.com/cordmaur/WaterDetect) ⭐ 221 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-05-10 - End-to-end algorithm to generate open water cover mask, specially conceived for L2A Sentinel 2 imagery from MAJA1 processor, without any a priori knowledge on the scene.
 * [ParFlow](https://github.com/parflow/parflow) ⭐ 216 | 🐛 154 | 🌐 C | 📅 2026-11-24 - An open-source, modular, parallel watershed flow model.
+* [Badlands](https://github.com/badlands-model/badlands) ⭐ 201 | 🐛 10 | 🌐 Python | 📅 2026-05-01 - Basin and Landscape Dynamics is a long-term surface evolution model built to simulate landscape development, sediment transport and sedimentary basins formation from upstream regions down to marine environments.
 * [HydroShare](https://github.com/hydroshare/hydroshare) ⭐ 200 | 🐛 360 | 🌐 Python | 📅 2026-11-25 - A collaborative website for better access to data and models in the hydrologic sciences.
-* [Badlands](https://github.com/badlands-model/badlands) ⭐ 200 | 🐛 10 | 🌐 Python | 📅 2026-05-01 - Basin and Landscape Dynamics is a long-term surface evolution model built to simulate landscape development, sediment transport and sedimentary basins formation from upstream regions down to marine environments.
 * [pyOpenRiverCam](https://github.com/localdevices/pyorc) ⭐ 189 | 🐛 20 | 🌐 Python | 📅 2026-11-26 - Surface velocity, object tracking, and river flow measurements in an open-source API.
 * [Wflow](https://github.com/Deltares/Wflow.jl) ⭐ 168 | 🐛 148 | 🌐 Julia | 📅 2026-11-26 - A Julia package that provides a hydrological modeling framework, as well as several different vertical and lateral concepts that can be used to run hydrological simulations.
 * [PCR-GLOBWB\_model](https://github.com/UU-Hydro/PCR-GLOBWB_model) ⭐ 153 | 🐛 36 | 🌐 Python | 📅 2026-11-27 - A large-scale hydrological model intended for global to regional studies.
@@ -2246,7 +2247,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Lekan](https://github.com/vcloarec/ReosProject) ⭐ 126 | 🐛 24 | 🌐 C++ | 📅 2026-11-26 - Provide a software that assists the user doing hydrological and hydraulic studies for flood mapping and forecasting, hydraulic structure design, or other tasks linked to natural surface flow.
 * [pyflwdir](https://github.com/Deltares/pyflwdir) ⭐ 123 | 🐛 6 | 🌐 Python | 📅 2026-11-10 - Fast methods to work with hydro- and topography data in pure Python.
 * [RivGraph](https://github.com/VeinsOfTheEarth/RivGraph) ⭐ 111 | 🐛 3 | 🌐 Python | 📅 2026-04-22 - Extracting and quantifying graphical representations of river and delta channel networks from binary masks.
-* [SWAT+](https://github.com/swat-model/swatplus) ⭐ 91 | 🐛 73 | 🌐 Fortran | 📅 2026-11-19 - A small watershed to river basin-scale model to simulate the quality and quantity of surface and ground water and predict the environmental impact of land use, land management practices, and climate change.
+* [SWAT+](https://github.com/swat-model/swatplus) ⭐ 91 | 🐛 69 | 🌐 Fortran | 📅 2026-11-29 - A small watershed to river basin-scale model to simulate the quality and quantity of surface and ground water and predict the environmental impact of land use, land management practices, and climate change.
 * [SUMMA](https://github.com/CH-Earth/summa) ⭐ 91 | 🐛 85 | 🌐 Fortran | 📅 2026-11-26 - A hydrologic modeling framework that can be used for the systematic analysis of alternative model conceptualizations with respect to flux parameterizations, spatial configurations, and numerical solution techniques.
 * [RRMPG](https://github.com/kratzert/RRMPG) ⭐ 91 | 🐛 1 | 🌐 Python | 📅 2025-12-11 - Model the response of a catchment to meteorological input data and to forecast the river discharge.
 * [SWOT-OpenToolkit](https://github.com/SWOT-community/SWOT-OpenToolkit) ⭐ 87 | 🐛 1 | 🌐 Python | 📅 2026-02-01 - Community codes for processing SWOT data, to provide valuable data and information about the world's oceans and its terrestrial surface water such as lakes, rivers, and wetlands.
@@ -2271,10 +2272,10 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [LakeEnsemblR](https://github.com/aemon-j/LakeEnsemblR) ⭐ 50 | 🐛 8 | 🌐 R | 📅 2026-03-18 - An R package that facilitates multi-model ensembles for lake thermodynamics.
 * [SHUD](https://github.com/SHUD-System/SHUD) ⭐ 49 | 🐛 27 | 🌐 C++ | 📅 2026-10-15 - A multi-process, multi-scale integrated hydrological model using the semi-discrete Finite Volume Method.
 * [nlmod](https://github.com/gwmod/nlmod) ⭐ 45 | 🐛 69 | 🌐 Python | 📅 2026-11-25 - Python package to build, run and visualize MODFLOW 6 groundwater models in the Netherlands.
-* [The Canadian Hydrological Model](https://github.com/Chrismarsh/CHM) ⭐ 45 | 🐛 30 | 🌐 C++ | 📅 2026-11-28 - A novel modular unstructured mesh based approach for hydrological modelling.
+* [The Canadian Hydrological Model](https://github.com/Chrismarsh/CHM) ⭐ 45 | 🐛 30 | 🌐 C++ | 📅 2026-11-29 - A novel modular unstructured mesh based approach for hydrological modelling.
 * [flow-tiles](https://github.com/DOI-USGS/flow-tiles) ⭐ 45 | 🐛 5 | 🌐 R | 📅 2026-11-04 - A tile map showing a month of streamflow conditions across the U.S.
 * [eWaterCycle](https://github.com/eWaterCycle/ewatercycle) ⭐ 43 | 🐛 63 | 🌐 Python | 📅 2026-09-16 - Makes it easier to use hydrological models without having intimate knowledge about how to install and run the models.
-* [imod](https://github.com/Deltares/imod-python) ⭐ 41 | 🐛 185 | 🌐 Python | 📅 2026-11-27 - An open source project to make working with MODFLOW groundwater models in Python easier.
+* [imod](https://github.com/Deltares/imod-python) ⭐ 41 | 🐛 186 | 🌐 Python | 📅 2026-11-29 - An open source project to make working with MODFLOW groundwater models in Python easier.
 * [Raven](https://github.com/Ouranosinc/raven) ⭐ 39 | 🐛 16 | 🌐 Python | 📅 2026-11-23 - Made to help scientists run hydrological modeling experiments with climate change projections.
 * [rabpro](https://github.com/VeinsOfTheEarth/rabpro) ⭐ 39 | 🐛 11 | 🌐 Python | 📅 2026-08-17 - Delineating watershed basins and computing attribute statistics using Google Earth Engine.
 * [Xanthos](https://github.com/JGCRI/xanthos) ⭐ 39 | 🐛 19 | 🌐 Python | 📅 2024-08-15 - An open-source hydrologic model, written in Python, designed to quantify and analyze global water availability.
@@ -2307,7 +2308,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [fwapg](https://github.com/smnorris/fwapg) ⭐ 12 | 🐛 39 | 🌐 PLpgSQL | 📅 2026-11-19 - Extends British Columbia's Freshwater Atlas with PostgreSQL/PostGIS.
 * [fluvgeo](https://github.com/FluvialGeomorph/fluvgeo) ⭐ 12 | 🐛 15 | 🌐 R | 📅 2026-11-19 - An R Package for Performing Fluvial Geomrphology Analysis.
 * [Groundwater Accounting Platform](https://github.com/esassoc/qanat-community) ⭐ 10 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-05-29 - Enables water managers, landowners, and water users to track groundwater availability and usage with user-friendly dashboards and workflows.
-* [RUBEM](https://github.com/LabSid-USP/RUBEM) ⭐ 9 | 🐛 19 | 🌐 Python | 📅 2026-11-27 - A distributed hydrological model to calculate monthly flows with changes in land use over time.
+* [RUBEM](https://github.com/LabSid-USP/RUBEM) ⭐ 9 | 🐛 34 | 🌐 Python | 📅 2026-11-29 - A distributed hydrological model to calculate monthly flows with changes in land use over time.
 * [hspfbintoolbox](https://github.com/timcera/hspfbintoolbox) ⭐ 9 | 🐛 0 | 🌐 Python | 📅 2026-11-10 - A Python script and library of functions to read Hydrological Simulation Program Fortran (HSPF) binary files and print to screen.
 * [Niche Vlaanderen](https://github.com/inbo/niche_vlaanderen) ⭐ 9 | 🐛 7 | 🌐 AGS Script | 📅 2026-07-14 - A hydro-ecological model that predicts the potential occurrence of (ground)water-dependent vegetation types in an area based on information about the (abiotic) site conditions.
 * [SOILWAT2](https://github.com/DrylandEcology/SOILWAT2) ⭐ 8 | 🐛 43 | 🌐 C | 📅 2026-11-20 - An ecosystem water balance simulation model.
@@ -2328,11 +2329,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools implement numerical ocean models using physics and fluid dynamics; help interface with ocean modelling tools workflows; and facilitate downloading, reading, and manipulating observed and simulated ocean data.
 
-* [Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,458 | 🐛 437 | 🌐 Julia | 📅 2026-11-28 - Fast and friendly fluid dynamics on CPUs and GPUs.
+* [Oceananigans.jl](https://github.com/CliMA/Oceananigans.jl) ⭐ 1,458 | 🐛 443 | 🌐 Julia | 📅 2026-11-28 - Fast and friendly fluid dynamics on CPUs and GPUs.
 * [MITgcm](https://github.com/MITgcm/MITgcm) ⭐ 414 | 🐛 152 | 🌐 Fortran | 📅 2026-11-23 - A flexible non-hydrostatic formulation that efficiently simulates fluid phenomena over a wide range of scales.
 * [Veros](https://github.com/team-ocean/veros) ⭐ 403 | 🐛 43 | 🌐 Python | 📅 2026-11-27 - Powerful tool that makes high-performance ocean modeling approachable and fun.
 * [pyroms](https://github.com/ESMG/pyroms) ⭐ 160 | 🐛 28 | 🌐 Python | 📅 2023-12-13 - A collection of tools to process input and output files from the Regional Ocean Modeling System.
 * [ROMS](https://github.com/myroms/roms) ⭐ 149 | 🐛 4 | 🌐 Fortran | 📅 2026-11-28 - A free-surface, terrain-following, primitive equations ocean model widely used by the scientific community for a diverse range of applications.
+* [FABM](https://github.com/fabm-model/fabm) ⭐ 97 | 🐛 10 | 🌐 Fortran | 📅 2026-11-26 - A Fortran framework for biogeochemical models of marine and freshwater systems that lets them be coupled to a wide range of hydrodynamic models, including 0D, 1D and 3D models.
 * [Clawpack](https://github.com/clawpack/geoclaw) ⭐ 95 | 🐛 117 | 🌐 Fortran | 📅 2026-11-24 - 2d depth-averaged shallow water equations for flow over varying topography.
 * [MOM5](https://github.com/mom-ocean/MOM5) ⭐ 91 | 🐛 72 | 🌐 Fortran | 📅 2024-09-17 - A numerical ocean model based on the hydrostatic primitive equations.
 * [Mohid](https://github.com/Mohid-Water-Modelling-System/Mohid) ⭐ 89 | 🐛 16 | 🌐 Fortran | 📅 2026-11-18 - A modular finite volumes water-modeling system written in ANSI-Fortran95 using an Object-oriented programming philosophy, integrating diverse mathematical models and supporting graphical user interfaces that manage all the pre- and post-processing.
@@ -2343,7 +2345,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [TrackEddy](https://github.com/josuemtzmo/trackeddy) ⭐ 54 | 🐛 11 | 🌐 Python | 📅 2024-10-24 - Used to investigate trends of eddy kinetic energy in the ocean using satellite sea surface height anomaly.
 * [MagicBathyNet](https://github.com/pagraf/MagicBathyNet) ⭐ 54 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2026-03-02 - A Multimodal Remote Sensing Dataset for Benchmarking Learning-based Bathymetry and Pixel-based Classification in Shallow Waters.
 * [Samudra](https://github.com/suryadheeshjith/Samudra) ⭐ 41 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2025-06-22 - Efficiently emulates the ocean component of a state-of-the-art climate model, accurately reproducing key ocean variables including sea surface height, horizontal velocities, temperature, and salinity, across their full depth.
-* [MOM6](https://github.com/NOAA-GFDL/MOM6) ⭐ 39 | 🐛 68 | 🌐 Fortran | 📅 2026-11-24 - A numerical representation of the ocean fluid with applications from the process scale to the planetary circulation scale.
+* [MOM6](https://github.com/NOAA-GFDL/MOM6) ⭐ 39 | 🐛 69 | 🌐 Fortran | 📅 2026-11-24 - A numerical representation of the ocean fluid with applications from the process scale to the planetary circulation scale.
 * [HYCOM](https://github.com/HYCOM/HYCOM-src) ⭐ 39 | 🐛 0 | 🌐 Fortran | 📅 2026-05-28 - A three-dimensional depiction of the ocean state at fine resolution in real time, provision of boundary conditions for coastal and regional models, and provision of oceanic boundary conditions for a global coupled ocean-atmosphere prediction model.
 * [MITgcm.jl](https://github.com/gaelforget/MITgcm.jl) ⭐ 37 | 🐛 9 | 🌐 Julia | 📅 2026-10-13 - Julia interface to MITgcm that allows user not only to analyze model output, but also to download the source code, build the model executable, modify run-time parameters, run model simulations, or verify model results against a benchmark.
 * [CDFTOOLS](https://github.com/meom-group/CDFTOOLS) ⭐ 37 | 🐛 33 | 🌐 Fortran | 📅 2026-05-21 - A Fortran package for analysis and diagnostics on NEMO ocean model output.
@@ -2351,7 +2353,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Bergen Layered Ocean Model](https://github.com/NorESMhub/BLOM) ⭐ 26 | 🐛 44 | 🌐 Fortran | 📅 2026-11-18 - Employs an isopycnic vertical coordinate, with near-isopycnic interior layers and variable density layers in the surface mixed boundary layer.
 * [MOHID-Lagrangian](https://github.com/Mohid-Water-Modelling-System/MOHID-Lagrangian) ⭐ 25 | 🐛 6 | 🌐 C | 📅 2026-11-06 - Mainly developed for oceanographic and fluvial modeling, application to atmospheric and other planetary settings should be trivial.
 * [xoa](https://github.com/shom-fr/xoa) ⭐ 9 | 🐛 5 | 🌐 Python | 📅 2026-11-26 - Intended to help reading and manipulating observed and simulated ocean data.
-* [SalishSeaNowcast](https://github.com/SalishSeaCast/SalishSeaNowcast) ⭐ 6 | 🐛 31 | 🌐 Python | 📅 2026-11-27 - A collection of Python modules associated with running the SalishSeaCast ocean models system of daily nowcasts and forecasts.
+* [SalishSeaNowcast](https://github.com/SalishSeaCast/SalishSeaNowcast) ⭐ 6 | 🐛 31 | 🌐 Python | 📅 2026-11-29 - A collection of Python modules associated with running the SalishSeaCast ocean models system of daily nowcasts and forecasts.
 * [NEMO](https://forge.nemo-ocean.eu/nemo/nemo) - Nucleus for European Modelling of the Ocean is a state-of-the-art modeling framework for research activities and forecasting services in ocean and climate sciences.
 * [GOLD](https://code.google.com/archive/p/gold-omod/) - Stands for Generalized Ocean Layer Dynamics and is a hybrid coordinate finite volume ocean model code funded by NOAA and developed by the ocean group at NOAA-GFDL and Princeton University.
 * [CROCO](https://gitlab.inria.fr/croco-ocean/croco) -  Oceanic modeling system resolving very fine scales (especially in the coastal area), and their interactions with larger scales.
@@ -2364,8 +2366,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [leaflet-velocity](https://github.com/onaci/leaflet-velocity) ⭐ 666 | 🐛 27 | 🌐 JavaScript | 📅 2023-10-19 - Create a canvas visualization layer for direction and intensity of arbitrary velocities (e.g. wind, ocean current).
 * [parcels](https://github.com/OceanParcels/parcels) ⭐ 375 | 🐛 64 | 🌐 Python | 📅 2026-11-26 - Can be used to track passive and active particulates such as water, plankton, plastic and fish.
-* [OpenDrift](https://github.com/OpenDrift/opendrift) ⭐ 339 | 🐛 105 | 🌐 Python | 📅 2026-11-19 - A software for modeling the trajectories and fate of objects or substances drifting in the ocean, or even in the atmosphere.
-* [PyFES](https://github.com/CNES/aviso-fes) ⭐ 144 | 🐛 1 | 🌐 C++ | 📅 2026-11-28 - The prediction of tides is based on the principle of harmonic analysis, a method developed into a practical application by Sir William Thomson (Lord Kelvin) around 1867.
+* [OpenDrift](https://github.com/OpenDrift/opendrift) ⭐ 340 | 🐛 105 | 🌐 Python | 📅 2026-11-19 - A software for modeling the trajectories and fate of objects or substances drifting in the ocean, or even in the atmosphere.
+* [PyFES](https://github.com/CNES/aviso-fes) ⭐ 144 | 🐛 0 | 🌐 C++ | 📅 2026-11-29 - The prediction of tides is based on the principle of harmonic analysis, a method developed into a practical application by Sir William Thomson (Lord Kelvin) around 1867.
 * [wavespectra](https://github.com/wavespectra/wavespectra) ⭐ 116 | 🐛 5 | 🌐 Python | 📅 2026-11-16 - An open source project for working with ocean wave spectral data.
 * [eo-tides](https://github.com/GeoscienceAustralia/eo-tides) ⭐ 110 | 🐛 13 | 🌐 Python | 📅 2026-11-24 - Provides powerful parallelized tools for integrating satellite Earth observation data with tide modelling.
 * [dorado](https://github.com/passaH2O/dorado) ⭐ 67 | 🐛 0 | 🌐 Python | 📅 2026-07-07 - Simulating passive Lagrangian particle transport over flow-fields from any 2D shallow-water hydrodynamic model using a weighted random walk methodology.
@@ -2382,7 +2384,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate ocean carbonate systems, seawater properties, and ocean heatwaves, and model interactions between the ocean and atmosphere.
 
-* [marineHeatWaves](https://github.com/ecjoliver/marineHeatWaves) ⭐ 192 | 🐛 10 | 🌐 Python | 📅 2024-07-16 - A module for Python which implements the Marine Heatwave definition of Hobday et al. (2016).
+* [marineHeatWaves](https://github.com/ecjoliver/marineHeatWaves) ⭐ 193 | 🐛 10 | 🌐 Python | 📅 2024-07-16 - A module for Python which implements the Marine Heatwave definition of Hobday et al. (2016).
 * [GSW-Python](https://github.com/TEOS-10/GSW-Python) ⭐ 185 | 🐛 7 | 🌐 C | 📅 2026-11-27 - This Python implementation of the Thermodynamic Equation of Seawater 2010.
 * [PyCO2SYS](https://github.com/mvdh7/PyCO2SYS) ⭐ 65 | 🐛 3 | 🌐 Python | 📅 2026-11-09 - Marine carbonate system calculations in Python.
 * [m\_mhw](https://github.com/ZijieZhaoMMHW/m_mhw1.0) ⭐ 61 | 🐛 17 | 🌐 MATLAB | 📅 2026-11-27 - Detect and analyse spatial marine heatwaves.
@@ -2413,7 +2415,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [OceanMesh2D](https://github.com/CHLNDDEV/OceanMesh2D) ⭐ 255 | 🐛 27 | 🌐 MATLAB | 📅 2026-08-18 - Precise distance-based two-dimensional automated mesh generation toolbox intended for coastal ocean/shallow water flow models.
 * [OpenCTD](https://github.com/OceanographyforEveryone/OpenCTD) ⭐ 229 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-06-21 - A low-cost, open-source CTD designed for budget-restricted scientists, educators, and researchers working in nearshore coastal ecosystems.
 * [COAWST](https://github.com/DOI-USGS/COAWST) ⭐ 163 | 🐛 190 | 🌐 Fortran | 📅 2026-10-29 - Combines many sophisticated systems that each provide relative earth-system components necessary to investigate the dynamics of coastal storm impacts.
-* [REEF3D](https://github.com/REEF3D/REEF3D) ⭐ 137 | 🐛 19 | 🌐 C++ | 📅 2026-11-28 - An efficiently parallelized hydrodynamics framework with a focus on coastal, marine and hydraulic engineering flows.
+* [REEF3D](https://github.com/REEF3D/REEF3D) ⭐ 137 | 🐛 19 | 🌐 C++ | 📅 2026-11-29 - An efficiently parallelized hydrodynamics framework with a focus on coastal, marine and hydraulic engineering flows.
 * [OSMCoastline](https://github.com/osmcode/osmcoastline) ⭐ 127 | 🐛 2 | 🌐 C++ | 📅 2026-10-19 - Extracts the coastline data from an OSM planet file and assembles all the pieces into polygons for use in map renderers.
 * [CoastSeg](https://github.com/SatelliteShorelines/CoastSeg) ⭐ 95 | 🐛 9 | 🌐 Jupyter Notebook | 📅 2026-10-10 - An interactive browser-based program that aims to broaden the adoption of satellite-derived shoreline detection and coastal landcover mapping workflows among coastal scientists and coastal resource management practitioners.
 * [Thetis](https://github.com/thetisproject/thetis) ⭐ 86 | 🐛 37 | 🌐 Python | 📅 2026-11-25 - An unstructured grid coastal ocean model built using the Firedrake finite element framework.
@@ -2423,7 +2425,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [py-wave-runup](https://github.com/chrisleaman/py-wave-runup) ⭐ 47 | 🐛 23 | 🌐 Python | 📅 2026-04-13 - A Python module which makes it easy for coastal engineers and scientists to test and use various empirical wave runup models which have been published in literature.
 * [AeoLiS](https://github.com/openearth/aeolis-python) ⭐ 44 | 🐛 70 | 🌐 Jupyter Notebook | 📅 2026-11-10 - Simulating aeolian sediment transport in situations where supply-limiting factors are important, like in coastal environments.
 * [PySAMOSA](https://github.com/floschl/pysamosa) ⭐ 38 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-03-03 - A Python-based software for processing open ocean and coastal waveforms from SAR satellite altimetry to measure sea surface heights, wave heights, and wind speed for the oceans and inland waters.
-* [marola](https://github.com/marola-dev/marola) ⭐ 21 | 🐛 61 | 🌐 Scala | 📅 2026-11-28 - A citizen-science ocean guide that combines open sea, weather and tide forecasts with official bathing-water quality bulletins to rank Brazilian beaches, with a deterministic safety veto and locally run LLM explanations.
+* [marola](https://github.com/marola-dev/marola) ⭐ 21 | 🐛 62 | 🌐 Scala | 📅 2026-11-29 - A citizen-science ocean guide that combines open sea, weather and tide forecasts with official bathing-water quality bulletins to rank Brazilian beaches, with a deterministic safety veto and locally run LLM explanations.
 * [IOOS Cloud Sandbox](https://github.com/ioos/Cloud-Sandbox) ⭐ 16 | 🐛 23 | 🌐 Jupyter Notebook | 📅 2026-10-30 - A collaborative platform to develop regional coastal models.
 * [baytrends](https://github.com/tetratech/baytrends) ⭐ 12 | 🐛 14 | 🌐 HTML | 📅 2026-02-24 - Evaluate long-term trends in the Chesapeake Bay using a Generalized Additive Modeling approach.
 * [BayDeltaSCHISM](https://github.com/CADWRDeltaModeling/BayDeltaSCHISM) ⭐ 11 | 🐛 31 | 🌐 LLVM | 📅 2026-11-24 - An application of the 3D open source SCHISM hydrodynamic and water quality suite to the San Francisco Bay Delta estuary.
@@ -2440,7 +2442,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [cmocean](https://github.com/matplotlib/cmocean) ⭐ 275 | 🐛 17 | 🌐 Python | 📅 2024-11-18 - Colormap setup for standardizing commonly-plotting oceanographic variables.
 * [argopy](https://github.com/euroargodev/argopy) ⭐ 234 | 🐛 54 | 🌐 Python | 📅 2026-11-27 - A global network of nearly 4000 autonomous probes measuring pressure, temperature and salinity from the surface to 2000m depth every 10 days.
-* [pyTMD](https://github.com/tsutterley/pyTMD) ⭐ 214 | 🐛 18 | 🌐 Python | 📅 2026-11-24 - Python-based tidal prediction software for estimating ocean, load, solid Earth and pole tides.
+* [pyTMD](https://github.com/tsutterley/pyTMD) ⭐ 214 | 🐛 17 | 🌐 Python | 📅 2026-11-29 - Python-based tidal prediction software for estimating ocean, load, solid Earth and pole tides.
 * [VAPOR](https://github.com/NCAR/VAPOR) ⭐ 213 | 🐛 348 | 🌐 C++ | 📅 2026-10-12 - The Visualization and Analysis Platform for Ocean, Atmosphere and Solar Researchers.
 * [oce](https://github.com/dankelley/oce) ⭐ 165 | 🐛 17 | 🌐 R | 📅 2026-10-30 - An R package for oceanographic processing.
 * [ERDDAP](https://github.com/ERDDAP/erddap) ⭐ 125 | 🐛 48 | 🌐 Java | 📅 2026-11-25 - Makes ocean and hydrology data easy to find, subset, visualize, and download.
@@ -2458,14 +2460,14 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Hydropandas](https://github.com/ArtesiaWater/hydropandas) ⭐ 75 | 🐛 29 | 🌐 Python | 📅 2026-11-16 - A Python package for reading, analyzing, and writing hydrological time series from a Pandas DataFrame, with all of its wonderful features, and extended with custom methods and attributes related to hydrological time series.
 * [IOOS QC](https://github.com/ioos/ioos_qc) ⭐ 71 | 🐛 20 | 🌐 Python | 📅 2026-11-19 - Collection of utilities, scripts and tests to assist in automated quality assurance and quality control for oceanographic datasets and observing systems.
 * [StreamCat](https://github.com/USEPA/StreamCat) ⭐ 58 | 🐛 39 | 🌐 Python | 📅 2026-02-25 - Provides summaries of natural and anthropogenic landscape features for \~2.65 million streams, and their associated catchments, within the conterminous USA.
-* [Ocean-Data-Map-Project](https://github.com/DFO-Ocean-Navigator/Ocean-Data-Map-Project) ⭐ 57 | 🐛 43 | 🌐 Python | 📅 2026-11-27 - A Data Visualization tool that enables users to discover and view 3D ocean model output quickly and easily.
+* [Ocean-Data-Map-Project](https://github.com/DFO-Ocean-Navigator/Ocean-Data-Map-Project) ⭐ 57 | 🐛 43 | 🌐 Python | 📅 2026-11-29 - A Data Visualization tool that enables users to discover and view 3D ocean model output quickly and easily.
 * [Ferret](https://github.com/NOAA-PMEL/Ferret) ⭐ 54 | 🐛 589 | 🌐 Fortran | 📅 2020-12-14 - An interactive computer visualization and analysis environment designed to meet the needs of oceanographers and meteorologists analyzing large and complex gridded datasets.
 * [OpenDCS](https://github.com/opendcs/opendcs) ⭐ 53 | 🐛 437 | 🌐 Java | 📅 2026-11-28 - Open Data Collection System for Hydro/Meteorologic Data.
 * [hddtools](https://github.com/ropensci/hddtools) ⚠️ Archived - An open source project designed to facilitate access to a variety of online open data sources relevant for hydrologists and, in general, environmental scientists and practitioners.
 * [STOQS](https://github.com/stoqs/stoqs) ⭐ 45 | 🐛 36 | 🌐 Jupyter Notebook | 📅 2026-06-12 - Geospatial database visualization software for oceanographic measurement data.
 * [Ocean Data and Information System](https://github.com/iodepo/odis-arch) ⭐ 45 | 🐛 282 | 🌐 Jupyter Notebook | 📅 2026-11-01 - The Ocean InfoHub facilitates access to global oceans information, data and knowledge products for management and sustainable development.
 * [CopernicusMarine](https://github.com/pepijn-devries/CopernicusMarine) ⭐ 40 | 🐛 2 | 🌐 R | 📅 2026-10-12 - Subset and download marine data from the EU Copernicus Marine Service Information to import data on the physical and biogeochemical state of the oceans without the need for external software.
-* [Hydrocron](https://github.com/podaac/hydrocron) ⭐ 34 | 🐛 37 | 🌐 Python | 📅 2026-11-25 - An API that repackages hydrology datasets from the Surface Water and Ocean Topography satellite into formats that make time-series analysis easier.
+* [Hydrocron](https://github.com/podaac/hydrocron) ⭐ 34 | 🐛 38 | 🌐 Python | 📅 2026-11-25 - An API that repackages hydrology datasets from the Surface Water and Ocean Topography satellite into formats that make time-series analysis easier.
 * [grundwasser-data](https://github.com/correctiv/grundwasser-data) ⭐ 30 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-02-15 - A Germany-wide analysis of groundwater levels between 1990 and 2021.
 * [NDBC API](https://github.com/CDJellen/ndbc-api) ⭐ 27 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-08 - A Python API for retrieving meteorological and oceanographic data from the National Data Buoy Center.
 * [OceansDB](https://github.com/castelao/oceansdb) ⭐ 26 | 🐛 7 | 🌐 Python | 📅 2023-02-22 - A database of marine reference data like climatologies and bathymetry.
@@ -2504,21 +2506,21 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These projects implement atmospheric circulation models, and help simulate various aspects of atmospheric interactions.
 
 * [Aurora](https://github.com/microsoft/aurora) ⭐ 1,052 | 🐛 66 | 🌐 Python | 📅 2026-11-04 - An atmospheric foundation machine learning model initially trained on vast amounts of data to predict atmospheric variables like temperature, which can then be adapted to specialized atmospheric forecasting tasks with relatively little additional data.
-* [Project Horus](https://github.com/projecthorus/radiosonde_auto_rx) ⭐ 631 | 🐛 28 | 🌐 C | 📅 2026-11-28 - A Amateur Radio High Altitude Ballooning project.
+* [Project Horus](https://github.com/projecthorus/radiosonde_auto_rx) ⭐ 632 | 🐛 28 | 🌐 C | 📅 2026-11-28 - A Amateur Radio High Altitude Ballooning project.
 * [SpeedyWeather.jl](https://github.com/SpeedyWeather/SpeedyWeather.jl) ⭐ 583 | 🐛 120 | 🌐 Julia | 📅 2026-11-27 - A global spectral atmospheric model with simple physics which is developed as a research playground with an everything-flexible attitude as long as it is speedy.
 * [SHARPpy](https://github.com/sharppy/SHARPpy) ⭐ 276 | 🐛 64 | 🌐 Python | 📅 2023-04-07 - A collection of open source sounding and hodograph analysis routines, a sounding plotting package, and an interactive, cross-platform application for analyzing real-time soundings all written in Python.
-* [ACE](https://github.com/ai2cm/ace) ⭐ 264 | 🐛 226 | 🌐 Python | 📅 2026-11-28 - A 200M-parameter, autoregressive machine learning emulator of an existing comprehensive 100-km resolution global atmospheric model.
+* [ACE](https://github.com/ai2cm/ace) ⭐ 265 | 🐛 226 | 🌐 Python | 📅 2026-11-29 - A 200M-parameter, autoregressive machine learning emulator of an existing comprehensive 100-km resolution global atmospheric model.
 * [ACT](https://github.com/ARM-DOE/ACT) ⭐ 199 | 🐛 16 | 🌐 Python | 📅 2026-11-27 - The Atmospheric data Community Toolkit is an open source Python toolkit for working with atmospheric time-series datasets of varying dimensions.
 * [ANEMOI](https://github.com/ecmwf/anemoi) ⭐ 164 | 🐛 17 | 🌐 Python | 📅 2026-11-26 - An open-source, Python-based framework developed collaboratively by ECMWF and several European national meteorological services. It is designed to facilitate the development, training, and deployment of machine learning (ML) models for weather forecasting. As an 'end to end' framework, it provides a comprehensive toolkit that spans data preparation, model training, and inference, enabling meteorological organizations to leverage their own data for ML-based weather prediction.
-* [MicroHH](https://github.com/microhh/microhh) ⭐ 164 | 🐛 55 | 🌐 C++ | 📅 2026-11-18 - A computational fluid dynamics code designed to simulate turbulent flows in the atmosphere using the Direct Numerical Simulation and Large-Eddy Simulation techniques.
+* [MicroHH](https://github.com/microhh/microhh) ⭐ 164 | 🐛 55 | 🌐 C++ | 📅 2026-11-29 - A computational fluid dynamics code designed to simulate turbulent flows in the atmosphere using the Direct Numerical Simulation and Large-Eddy Simulation techniques.
 * [Isca](https://github.com/ExeClim/Isca) ⭐ 162 | 🐛 83 | 🌐 Fortran | 📅 2026-08-13 - A framework for the idealized modeling of the global circulation of planetary atmospheres at varying levels of complexity and realism.
-* [ClimaAtmos.jl](https://github.com/CliMA/ClimaAtmos.jl) ⭐ 134 | 🐛 99 | 🌐 Julia | 📅 2026-11-28 - A library for building atmospheric circulation models that is designed from the outset to leverage data assimilation and machine learning tools.
+* [ClimaAtmos.jl](https://github.com/CliMA/ClimaAtmos.jl) ⭐ 134 | 🐛 100 | 🌐 Julia | 📅 2026-11-29 - A library for building atmospheric circulation models that is designed from the outset to leverage data assimilation and machine learning tools.
 * [FastEddy](https://github.com/NCAR/FastEddy-model) ⭐ 134 | 🐛 5 | 🌐 C | 📅 2026-11-06 - Leverage fast, energy-efficient GPU computing to expand LES use in research and enable microscale and multiscale turbulence-resolving boundary-layer modeling for local weather prediction and practical science and engineering applications.
-* [LROSE](https://github.com/ncar/lrose-core) ⭐ 120 | 🐛 27 | 🌐 C++ | 📅 2026-11-28 - The Lidar Radar Open Software Environment for Atmospheric Science.
+* [LROSE](https://github.com/ncar/lrose-core) ⭐ 120 | 🐛 27 | 🌐 C++ | 📅 2026-11-29 - The Lidar Radar Open Software Environment for Atmospheric Science.
 * [pyglow](https://github.com/timduly4/pyglow) ⭐ 117 | 🐛 29 | 🌐 Fortran | 📅 2023-05-02 - A Python module that wraps several upper atmosphere climatological models written in FORTRAN.
-* [Breeze.jl](https://github.com/NumericalEarth/Breeze.jl) ⭐ 93 | 🐛 138 | 🌐 Julia | 📅 2026-11-28 - Limited area LES-to-mesoscale atmosphere simulations based on Oceananigans.
+* [Breeze.jl](https://github.com/NumericalEarth/Breeze.jl) ⭐ 93 | 🐛 140 | 🌐 Julia | 📅 2026-11-29 - Limited area LES-to-mesoscale atmosphere simulations based on Oceananigans.
 * [SounderPy](https://github.com/kylejgillett/sounderpy) ⭐ 86 | 🐛 7 | 🌐 Python | 📅 2026-11-27 - A Python package that helps you to access and plot vertical profile data for meteorological analysis.
-* [Mission Support System](https://github.com/Open-MSS/MSS) ⭐ 81 | 🐛 211 | 🌐 Python | 📅 2026-11-28 - A collaboration server to plan atmospheric research flights.
+* [Mission Support System](https://github.com/Open-MSS/MSS) ⭐ 81 | 🐛 204 | 🌐 Python | 📅 2026-11-29 - A collaboration server to plan atmospheric research flights.
 * [typhon](https://github.com/atmtools/typhon) ⭐ 62 | 🐛 12 | 🌐 Python | 📅 2026-10-28 - A collection of tools for atmospheric research with Python 3.
 * [xinvert](https://github.com/miniufo/xinvert) ⭐ 61 | 🐛 3 | 🌐 Python | 📅 2026-11-06 - A Python package to invert or solve many classical problems in atmospheric sciences and physical oceanography.
 * [CIS](https://github.com/cedadev/cis) ⭐ 46 | 🐛 18 | 🌐 Python | 📅 2023-11-02 - An open source command-line tool for easy collocation, visualization, analysis, and comparison of diverse gridded and ungridded datasets used in the atmospheric science.
@@ -2548,11 +2550,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools help model particle dispersion in the atmosphere to determine where particles will travel or initially originated from.
 
 * [WAM2layers](https://github.com/WAM2layers/WAM2layers) ⭐ 77 | 🐛 35 | 🌐 Python | 📅 2026-10-09 - Used to determine where precipitation originally evaporated (backtracking), or where evaporated moisture eventually ends up (forward tracking).
-* [MPTRAC](https://github.com/slcs-jsc/mptrac) ⭐ 61 | 🐛 30 | 🌐 C | 📅 2026-11-28 - A Lagrangian particle dispersion model for the analysis of atmospheric transport processes in the free troposphere and stratosphere.
+* [MPTRAC](https://github.com/slcs-jsc/mptrac) ⭐ 61 | 🐛 30 | 🌐 C | 📅 2026-11-29 - A Lagrangian particle dispersion model for the analysis of atmospheric transport processes in the free troposphere and stratosphere.
 * [CloudDrift](https://github.com/Cloud-Drift/clouddrift) ⭐ 46 | 🐛 63 | 🌐 Python | 📅 2026-11-24 - Accelerates the use of Lagrangian data for atmospheric, oceanic, and climate sciences.
 * [IPART](https://github.com/ihesp/IPART) ⭐ 35 | 🐛 12 | 🌐 Python | 📅 2023-07-13 - A Python package for automated Atmospheric River (AR) detection, axis finding and AR tracking from gridded Integrated Vapor Transport data.
 * [SNAP](https://github.com/metno/snap) ⭐ 27 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-11-16 - A lagrangian type atmospheric dispersion model specialized on modelling dispersion of radioactive debris.
-* [GRAL](https://github.com/GralDispersionModel/GRAL) ⭐ 25 | 🐛 0 | 🌐 C# | 📅 2026-11-26 - A Lagrangian dispersion model with reasonable demands on computational times and sensible accuracy.
+* [GRAL](https://github.com/GralDispersionModel/GRAL) ⭐ 25 | 🐛 1 | 🌐 C# | 📅 2026-11-26 - A Lagrangian dispersion model with reasonable demands on computational times and sensible accuracy.
 * [GasDispersion.jl](https://github.com/aefarrell/GasDispersion.jl) ⭐ 18 | 🐛 2 | 🌐 Julia | 📅 2026-11-28 - A set of tools for atmospheric dispersion modeling of gaseous releases, such as might occur during an emergency at a chemical plant or more routinely from a stack.
 * [Flexpart](https://gitlab.phaidra.org/flexpart/flexpart) - A Lagrangian transport and dispersion model suitable for the simulation of a large range of atmospheric transport processes.
 
@@ -2577,7 +2579,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [PyFLEXTRKR](https://github.com/FlexTRKR/PyFLEXTRKR) ⭐ 118 | 🐛 15 | 🌐 Jupyter Notebook | 📅 2026-10-20 - A Flexible Feature Tracking Python Software for Convective Cloud Analysis.
 * [F0AM](https://github.com/AirChem/F0AM) ⭐ 84 | 🐛 0 | 🌐 MATLAB | 📅 2025-11-13 - Framework for 0-D Atmospheric Modeling.
 * [AtChem2](https://github.com/AtChem/AtChem2) ⭐ 73 | 🐛 39 | 🌐 Fortran | 📅 2026-11-16 - Primarily designed to use the Master Chemical Mechanism, a near-explicit chemical mechanism which describes the gas-phase oxidation of volatile organic compounds in the lower atmosphere.
-* [CloudMicrophysics.jl](https://github.com/CliMA/CloudMicrophysics.jl) ⭐ 58 | 🐛 36 | 🌐 Julia | 📅 2026-11-28 - Provides a library of cloud microphysics and aerosol parameterizations for the CliMA Earth System Model.
+* [CloudMicrophysics.jl](https://github.com/CliMA/CloudMicrophysics.jl) ⭐ 58 | 🐛 37 | 🌐 Julia | 📅 2026-11-29 - Provides a library of cloud microphysics and aerosol parameterizations for the CliMA Earth System Model.
 * [CloudnetPy](https://github.com/actris-cloudnet/cloudnetpy) ⭐ 54 | 🐛 1 | 🌐 Python | 📅 2026-11-26 - A Python software designed for producing vertical profiles of cloud properties from ground-based remote sensing measurements.
 * [MONET](https://github.com/noaa-oar-arl/MONET) ⭐ 49 | 🐛 7 | 🌐 Python | 📅 2026-11-04 - An open-source project and Python package that aims to create a common platform for atmospheric composition data analysis for weather and air quality models.
 * [py-smps](https://github.com/quant-aq/py-smps) ⭐ 41 | 🐛 10 | 🌐 Python | 📅 2026-07-10 - Python package for analyzing and visualizing size-resolved aerosol data from a variety of aerosol sizing instruments.
@@ -2590,7 +2592,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [CAMP](https://github.com/open-atmos/camp) ⭐ 20 | 🐛 8 | 🌐 Fortran | 📅 2026-07-13 - Allows a given chemical mechanism to be solved in atmospheric models with different aerosol representations.
 * [MUSICA](https://github.com/NCAR/musica) ⭐ 20 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2026-11-19 - A collection of modeling software, tools, and grids, that allow for robust modeling of chemistry in Earth's atmosphere.
 * [EUREC4A Intake catalogue](https://github.com/eurec4a/eurec4a-intake) ⭐ 17 | 🐛 13 | 🌐 Python | 📅 2026-08-06 - Access to data from the EUREC4A field campaign, which aims to improve the understanding of the interplay between clouds, convection and circulation and their role in climate change.
-* [Particula](https://github.com/uncscode/particula) ⭐ 12 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - An Python-based aerosol simulator. Particula captures gas-particle interactions, transformations, and dynamics to power predictive aerosol science.
+* [Particula](https://github.com/uncscode/particula) ⭐ 12 | 🐛 2 | 🌐 Python | 📅 2026-11-29 - An Python-based aerosol simulator. Particula captures gas-particle interactions, transformations, and dynamics to power predictive aerosol science.
 * [dwarf-p-cloudsc](https://github.com/ecmwf-ifs/dwarf-p-cloudsc) ⭐ 11 | 🐛 10 | 🌐 Fortran | 📅 2026-09-02 - Standalone mini-app of the ECMWF cloud microphysics parameterization.
 * [UWLCM](https://github.com/igfuw/UWLCM) ⭐ 11 | 🐛 36 | 🌐 C++ | 📅 2026-06-24 - A tool for numerical modeling of clouds using LES model of turbulence and Lagrangian cloud microphysics.
 * [SSH-aerosol](https://github.com/sshaerosol/ssh-aerosol) ⭐ 11 | 🐛 1 | 🌐 C++ | 📅 2025-05-12 - This model represents the physico chemical transformation undergone by aerosols in the troposphere.
@@ -2602,47 +2604,47 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help forecast and model meteorological phenomena; visualize and display meteorological data; and run diagnostics and verifications for weather models.
 
-* [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐ 12,157 | 🐛 110 | 🌐 Kotlin | 📅 2026-11-28 - A feature-rich weather app with good visualizations and more than 50 sources.
-* [GraphCast](https://github.com/google-deepmind/graphcast) ⭐ 7,764 | 🐛 82 | 🌐 Python | 📅 2026-09-04 - Learning skillful medium-range global weather forecasting.
-* [Open-Meteo](https://github.com/open-meteo/open-meteo) ⭐ 6,739 | 🐛 149 | 🌐 Swift | 📅 2026-11-26 - Global weather API for non-commercial use with hourly weather forecast.
-* [WRF-ARW](https://github.com/wrf-model/WRF) ⭐ 1,815 | 🐛 281 | 🌐 Fortran | 📅 2026-11-23 - The official repository for the Weather Research and Forecasting model.
+* [Breezy Weather](https://github.com/breezy-weather/breezy-weather) ⭐ 12,168 | 🐛 111 | 🌐 Kotlin | 📅 2026-11-28 - A feature-rich weather app with good visualizations and more than 50 sources.
+* [GraphCast](https://github.com/google-deepmind/graphcast) ⭐ 7,765 | 🐛 82 | 🌐 Python | 📅 2026-09-04 - Learning skillful medium-range global weather forecasting.
+* [Open-Meteo](https://github.com/open-meteo/open-meteo) ⭐ 6,744 | 🐛 149 | 🌐 Swift | 📅 2026-11-26 - Global weather API for non-commercial use with hourly weather forecast.
+* [WRF-ARW](https://github.com/wrf-model/WRF) ⭐ 1,815 | 🐛 285 | 🌐 Fortran | 📅 2026-11-23 - The official repository for the Weather Research and Forecasting model.
 * [MetPy](https://github.com/Unidata/MetPy) ⭐ 1,458 | 🐛 441 | 🌐 Python | 📅 2026-11-23 - A collection of tools in Python for reading, visualizing and performing calculations with weather data.
 * [Herbie](https://github.com/blaylockbk/Herbie) ⭐ 801 | 🐛 109 | 🌐 Python | 📅 2026-11-26 - A Python package that downloads recent and archived numerical weather prediction model output from different cloud archive sources.
 * [WeatherBench 2](https://github.com/google-research/weatherbench2) ⭐ 651 | 🐛 100 | 🌐 Python | 📅 2026-11-17 - A framework for evaluating and comparing data-driven and traditional numerical weather forecasting models.
-* [Py-ART](https://github.com/ARM-DOE/pyart) ⭐ 612 | 🐛 25 | 🌐 Python | 📅 2026-11-23 - A data model driven interactive toolkit for working with weather radar data.
+* [Py-ART](https://github.com/ARM-DOE/pyart) ⭐ 612 | 🐛 26 | 🌐 Python | 📅 2026-11-23 - A data model driven interactive toolkit for working with weather radar data.
 * [wrf-python](https://github.com/NCAR/wrf-python) ⭐ 504 | 🐛 73 | 🌐 Python | 📅 2026-11-17 - A collection of diagnostic and interpolation routines for use with output from the Weather Research and Forecasting Model.
-* [wetterdienst](https://github.com/earthobservations/wetterdienst) ⭐ 457 | 🐛 32 | 🌐 Python | 📅 2026-11-28 - Trying to make access to weather data in Python feel like a warm summer breeze.
+* [wetterdienst](https://github.com/earthobservations/wetterdienst) ⭐ 457 | 🐛 30 | 🌐 Python | 📅 2026-11-29 - Trying to make access to weather data in Python feel like a warm summer breeze.
 * [PyCINRAD](https://github.com/CyanideCN/PyCINRAD) ⭐ 443 | 🐛 14 | 🌐 Python | 📅 2026-06-26 - Decode CINRAD (China New Generation Weather Radar) data and visualize.
 * [brightsky](https://github.com/jdemaeyer/brightsky) ⭐ 428 | 🐛 31 | 🌐 Python | 📅 2026-10-20 - A JSON API for Germany's meteorological service as part of their Open Data program.
 * [OpenCastKit](https://github.com/HFAiLab/OpenCastKit) ⭐ 385 | 🐛 25 | 🌐 Python | 📅 2023-04-18 - Open-source solutions of global data-driven high-resolution weather forecasting.
 * [MeteoInfo](https://github.com/meteoinfo/MeteoInfo) ⭐ 384 | 🐛 0 | 🌐 Java | 📅 2026-11-28 - GIS and scientific computation environment for meteorological community.
-* [dwd\_weather](https://github.com/FL550/dwd_weather) ⭐ 380 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - Deutscher Wetterdienst integration for Home-Assistant.
-* [windrose](https://github.com/python-windrose/windrose) ⭐ 363 | 🐛 27 | 🌐 Python | 📅 2026-11-23 - A graphic tool used by meteorologists to give a succinct view of how wind speed and direction are typically distributed at a particular location.
-* [wradlib](https://github.com/wradlib/wradlib) ⭐ 323 | 🐛 11 | 🌐 Python | 📅 2026-11-25 - Designed to assist you in the most important steps of processing weather radar data.
-* [Neural-LAM](https://github.com/mllam/neural-lam) ⭐ 312 | 🐛 205 | 🌐 Python | 📅 2026-11-26 - A repository of graph-based neural weather prediction models for Limited Area Modeling.
+* [dwd\_weather](https://github.com/FL550/dwd_weather) ⭐ 381 | 🐛 2 | 🌐 Python | 📅 2026-11-27 - Deutscher Wetterdienst integration for Home-Assistant.
+* [windrose](https://github.com/python-windrose/windrose) ⭐ 364 | 🐛 27 | 🌐 Python | 📅 2026-11-23 - A graphic tool used by meteorologists to give a succinct view of how wind speed and direction are typically distributed at a particular location.
+* [wradlib](https://github.com/wradlib/wradlib) ⭐ 323 | 🐛 10 | 🌐 Python | 📅 2026-11-25 - Designed to assist you in the most important steps of processing weather radar data.
+* [Neural-LAM](https://github.com/mllam/neural-lam) ⭐ 312 | 🐛 207 | 🌐 Python | 📅 2026-11-26 - A repository of graph-based neural weather prediction models for Limited Area Modeling.
 * [MetNet](https://github.com/openclimatefix/metnet) ⭐ 306 | 🐛 36 | 🌐 Python | 📅 2026-11-23 - A neural network that forecasts precipitation up to 8 hours into the future at the high spatial resolution of 1 km² and at the temporal resolution of 2 minutes with a latency in the order of second.
 * [Graph Weather](https://github.com/openclimatefix/graph_weather) ⭐ 305 | 🐛 99 | 🌐 Python | 📅 2026-11-23 - Data-driven approach for forecasting global weather using graph neural network.
-* [eccodes](https://github.com/ecmwf/eccodes) ⭐ 276 | 🐛 61 | 🌐 C++ | 📅 2026-11-28 -  The primary GRIB encoding/decoding package used at European Centre for Medium-Range Weather Forecasts used in meteorology to store historical and forecast weather data.
+* [eccodes](https://github.com/ecmwf/eccodes) ⭐ 276 | 🐛 61 | 🌐 C++ | 📅 2026-11-29 -  The primary GRIB encoding/decoding package used at European Centre for Medium-Range Weather Forecasts used in meteorology to store historical and forecast weather data.
 * [Skyrim](https://github.com/secondlaw-ai/skyrim) ⭐ 256 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2025-04-05 - Allows you to run any large weather model with a consumer grade GPU.
 * [stationaRy](https://github.com/rich-iannone/stationaRy) ⭐ 252 | 🐛 4 | 🌐 R | 📅 2021-07-07 - Get hourly meteorological data from one of thousands of global stations.
 * [AWIPS](https://github.com/Unidata/awips2) ⭐ 233 | 🐛 84 | 🌐 Java | 📅 2026-11-20 - The Advanced Weather Interactive Processing System is a meteorological display and analysis package originally developed by the National Weather Service and Raytheon.
 * [Prithvi WxC](https://github.com/NASA-IMPACT/Prithvi-WxC) ⭐ 206 | 🐛 11 | 🌐 Python | 📅 2026-02-05 - Foundation model for weather and climate, that employs an encoder-decoder-based architecture, incorporating concepts from various recent transformer models to effectively capture both regional and global dependencies in the input data.
 * [ufs-weather-model](https://github.com/ufs-community/ufs-weather-model) ⭐ 199 | 🐛 128 | 🌐 Fortran | 📅 2026-11-24 - Contains the model code and external links needed to build the Unified Forecast System atmosphere model and associated components, including the WaveWatch III model.
-* [IEM](https://github.com/akrherz/iem) ⭐ 197 | 🐛 109 | 🌐 Python | 📅 2026-11-28 - A website that provides weather data and forecasts for Iowa and the world.
+* [IEM](https://github.com/akrherz/iem) ⭐ 197 | 🐛 109 | 🌐 Python | 📅 2026-11-29 - A website that provides weather data and forecasts for Iowa and the world.
 * [gis4wrf](https://github.com/GIS4WRF/gis4wrf) ⭐ 188 | 🐛 46 | 🌐 Python | 📅 2023-02-13 - A free and open source QGIS plug-in to help researchers and practitioners with their Advanced Research Weather Research and Forecasting modeling workflows.
 * [WeatherLayers GL](https://github.com/weatherlayers/weatherlayers-gl) ⭐ 164 | 🐛 2 | 🌐 TypeScript | 📅 2026-09-29 - Weather Visualization Layers and Controls for deck.gl.
 * [metR](https://github.com/eliocamp/metR) ⭐ 159 | 🐛 21 | 🌐 R | 📅 2026-11-07 - Several functions and utilities that make R better for handling meteorological data in the tidy data paradigm.
-* [WeatherGenerator](https://github.com/ecmwf/WeatherGenerator) ⭐ 154 | 🐛 681 | 🌐 Python | 📅 2026-11-27 - A machine learning-based Earth system models that is trained on a wide range of datasets, including reanalyses, forecast data and observations, to provide a robust and versatile model for the dynamics.
+* [WeatherGenerator](https://github.com/ecmwf/WeatherGenerator) ⭐ 154 | 🐛 683 | 🌐 Python | 📅 2026-11-29 - A machine learning-based Earth system models that is trained on a wide range of datasets, including reanalyses, forecast data and observations, to provide a robust and versatile model for the dynamics.
 * [Metview Python bindings](https://github.com/ecmwf/metview-python) ⭐ 148 | 🐛 23 | 🌐 Python | 📅 2026-11-20 - Python interface to Metview, a meteorological workstation and batch system for accessing, examining, manipulating and visualising meteorological data.
 * [xradar](https://github.com/openradar/xradar) ⭐ 146 | 🐛 78 | 🌐 Python | 📅 2026-11-27 - A tool to work in weather radar data in xarray.
-* [Extreme Weather Bench](https://github.com/brightbandtech/ExtremeWeatherBench) ⭐ 139 | 🐛 25 | 🌐 Python | 📅 2026-11-26 - Builds on the successful work of WeatherBench and introduces a set of high-impact weather events, spanning across multiple spatial and temporal scales and different parts of the weather spectrum.
+* [Extreme Weather Bench](https://github.com/brightbandtech/ExtremeWeatherBench) ⭐ 141 | 🐛 25 | 🌐 Python | 📅 2026-11-26 - Builds on the successful work of WeatherBench and introduces a set of high-impact weather events, spanning across multiple spatial and temporal scales and different parts of the weather spectrum.
 * [IMPROVER](https://github.com/metoppv/improver) ⭐ 129 | 🐛 59 | 🌐 Python | 📅 2026-11-26 - A library of algorithms for meteorological post-processing and verification.
-* [METplus](https://github.com/dtcenter/METplus) ⭐ 122 | 🐛 153 | 🌐 Python | 📅 2026-11-28 - A verification framework that spans a wide range of temporal (warn-on-forecast to climate) and spatial (storm to global) scales.
+* [METplus](https://github.com/dtcenter/METplus) ⭐ 122 | 🐛 153 | 🌐 Python | 📅 2026-11-29 - A verification framework that spans a wide range of temporal (warn-on-forecast to climate) and spatial (storm to global) scales.
 * [CRA5](https://github.com/taohan10200/CRA5) ⭐ 122 | 🐛 7 | 🌐 Python | 📅 2024-10-19 - Extreme Compression of ERA5 for Portable Global Climate and Weather Research via an Efficient Variational Transformer.
 * [weathercan](https://github.com/ropensci/weathercan) ⭐ 119 | 🐛 6 | 🌐 R | 📅 2026-08-31 - This package makes it easier to search for and download multiple months/years of historical weather data from the Environment and Climate Change Canada (ECCC) website.
 * [PyDDA](https://github.com/openradar/PyDDA) ⭐ 115 | 🐛 13 | 🌐 Jupyter Notebook | 📅 2026-11-24 - Designed to retrieve wind kinematics in precipitation storm systems from one or more Doppler weather radars using three dimensional data assimilation.
 * [climate](https://github.com/bczernecki/climate) ⭐ 110 | 🐛 1 | 🌐 R | 📅 2026-10-01 - The goal of the climate R package is to automatize downloading of meteorological and hydrological data from publicly available repositories.
-* [CREDIT](https://github.com/NCAR/miles-credit) ⭐ 106 | 🐛 67 | 🌐 Python | 📅 2026-11-25 - An open software platform to train and deploy AI atmospheric prediction model.
+* [CREDIT](https://github.com/NCAR/miles-credit) ⭐ 107 | 🐛 67 | 🌐 Python | 📅 2026-11-25 - An open software platform to train and deploy AI atmospheric prediction model.
 * [Verif](https://github.com/WFRT/verif) ⭐ 103 | 🐛 7 | 🌐 Python | 📅 2026-11-26 - A command-line tool that lets you verify the quality of weather forecasts for point locations.
 * [StationBench](https://github.com/juaAI/stationbench) ⭐ 90 | 🐛 4 | 🌐 Python | 📅 2025-07-01 - A Python library for benchmarking weather forecasts against weather station data. It provides tools to calculate metrics, visualize results, and compare different forecast models.
 * [Weather Stations](https://github.com/meteostat/weather-stations) ⭐ 88 | 🐛 7 | 📅 2026-11-26 - A list of public weather stations everyone can edit and share.
@@ -2657,7 +2659,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [MeteoHist](https://github.com/yotkadata/meteo_hist) ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2025-05-04 - A Streamlit app to create interactive temperature and precipitation graphs for places around the world.
 * [riem](https://github.com/ropensci/riem) ⭐ 47 | 🐛 4 | 🌐 R | 📅 2025-10-21 - Allows to get weather data from ASOS airports stations all around the globe.
 * [imdlib](https://github.com/iamsaswata/imdlib) ⭐ 45 | 🐛 0 | 🌐 Python | 📅 2026-10-19 - Download and handle binary grided data from Indian Meterological department.
-* [reformatters](https://github.com/dynamical-org/reformatters) ⭐ 43 | 🐛 25 | 🌐 Python | 📅 2026-11-27 - Reformat weather datasets into Zarr.
+* [reformatters](https://github.com/dynamical-org/reformatters) ⭐ 43 | 🐛 25 | 🌐 Python | 📅 2026-11-29 - Reformat weather datasets into Zarr.
 * [forest](https://github.com/MetOffice/forest) ⚠️ Archived - Forecast and Observation Research and Evaluation Survey Tool.
 * [MEWS](https://github.com/sandialabs/MEWS) ⭐ 40 | 🐛 4 | 🌐 Python | 📅 2026-05-05 - A Python package designed to add extreme weather events to existing weather data or projections.
 * [flux-data-qaqc](https://github.com/Open-ET/flux-data-qaqc) ⭐ 38 | 🐛 1 | 🌐 Python | 📅 2026-10-24 - Provides a framework to create reproducible workflows for validation and analysis of eddy covariance data.
@@ -2687,7 +2689,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help model and solve for radiative transfer, including solar and thermal radiation, radiative fluxes, and general circulation models.
 
-* [radis](https://github.com/radis/radis) ⭐ 290 | 🐛 76 | 🌐 Python | 📅 2026-11-20 - A fast line-by-line code for high-resolution infrared molecular spectra.
+* [radis](https://github.com/radis/radis) ⭐ 290 | 🐛 79 | 🌐 Python | 📅 2026-11-20 - A fast line-by-line code for high-resolution infrared molecular spectra.
 * [Py6S](https://github.com/robintw/Py6S) ⭐ 226 | 🐛 18 | 🌐 Python | 📅 2026-11-15 - A Python interface to the 6S Radiative Transfer Model.
 * [lowtran](https://github.com/space-physics/lowtran) ⭐ 120 | 🐛 8 | 🌐 Python | 📅 2024-12-19 - Atmospheric absorption extinction, scatter and irradiance model in Python and Matlab.
 * [Eradiate](https://github.com/eradiate/eradiate) ⭐ 105 | 🐛 3 | 🌐 Python | 📅 2026-11-25 - A next-generation radiative transfer model for Earth observation applications.
@@ -2725,11 +2727,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ClimaX](https://github.com/microsoft/climax) ⚠️ Archived - The first foundation model for weather and climate science.
 * [The Community Earth System Model](https://github.com/ESCOMP/CESM) ⭐ 500 | 🐛 45 | 🌐 Python | 📅 2026-11-23 - Composed of separate models simultaneously simulating the Earth's atmosphere, ocean, land, river run-off, land-ice, and sea-ice, plus one central coupler/moderator component, it allows researchers to conduct fundamental research into the Earth's past, present, and future climate states.
 * [Earthformer](https://github.com/amazon-science/earth-forecasting-transformer) ⭐ 478 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2023-07-16 - A space-time Transformer for Earth system forecasting that applies Deep Learning for various Earth system forecasting task.
-* [SCREAM](https://github.com/E3SM-Project/E3SM/tree/master/components/eamxx) ⭐ 452 | 🐛 709 | 🌐 Fortran | 📅 2026-11-28 - A global atmosphere model targeted towards 3 km ('cloud resolving') resolution.
-* [E3SM](https://github.com/E3SM-Project/E3SM) ⭐ 452 | 🐛 709 | 🌐 Fortran | 📅 2026-11-28 - A state-of-the-art fully coupled model of the Earth's climate including important biogeochemical and cryospheric processes.
-* [CTSM](https://github.com/escomp/ctsm) ⭐ 362 | 🐛 1,074 | 🌐 Fortran | 📅 2026-11-25 - The Community Land Model is the land model for the Community Earth System Model, which formalises and quantifies concepts of ecological climatology.
+* [SCREAM](https://github.com/E3SM-Project/E3SM/tree/master/components/eamxx) ⭐ 452 | 🐛 710 | 🌐 Fortran | 📅 2026-11-28 - A global atmosphere model targeted towards 3 km ('cloud resolving') resolution.
+* [E3SM](https://github.com/E3SM-Project/E3SM) ⭐ 452 | 🐛 710 | 🌐 Fortran | 📅 2026-11-28 - A state-of-the-art fully coupled model of the Earth's climate including important biogeochemical and cryospheric processes.
+* [CTSM](https://github.com/escomp/ctsm) ⭐ 360 | 🐛 1,074 | 🌐 Fortran | 📅 2026-11-25 - The Community Land Model is the land model for the Community Earth System Model, which formalises and quantifies concepts of ecological climatology.
 * [Dinosaur](https://github.com/google-research/dinosaur) ⭐ 341 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2026-11-26 - A spectral dynamical core for global atmospheric modeling written in JAX.
-* [MPAS](https://github.com/MPAS-Dev/MPAS-Model) ⭐ 325 | 🐛 203 | 🌐 Fortran | 📅 2026-11-24 - The Model for Prediction Across Scales is a collaborative project for developing atmosphere, ocean, and other earth-system simulation components for use in climate, regional climate, and weather studies.
+* [MPAS](https://github.com/MPAS-Dev/MPAS-Model) ⭐ 325 | 🐛 204 | 🌐 Fortran | 📅 2026-11-24 - The Model for Prediction Across Scales is a collaborative project for developing atmosphere, ocean, and other earth-system simulation components for use in climate, regional climate, and weather studies.
 * [ESMValTool](https://github.com/ESMValGroup/ESMValTool) ⭐ 278 | 🐛 255 | 🌐 Python | 📅 2026-11-27 - A community diagnostic and performance metrics tool for routine evaluation of Earth system models in World Climate Research Programme.
 * [earth2mip](https://github.com/NVIDIA/earth2mip) ⭐ 257 | 🐛 28 | 🌐 Python | 📅 2026-01-28 - A Python framework that enables climate researchers and scientists to explore and experiment with AI models for weather and climate.
 * [climlab](https://github.com/climlab/climlab) ⭐ 251 | 🐛 42 | 🌐 Jupyter Notebook | 📅 2026-07-23 - A Python package for process-oriented climate modeling.
@@ -2745,11 +2747,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ClimODE](https://github.com/Aalto-QuML/ClimODE) ⭐ 130 | 🐛 9 | 🌐 Python | 📅 2026-11-05 - Models precise weather evolution with value-conserving dynamics, learning global weather transport as a neural flow, which also enables estimating the uncertainty in predictions.
 * [hector](https://github.com/JGCRI/hector) ⭐ 129 | 🐛 48 | 🌐 C++ | 📅 2026-09-29 - An open source, object-oriented, simple global climate carbon-cycle model.
 * [The Flexible Modeling System](https://github.com/NOAA-GFDL/FMS) ⭐ 121 | 🐛 117 | 🌐 Fortran | 📅 2026-11-04 - A software framework for supporting the efficient development, construction, execution, and scientific interpretation of atmospheric, oceanic, and climate system models.
-* [ClimaCore](https://github.com/CliMA/ClimaCore.jl) ⭐ 120 | 🐛 204 | 🌐 Julia | 📅 2026-11-28 - Constitutes the dynamical core of the CliMA atmosphere and land models, providing discretization tools to solve the governing equations of the earth system model components.
+* [ClimaCore](https://github.com/CliMA/ClimaCore.jl) ⭐ 120 | 🐛 205 | 🌐 Julia | 📅 2026-11-29 - Constitutes the dynamical core of the CliMA atmosphere and land models, providing discretization tools to solve the governing equations of the earth system model components.
 * [pycontrails](https://github.com/contrailcirrus/pycontrails) ⭐ 114 | 🐛 26 | 🌐 Python | 📅 2026-11-25 - Python library for modeling aviation climate impacts.
 * [CLIMA-Land](https://github.com/CliMA/Land) ⭐ 107 | 🐛 11 | 🌐 Julia | 📅 2026-07-02 - Everything within the Land model (Soil Plant Atmosphere Module, Land Hydrology, etc).
 * [global-workflow](https://github.com/NOAA-EMC/global-workflow) ⭐ 102 | 🐛 267 | 🌐 Shell | 📅 2026-11-27 - Global Superstructure/Workflow currently supporting the Finite-Volume on a Cubed-Sphere Global Forecast System.
-* [gospl](https://github.com/Geodels/gospl) ⭐ 92 | 🐛 0 | 🌐 Python | 📅 2026-11-26 - Global Scalable Paleo Landscape Evolution Model is an library providing a scalable parallelised Python-based numerical model to simulate landscapes and basins reconstruction at global scale.
+* [gospl](https://github.com/Geodels/gospl) ⭐ 92 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - Global Scalable Paleo Landscape Evolution Model is an library providing a scalable parallelised Python-based numerical model to simulate landscapes and basins reconstruction at global scale.
 * [Urban Weather Generator](https://github.com/ladybug-tools/uwg) ⭐ 90 | 🐛 30 | 🌐 Python | 📅 2024-10-15 - A Python application for modeling the urban heat island effect.
 * [uDALES](https://github.com/uDALES/u-dales) ⭐ 87 | 🐛 60 | 🌐 Jupyter Notebook | 📅 2026-11-28 - Large-eddy-simulation software for urban flow, dispersion and microclimate modelling.
 * [MDTF-diagnostics](https://github.com/NOAA-GFDL/MDTF-diagnostics) ⭐ 81 | 🐛 86 | 🌐 Jupyter Notebook | 📅 2026-11-23 - Analysis framework and collection of process-oriented diagnostics for weather and climate simulations.
@@ -2764,19 +2766,19 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ClimateModels.jl](https://github.com/gaelforget/ClimateModels.jl) ⭐ 48 | 🐛 14 | 🌐 Julia | 📅 2026-11-15 - Uniform interface to climate models of varying complexity and completeness.
 * [Pymagicc](https://github.com/openscm/pymagicc) ⭐ 48 | 🐛 39 | 🌐 Jupyter Notebook | 📅 2024-07-30 - A Python wrapper around the reduced complexity climate model.
 * [pyhector](https://github.com/openclimatedata/pyhector) ⭐ 45 | 🐛 5 | 🌐 Python | 📅 2024-03-06 - A Python interface for the simple global climate carbon-cycle model Hector.
-* [MAPL](https://github.com/GEOS-ESM/MAPL) ⭐ 45 | 🐛 208 | 🌐 Fortran | 📅 2026-11-28 - A foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework.
+* [MAPL](https://github.com/GEOS-ESM/MAPL) ⭐ 45 | 🐛 209 | 🌐 Fortran | 📅 2026-11-29 - A foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework.
 * [RegESM](https://github.com/uturuncoglu/RegESM) ⭐ 43 | 🐛 5 | 🌐 Fortran | 📅 2021-06-01 - Regional Earth System Model is designed to be a state-of-art coupled modeling system that allows using variety of different earth system model components as well as their integration with co-processing tool.
 * [Dragonfly for Grasshopper](https://github.com/ladybug-tools/dragonfly-legacy) ⭐ 43 | 🐛 4 | 🌐 Python | 📅 2021-11-15 - Legacy dragonfly plugin for large-scale climate and urban heat island modeling.
 * [MESMER](https://github.com/MESMER-group/mesmer) ⭐ 38 | 🐛 49 | 🌐 Python | 📅 2026-11-09 - Stochastically creates Earth System Model-specific spatio-temporally correlated climate variable field realizations at a negligible computational cost.
 * [CMEPS](https://github.com/ESCOMP/CMEPS) ⭐ 37 | 🐛 128 | 🌐 Fortran | 📅 2026-11-22 - The Community Mediator for Earth Prediction Systems (CMEPS) is a NUOPC-compliant Mediator component used for coupling Earth system model component.
 * [XRO](https://github.com/senclimate/XRO) ⭐ 36 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-10-24 - An eXtended nonlinear Recharge Oscillator model for El Niño-Southern Oscillation (ENSO) and other modes of variability in the global ocean.
-* [SUEWS](https://github.com/UMEP-dev/SUEWS) ⭐ 34 | 🐛 85 | 🌐 Python | 📅 2026-11-28 - Surface Urban Energy and Water Balance Scheme.
+* [SUEWS](https://github.com/UMEP-dev/SUEWS) ⭐ 34 | 🐛 76 | 🌐 Python | 📅 2026-11-29 - Surface Urban Energy and Water Balance Scheme.
 * [The Global Environmental Multiscale Model](https://github.com/ECCC-ASTD-MRD/gem) ⭐ 28 | 🐛 7 | 🌐 Fortran | 📅 2026-10-19 - An integrated forecasting and data assimilation system developed by the Atmospheric Numerical Prediction Research Section, Meteorological Research Division, of Environment and Climate Change Canada.
 * [ClimKern](https://github.com/tyfolino/climkern) ⭐ 27 | 🐛 2 | 🌐 Python | 📅 2026-06-13 - This kernels refer to datasets containing the radiative sensitivities of TOA (or surface) radiation to changes in fields such as temperature, specific humidity, and surface albedo.
 * [TSMP](https://github.com/HPSCTerrSys/TSMP) ⭐ 26 | 🐛 4 | 🌐 Fortran | 📅 2026-07-29 - An open source scale-consistent, highly modular, massively parallel regional Earth system model.
 * [CLIMBER-X](https://github.com/cxesmc/climber-x) ⭐ 26 | 🐛 4 | 🌐 Fortran | 📅 2026-11-26 - A comprehensive fast Earth System Model, designed to simulate the evolution of the Earth system on time scales ranging from decades to glacial-interglacial cycles.
 * [ciceroscm](https://github.com/ciceroOslo/ciceroscm) ⭐ 25 | 🐛 19 | 🌐 Jupyter Notebook | 📅 2026-11-28 - Python version of the CICERO-SCM simple climate model/emulator.
-* [LCZ4r](https://github.com/ByMaxAnjos/LCZ4r) ⭐ 24 | 🐛 3 | 🌐 HTML | 📅 2026-11-17 - An R Package for Local Climate Zones and Urban Heat Island Analysis.
+* [LCZ4r](https://github.com/ByMaxAnjos/LCZ4r) ⭐ 24 | 🐛 3 | 🌐 R | 📅 2026-11-29 - An R Package for Local Climate Zones and Urban Heat Island Analysis.
 * [swell](https://github.com/GEOS-ESM/swell) ⭐ 18 | 🐛 126 | 🌐 Python | 📅 2026-11-27 - Used to generate experiments using the JEDI data assimilation system and NASA's Goddard Earth Observing System (GEOS) numerical weather forecast mode.
 * [CABLE](https://github.com/CABLE-LSM/CABLE) ⭐ 18 | 🐛 229 | 🌐 Fortran | 📅 2026-11-26 - A land surface model, used to calculate the fluxes of momentum, energy, water and carbon between the land surface and the atmosphere and to model the major biogeochemical cycles of the land ecosystem.
 * [cgenie](https://github.com/genie-model/cgenie) ⭐ 15 | 🐛 0 | 🌐 Fortran | 📅 2024-02-14 - GENIE family of Earth system models.
@@ -2792,14 +2794,14 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools facilitate projects to be climate data compliant, such as following the conventions of Climate and Forecast (CF) and the Unidata network Common Data Form (netCDF).
 
-* [xarray](https://github.com/pydata/xarray) ⭐ 4,243 | 🐛 1,398 | 🌐 Python | 📅 2026-11-26 - An open source project and Python package that introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, which allows for more intuitive, more concise, and less error-prone user experience.
-* [Zarr](https://github.com/zarr-developers/zarr-python) ⭐ 2,095 | 🐛 477 | 🌐 Python | 📅 2026-11-26 -  Provides an efficient, scalable, and flexible way to store and access large, multi-dimensional arrays, the core data format used in climate models and observational datasets.
+* [xarray](https://github.com/pydata/xarray) ⭐ 4,245 | 🐛 1,393 | 🌐 Python | 📅 2026-11-29 - An open source project and Python package that introduces labels in the form of dimensions, coordinates, and attributes on top of raw NumPy-like arrays, which allows for more intuitive, more concise, and less error-prone user experience.
+* [Zarr](https://github.com/zarr-developers/zarr-python) ⭐ 2,096 | 🐛 476 | 🌐 Python | 📅 2026-11-29 -  Provides an efficient, scalable, and flexible way to store and access large, multi-dimensional arrays, the core data format used in climate models and observational datasets.
 * [netcdf-python](https://github.com/Unidata/netcdf4-python) ⭐ 845 | 🐛 154 | 🌐 Python | 📅 2026-11-23 - The Unidata network Common Data Form (netCDF) in Python is an interface for scientific data access and a set of freely-distributed software libraries that provide an implementation of the interface.
-* [icechunk](https://github.com/earth-mover/icechunk) ⭐ 708 | 🐛 310 | 🌐 Rust | 📅 2026-11-27 - An open-source transactional storage engine for tensor / ND-array data designed for use on cloud object storage.
+* [icechunk](https://github.com/earth-mover/icechunk) ⭐ 708 | 🐛 311 | 🌐 Rust | 📅 2026-11-27 - An open-source transactional storage engine for tensor / ND-array data designed for use on cloud object storage.
 * [netcdf-c](https://github.com/Unidata/netcdf-c) ⭐ 608 | 🐛 290 | 🌐 C | 📅 2026-11-19 - The Unidata network Common Data Form (netCDF) in C is an interface for scientific data access and a set of freely-distributed software libraries that provide an implementation of the interface.
 * [kerchunk](https://github.com/fsspec/kerchunk) ⭐ 370 | 🐛 136 | 🌐 Python | 📅 2026-09-15 - A library that provides a unified way to represent a variety of chunked, compressed data formats (e.g. NetCDF, HDF5, GRIB), allowing efficient access to the data from traditional file systems or cloud object storage.
 * [netcdf-fortran](https://github.com/Unidata/netcdf-fortran) ⭐ 272 | 🐛 123 | 🌐 Fortran | 📅 2026-09-21 - The Unidata network Common Data Form (netCDF) in Fortran is an interface for scientific data access and a set of freely-distributed software libraries that provide an implementation of the interface.
-* [h5netcdf](https://github.com/h5netcdf/h5netcdf) ⭐ 230 | 🐛 21 | 🌐 Python | 📅 2026-11-26 - A Python interface for the netCDF4 file format that reads and writes local or remote HDF5 files directly via h5py or h5pyd, without relying on the Unidata netCDF library.
+* [h5netcdf](https://github.com/h5netcdf/h5netcdf) ⭐ 230 | 🐛 22 | 🌐 Python | 📅 2026-11-26 - A Python interface for the netCDF4 file format that reads and writes local or remote HDF5 files directly via h5py or h5pyd, without relying on the Unidata netCDF library.
 * [NCDatasets.jl](https://github.com/JuliaGeo/NCDatasets.jl) ⭐ 195 | 🐛 28 | 🌐 Julia | 📅 2026-11-26 - Allows one to read and create netCDF files, with data sets and attribute lists behaving like Julia dictionaries and variables like Julia arrays, and it implements the CommonDataModel.jl interface.
 * [cf-xarray](https://github.com/xarray-contrib/cf-xarray) ⭐ 186 | 🐛 107 | 🌐 Python | 📅 2026-11-13 - An accessor for xarray objects that interprets CF attributes.
 * [cf-python](https://github.com/NCAS-CMS/cf-python) ⭐ 152 | 🐛 130 | 🌐 Python | 📅 2026-11-27 - A CF-compliant Earth Science data analysis library.
@@ -2808,7 +2810,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [CF Checker](https://github.com/cedadev/cf-checker) ⭐ 81 | 🐛 32 | 🌐 Python | 📅 2024-08-02 - The CF Checker is a utility that checks the contents of a NetCDF file complies with the Climate and Forecasts (CF) Metadata Convention.
 * [Climate Model Output Rewriter](https://github.com/PCMDI/cmor) ⭐ 62 | 🐛 14 | 🌐 Jupyter Notebook | 📅 2026-10-16 - Produce CF-compliant netCDF files that fulfill the requirements of many of the climate community's standard model experiments.
 * [cfdm](https://github.com/NCAS-CMS/cfdm) ⭐ 33 | 🐛 43 | 🌐 Python | 📅 2026-11-25 - Fully implements the CF data model for its internal data structures and so is able to process any CF-compliant dataset.
-* [pycmor](https://github.com/esm-tools/pycmor) ⭐ 11 | 🐛 48 | 🌐 Python | 📅 2026-11-27 - A Python package to simplify the standardization of output into the Climate Model Output Rewriter standard.
+* [pycmor](https://github.com/esm-tools/pycmor) ⭐ 11 | 🐛 48 | 🌐 Python | 📅 2026-11-29 - A Python package to simplify the standardization of output into the Climate Model Output Rewriter standard.
 
 ### Climate Data Access and Visualization
 
@@ -2846,12 +2848,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [chirps](https://github.com/ropensci/chirps) ⭐ 39 | 🐛 1 | 🌐 R | 📅 2026-11-03 - A quasi-global high-resolution rainfall data set, which incorporates satellite imagery and in-situ station data to create gridded rainfall time series for trend analysis and seasonal drought monitoring.
 * [get-station-data](https://github.com/scotthosking/get-station-data) ⭐ 29 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-07-01 - A set of Python tools to make it easier to extract weather station data (e.g., temperature, precipitation) from the Global Historical Climatology Network Daily.
 * [urban-heat](https://github.com/damienallen/urban-heat) ⭐ 28 | 🐛 16 | 🌐 TypeScript | 📅 2026-09-18 - Interactive urban heat island effect visualizations for European cities.
-* [pygac](https://github.com/pytroll/pygac) ⭐ 26 | 🐛 15 | 🌐 Python | 📅 2026-11-06 - A Python package to read and calibrate NOAA and Metop AVHRR GAC and LAC data.
+* [pygac](https://github.com/pytroll/pygac) ⭐ 26 | 🐛 16 | 🌐 Python | 📅 2026-11-06 - A Python package to read and calibrate NOAA and Metop AVHRR GAC and LAC data.
 * [CliFlo](https://github.com/ropensci/clifro) ⚠️ Archived - Easily download and visualise climate data from New Zealand's National Climate Database.
 * [LogoClim](https://github.com/sustentarea/logoclim) ⭐ 24 | 🐛 3 | 🌐 NetLogo | 📅 2026-09-07 - Allows researchers to integrate high-resolution climate data into agent-based models, supporting reproducible research in ecology, agriculture, environmental sciences, and other fields that rely on climate data.
 * [CMIP7 Data Request Software](https://github.com/CMIP-Data-Request/CMIP7_DReq_Software) ⭐ 21 | 🐛 24 | 🌐 Python | 📅 2026-11-04 - Quick user guide for python software to interact with the CMIP7 data request.
 * [rsoi](https://github.com/boshek/rsoi) ⭐ 18 | 🐛 4 | 🌐 R | 📅 2026-05-20 - An R package to download the most up to date climate indices.
-* [amadeus](https://github.com/NIEHS/amadeus) ⭐ 17 | 🐛 49 | 🌐 R | 📅 2026-11-28 - A mechanism for data, environments, and user setup for common environmental and climate health datasets in R.
+* [amadeus](https://github.com/NIEHS/amadeus) ⭐ 17 | 🐛 49 | 🌐 R | 📅 2026-11-29 - A mechanism for data, environments, and user setup for common environmental and climate health datasets in R.
 * [HadCRUT5](https://github.com/madrisan/HadCRUT5) ⭐ 17 | 🐛 0 | 🌐 Python | 📅 2026-11-19 - Visualize the HadCRUT5 temperature, a gridded dataset of global historical surface temperature anomalies relative to a 1961-1990 reference period.
 * [ACCESS-NRI Intake Catalog](https://github.com/ACCESS-NRI/access-nri-intake-catalog) ⭐ 14 | 🐛 58 | 🌐 Python | 📅 2026-11-26 - Aims to provide a way for Python users to discover and load data across a broad range of climate data products available on the Australian NCI supercomputer Gadi.
 * [loadeR](https://github.com/SantanderMetGroup/loadeR) ⭐ 13 | 🐛 38 | 🌐 R | 📅 2026-07-01 - An R package for climate data access building on the NetCDF-Java API.
@@ -2874,7 +2876,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools provide processing and data preparation toolkits for different climate data formats, such as for geospatial analysis and hydrological modeling.
 
 * [Iris](https://github.com/SciTools/iris) ⭐ 729 | 🐛 282 | 🌐 Python | 📅 2026-11-26 - A powerful, format-agnostic, community-driven Python package for analyzing and visualizing Earth science data.
-* [Climate\_Indices](https://github.com/monocongo/climate_indices) ⭐ 466 | 🐛 151 | 🌐 Python | 📅 2026-11-28 - Contains Python implementations of various climate index algorithms which provide a geographical and temporal picture of the severity of precipitation and temperature anomalies useful for climate monitoring and research.
+* [Climate\_Indices](https://github.com/monocongo/climate_indices) ⭐ 466 | 🐛 150 | 🌐 Python | 📅 2026-11-29 - Contains Python implementations of various climate index algorithms which provide a geographical and temporal picture of the severity of precipitation and temperature anomalies useful for climate monitoring and research.
 * [cfgrib](https://github.com/ecmwf/cfgrib) ⭐ 465 | 🐛 120 | 🌐 Python | 📅 2026-11-28 - A Python interface to map GRIB files to the NetCDF Common Data Model following the CF Convention using ecCodes.
 * [xclim](https://github.com/Ouranosinc/xclim) ⭐ 411 | 🐛 44 | 🌐 Python | 📅 2026-11-27 - A library of derived climate variables, i.e. climate indicators, based on xarray.
 * [Cylc](https://github.com/cylc/cylc-flow) ⭐ 383 | 🐛 611 | 🌐 Python | 📅 2026-11-26 - A general purpose workflow engine that also manages cycling systems very efficiently, used in production weather, climate, and environmental forecasting on HPC, but is not specialized to those domains.
@@ -2884,11 +2886,11 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [xgcm](https://github.com/xgcm/xgcm) ⭐ 255 | 🐛 81 | 🌐 Python | 📅 2026-11-23 - A Python package for analyzing general circulation model output data.
 * [weather-tools](https://github.com/google/weather-tools) ⭐ 254 | 🐛 102 | 🌐 Python | 📅 2026-11-23 - A series of command-line tools to make common data engineering tasks easier for researchers in climate and weather.
 * [xskillscore](https://github.com/xarray-contrib/xskillscore) ⭐ 248 | 🐛 56 | 🌐 Python | 📅 2026-11-13 - An open source project and Python package that provides verification metrics of deterministic (and probabilistic from properscoring) forecasts with xarray.
-* [uxarray](https://github.com/UXARRAY/uxarray) ⭐ 234 | 🐛 142 | 🌐 Python | 📅 2026-11-26 - Xarray extension for unstructured climate and global weather data analysis and visualization.
-* [xmip](https://github.com/jbusecke/xMIP) ⭐ 207 | 🐛 75 | 🌐 Jupyter Notebook | 📅 2026-10-05 - Analysis ready CMIP6 data in Python the easy way with pangeo tools.
+* [uxarray](https://github.com/UXARRAY/uxarray) ⭐ 234 | 🐛 142 | 🌐 Python | 📅 2026-11-29 - Xarray extension for unstructured climate and global weather data analysis and visualization.
+* [xmip](https://github.com/jbusecke/xMIP) ⭐ 207 | 🐛 79 | 🌐 Jupyter Notebook | 📅 2026-11-29 - Analysis ready CMIP6 data in Python the easy way with pangeo tools.
 * [NCO](https://github.com/nco/nco) ⭐ 198 | 🐛 45 | 🌐 C | 📅 2026-11-23 - Manipulates and analyzes data stored in netCDF-accessible formats.
 * [ClimSim](https://github.com/leap-stc/ClimSim/) ⭐ 162 | 🐛 26 | 🌐 Jupyter Notebook | 📅 2025-02-03 - An open large-scale dataset for training high-resolution physics emulators in hybrid multi-scale climate simulators.
-* [GT4Py](https://github.com/GridTools/gt4py) ⭐ 155 | 🐛 241 | 🌐 Python | 📅 2026-11-27 - Library for generating high-performance implementations of stencil kernels for weather and climate modeling from a domain-specific language.
+* [GT4Py](https://github.com/GridTools/gt4py) ⭐ 155 | 🐛 242 | 🌐 Python | 📅 2026-11-27 - Library for generating high-performance implementations of stencil kernels for weather and climate modeling from a domain-specific language.
 * [tempestextremes](https://github.com/ClimateGlobalChange/tempestextremes) ⭐ 152 | 🐛 39 | 🌐 HTML | 📅 2026-11-12 - Extreme weather detection and characterization.
 * [xCDAT](https://github.com/xCDAT/xcdat) ⭐ 142 | 🐛 60 | 🌐 Python | 📅 2026-11-17 - An extension of xarray for climate data analysis on structured grids.
 * [xeofs](https://github.com/xarray-contrib/xeofs) ⭐ 136 | 🐛 21 | 🌐 Python | 📅 2026-10-23 - A dedicated Python package for dimensionality reduction in the realm of climate science, offering methods like PCA, known as EOF analysis within the field, and related variants.
@@ -2966,7 +2968,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [esd](https://github.com/metno/esd) ⭐ 94 | 🐛 27 | 🌐 R | 📅 2026-11-23 - Designed for climate and weather data analysis, empirical-statistical downscaling, and visualisation.
 * [ICAR](https://github.com/NCAR/icar) ⭐ 85 | 🐛 13 | 🌐 Fortran | 📅 2025-04-30 - A simplified atmospheric model designed primarily for climate downscaling, atmospheric sensitivity tests, and hopefully educational uses.
 * [ClimDown](https://github.com/pacificclimate/ClimDown) ⭐ 70 | 🐛 9 | 🌐 R | 📅 2025-12-12 -  A Climate Downscaling package for the R statistical programming language.
-* [TopoPyScale](https://github.com/ArcticSnow/TopoPyScale) ⭐ 68 | 🐛 26 | 🌐 Python | 📅 2026-11-27 - Perform topography-based downscaling of climate data to the hillslope scale.
+* [TopoPyScale](https://github.com/ArcticSnow/TopoPyScale) ⭐ 68 | 🐛 19 | 🌐 Python | 📅 2026-11-29 - Perform topography-based downscaling of climate data to the hillslope scale.
 * [PyESD](https://github.com/Dan-Boat/PyESD) ⭐ 60 | 🐛 0 | 🌐 Python | 📅 2025-01-14 - Downscale any climate variables e.g. precipitation and temperature using predictors from reanalysis datasets to point scale.
 * [DeepR](https://github.com/ECMWFCode4Earth/DeepR) ⭐ 33 | 🐛 3 | 🌐 Python | 📅 2023-10-25 - Global reanalysis downscaling to regional scales by means of deep learning techniques.
 * [climr](https://github.com/bcgov/climr) ⭐ 20 | 🐛 57 | 🌐 R | 📅 2026-11-03 - An R package of downscaled climate data for North America.
@@ -2977,9 +2979,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools forecast, simulate, and estimate the impact from natural hazards, such as floods, hurricanes, and tropical cyclones, and help design risk reduction strategies.
 
-* [CLIMADA](https://github.com/CLIMADA-project/climada_python) ⭐ 499 | 🐛 145 | 🌐 Jupyter Notebook | 📅 2026-11-27 - Stands for CLIMate ADAptation and is a probabilistic natural catastrophe impact model, that also calculates averted damage (benefit) thanks to adaptation measures of any kind (from grey to green infrastructure, behavioural, etc.).
-* [OpenQuake](https://github.com/gem/oq-engine) ⭐ 472 | 🐛 62 | 🌐 Python | 📅 2026-11-28 - Allows users to compute seismic hazard and seismic risk of earthquakes on a global scale.
-* [OpenHydroNet](https://github.com/google-research/flood-forecasting) ⭐ 374 | 🐛 5 | 🌐 Python | 📅 2026-11-24 - A global flood-forecasting models with the aim to foster transparency, enable in-house integration in production systems, and accelerate academic research.
+* [CLIMADA](https://github.com/CLIMADA-project/climada_python) ⭐ 500 | 🐛 145 | 🌐 Jupyter Notebook | 📅 2026-11-27 - Stands for CLIMate ADAptation and is a probabilistic natural catastrophe impact model, that also calculates averted damage (benefit) thanks to adaptation measures of any kind (from grey to green infrastructure, behavioural, etc.).
+* [OpenQuake](https://github.com/gem/oq-engine) ⭐ 473 | 🐛 62 | 🌐 Python | 📅 2026-11-28 - Allows users to compute seismic hazard and seismic risk of earthquakes on a global scale.
+* [OpenHydroNet](https://github.com/google-research/flood-forecasting) ⭐ 375 | 🐛 5 | 🌐 Python | 📅 2026-11-24 - A global flood-forecasting models with the aim to foster transparency, enable in-house integration in production systems, and accelerate academic research.
 * [InaSAFE](https://github.com/inasafe/inasafe) ⭐ 286 | 🐛 237 | 🌐 Python | 📅 2026-10-20 - QGIS plugin for estimating impact from natural disasters.
 * [ANUGA](https://github.com/GeoscienceAustralia/anuga_core) ⭐ 236 | 🐛 67 | 🌐 Python | 📅 2026-11-27 - Simulation of the shallow water equation, in particular it can be used to model tsunamis and floods.
 * [FLOODPY](https://github.com/kleok/FLOODPY) ⭐ 212 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-10-26 - A free and open-source Python toolbox for mapping of floodwater.
@@ -2995,7 +2997,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Tropical Cyclone Risk Model](https://github.com/GeoscienceAustralia/tcrm) ⭐ 98 | 🐛 47 | 🌐 Python | 📅 2026-08-03 - A statistical-parametric model for assessing wind hazard from tropical cyclones.
 * [Kuro Siwo](https://github.com/Orion-AI-Lab/KuroSiwo) ⭐ 91 | 🐛 9 | 🌐 Python | 📅 2026-07-16 - A meticulously curated multi-temporal dataset spanning 32 global flood events, mapping over 63 billion areas of land.
 * [tcpyPI](https://github.com/dgilford/tcpyPI) ⭐ 89 | 🐛 7 | 🌐 Jupyter Notebook | 📅 2026-11-18 - A set of scripts and notebooks that compute and validate tropical cyclone (TC) potential intensity (PI) calculations in Python.
-* [SynxFlow](https://github.com/SynxFlow/SynxFlow) ⭐ 88 | 🐛 9 | 🌐 C++ | 📅 2026-05-16 - Dynamically simulate flood inundation, landslides runout and debris flows using multiple CUDA-enabled GPUs.
+* [SynxFlow](https://github.com/SynxFlow/SynxFlow) ⭐ 89 | 🐛 9 | 🌐 C++ | 📅 2026-05-16 - Dynamically simulate flood inundation, landslides runout and debris flows using multiple CUDA-enabled GPUs.
 * [ADCIRC](https://github.com/adcirc/adcirc) ⭐ 85 | 🐛 84 | 🌐 Fortran | 📅 2026-11-27 - A system of computer programs for solving time-dependent, free-surface circulation and transport problems in two and three dimensions in applications such as storm surge and flood prediction.
 * [PRISM](https://github.com/WFP-VAM/prism-app) ⭐ 76 | 🐛 180 | 🌐 TypeScript | 📅 2026-11-25 - Assesses the potential risk and forecasts the impact of climate hazards on the most vulnerable communities, in order to design risk reduction activities and target disaster responses.
 * [Hagelslag](https://github.com/djgagne/hagelslag) ⭐ 74 | 🐛 6 | 🌐 Jupyter Notebook | 📅 2024-02-10 - An object-based severe storm forecasting system that utilizing image processing and machine learning tools to derive calibrated probabilities of severe hazards from convection-allowing numerical weather prediction model output.
@@ -3004,9 +3006,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Itzï](https://github.com/ItziModel/itzi) ⭐ 70 | 🐛 12 | 🌐 Python | 📅 2026-11-05 - A powerful, open-source hydrologic and hydraulic modeling platform that makes flood simulation accessible to everyone.
 * [RAS2FIM](https://github.com/NOAA-OWP/ras2fim) ⭐ 68 | 🐛 61 | 🌐 Python | 📅 2025-03-06 - Creation of flood inundation raster libraries and rating curves from HEC-RAS models.
 * [pelicun](https://github.com/NHERI-SimCenter/pelicun) ⭐ 65 | 🐛 18 | 🌐 Python | 📅 2026-10-28 - Probabilistic Estimation of Losses, Injuries, and Community resilience Under Natural hazard events.
-* [TECA](https://github.com/LBL-EESA/TECA) ⭐ 63 | 🐛 180 | 🌐 C++ | 📅 2026-11-24 - The Toolkit for Extreme Climate Analysis, contains a collection of climate anlysis algorithms targetted at extreme event detection and analysis.
+* [TECA](https://github.com/LBL-EESA/TECA) ⭐ 64 | 🐛 180 | 🌐 C++ | 📅 2026-11-24 - The Toolkit for Extreme Climate Analysis, contains a collection of climate anlysis algorithms targetted at extreme event detection and analysis.
 * [HAFS](https://github.com/hafs-community/HAFS) ⭐ 62 | 🐛 21 | 🌐 Fortran | 📅 2026-11-24 - Hurricane Analysis and Forecast System.
-* [BG\_Flood](https://github.com/CyprienBosserelle/BG_Flood) ⭐ 53 | 🐛 25 | 🌐 HTML | 📅 2026-11-28 - The model is designed to simulate flood/inundation caused by tsunami, river, rain, tide or storm surge (from wind stress or atm pressure differential) or any combination of these.
+* [BG\_Flood](https://github.com/CyprienBosserelle/BG_Flood) ⭐ 53 | 🐛 25 | 🌐 HTML | 📅 2026-11-29 - The model is designed to simulate flood/inundation caused by tsunami, river, rain, tide or storm surge (from wind stress or atm pressure differential) or any combination of these.
 * [Intensity duration frequency analysis](https://github.com/MarkusPic/intensity_duration_frequency_analysis) ⭐ 51 | 🐛 0 | 🌐 Python | 📅 2026-02-18 - Reads the measurement data of the rainfall and calculates the distribution of the rainfall as a function of the return period and the duration for duration steps up to 12 hours.
 * [TATHU](https://github.com/uba/tathu) ⭐ 47 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-11 - A Python package for tracking and analyzing the life cycle of thunderstorms.
 * [ThinkHazard!](https://github.com/GFDRR/thinkhazard) ⭐ 46 | 🐛 29 | 🌐 Python | 📅 2026-10-05 - Provides a general view of the hazards, for a given location, that should be considered in project design and implementation to promote disaster and climate resilience.
@@ -3046,9 +3048,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help perform integrated assessment models and scenario analysis; collect, study, and forecast the effects of climate policies; and model broader societal behaviors related to the interactions between society and the environment.
 
-* [GCAM](https://github.com/JGCRI/gcam-core) ⭐ 440 | 🐛 277 | 🌐 R | 📅 2026-09-18 - A dynamic-recursive model with technology-rich representations of the economy, energy sector, land use and water linked to a climate model that can be used to explore climate change mitigation policies including carbon taxes, carbon trading, regulations and accelerated deployment of energy technology.
+* [GCAM](https://github.com/JGCRI/gcam-core) ⭐ 440 | 🐛 278 | 🌐 R | 📅 2026-09-18 - A dynamic-recursive model with technology-rich representations of the economy, energy sector, land use and water linked to a climate model that can be used to explore climate change mitigation policies including carbon taxes, carbon trading, regulations and accelerated deployment of energy technology.
 * [pyam](https://github.com/IAMconsortium/pyam) ⭐ 293 | 🐛 109 | 🌐 Python | 📅 2026-11-14 - A Python package for data-wrangling, analysis and visualization of integrated-assessment scenarios and energy systems modeling results.
-* [MESSAGEix](https://github.com/iiasa/message_ix) ⭐ 151 | 🐛 145 | 🌐 Jupyter Notebook | 📅 2026-11-23 - A versatile, dynamic systems-optimization modeling framework developed by the IIASA Energy, Climate, and Environment (ECE) Program since the 1980s.
+* [MESSAGEix](https://github.com/iiasa/message_ix) ⭐ 152 | 🐛 145 | 🌐 Jupyter Notebook | 📅 2026-11-23 - A versatile, dynamic systems-optimization modeling framework developed by the IIASA Energy, Climate, and Environment (ECE) Program since the 1980s.
 * [LPJmL](https://github.com/PIK-LPJmL/LPJmL) ⭐ 98 | 🐛 11 | 🌐 C | 📅 2026-09-01 - Designed to simulate the global terrestrial carbon cycle and the response of carbon and vegetation patterns under climate change.
 * [SDEverywhere](https://github.com/climateinteractive/SDEverywhere) ⭐ 90 | 🐛 36 | 🌐 TypeScript | 📅 2026-11-26 - The framework for system dynamics models created for the global climate simulator En-ROADS, the climate policy simulator C-ROADS and the Energy Policy Simulator.
 * [WorldDynamics.jl](https://github.com/worlddynamics/WorldDynamics.jl) ⭐ 77 | 🐛 24 | 🌐 Julia | 📅 2024-05-25 - Aims to provide a modern framework to investigate integrated assessment models of sustainable development, based on current software engineering and scientific machine learning techniques.
@@ -3056,10 +3058,10 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [GCAM-China](https://github.com/umd-cgs/gcam-china) ⭐ 67 | 🐛 2 | 🌐 R | 📅 2026-04-09 - The Global Change Analysis Model with China provincial-level details.
 * [AI for Global Climate Cooperation](https://github.com/mila-iqia/climate-cooperation-competition) ⭐ 54 | 🐛 4 | 🌐 Python | 📅 2026-10-01 - Modeling global cooperation in the RICE-N Integrated Assessment Model.
 * [ixmp](https://github.com/iiasa/ixmp) ⭐ 39 | 🐛 73 | 🌐 Python | 📅 2026-11-20 - A data warehouse for high-powered scenario analysis, with interfaces to Python and R for efficient scientific workflows and effective data pre- and post-processing, and a structured database backend for version-controlled data management.
-* [MESSAGEix-GLOBIOM](https://github.com/iiasa/message-ix-models) ⭐ 34 | 🐛 161 | 🌐 Python | 📅 2026-11-27 - Integrated assessment modelling for long-term climate and energy transition scenarios.
+* [MESSAGEix-GLOBIOM](https://github.com/iiasa/message-ix-models) ⭐ 34 | 🐛 161 | 🌐 Python | 📅 2026-11-29 - Integrated assessment modelling for long-term climate and energy transition scenarios.
 * [AeroMAPS](https://github.com/AeroMAPS/AeroMAPS) ⭐ 31 | 🐛 52 | 🌐 Jupyter Notebook | 📅 2026-11-26 - A simplified sectoral Integrated Assessment Model (IAM) focusing on air transport transition, aiming at assessing the sustainability of air transport transition scenarios on multiple criteria.
 * [nomenclature](https://github.com/IAMconsortium/nomenclature) ⭐ 24 | 🐛 57 | 🌐 Python | 📅 2026-11-26 - Allows managing definitions of data structures for model comparison projects and scenario analysis studies using the data format developed by the Integrated Assessment Modeling Consortium.
-* [Future Technology Transformation](https://github.com/cpmodel/FTT_StandAlone) ⭐ 21 | 🐛 27 | 🌐 Python | 📅 2026-11-28 - Integrated assessment model with a realistic treatment of technology diffusion.
+* [Future Technology Transformation](https://github.com/cpmodel/FTT_StandAlone) ⭐ 22 | 🐛 27 | 🌐 Python | 📅 2026-11-28 - Integrated assessment model with a realistic treatment of technology diffusion.
 * [DICE.jl](https://github.com/Libbum/DICE.jl) ⭐ 19 | 🐛 9 | 🌐 Julia | 📅 2022-04-04 - The Dynamic Integrated model of Climate and the Economy model family are a popular and capable type of simple Integrated Assessment Model of climate change economics pioneered by William Nordhaus.
 * [META 2021](https://github.com/openmodels/META-2021) ⭐ 18 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2024-04-28 - Advanced integrated assessment model (SC-IAM), designed as a model-based meta-analysis of the effects of tipping points on the social cost of carbon.
 * [MimiGIVE.jl](https://github.com/rffscghg/MimiGIVE.jl) ⭐ 14 | 🐛 10 | 🌐 Julia | 📅 2026-11-06 - This package holds the scripts to run the GIVE integrated assessment model.
@@ -3088,27 +3090,27 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools implement air quality models to simulate and forecast the creation and dispersion of air pollution; gather, visualize, and make actionable air quality data; and provide firmware for air quality sensors.
 
 * [shoot-i-smoke](https://github.com/shootismoke/mobile-app) ⭐ 520 | 🐛 19 | 🌐 TypeScript | 📅 2023-03-13 - See your city's air pollution measured in daily cigarettes.
-* [openair](https://github.com/davidcarslaw/openair) ⭐ 373 | 🐛 29 | 🌐 R | 📅 2026-11-26 - An R package developed for the purpose of analyzing air quality data — or more generally atmospheric composition data.
+* [openair](https://github.com/davidcarslaw/openair) ⭐ 373 | 🐛 29 | 🌐 R | 📅 2026-11-29 - An R package developed for the purpose of analyzing air quality data — or more generally atmospheric composition data.
 * [CMAQ](https://github.com/USEPA/CMAQ) ⭐ 372 | 🐛 7 | 🌐 Fortran | 📅 2026-10-09 - Code base for the U.S. EPA's Community Multiscale Air Quality Model.
 * [PM2.5-GNN](https://github.com/shuowang-ai/PM2.5-GNN) ⭐ 227 | 🐛 2 | 🌐 Python | 📅 2026-10-14 - A Domain Knowledge Enhanced Graph Neural Network For PM2.5 Forecasting.
 * [CanAirIO](https://github.com/kike-canaries/canairio_firmware) ⭐ 128 | 🐛 30 | 🌐 C++ | 📅 2026-10-24 - A citizen science project using mobile and static sensors to measure air quality with cell phones and low-cost technology.
 * [openSenseMap](https://github.com/sensebox/openSenseMap) ⭐ 117 | 🐛 54 | 🌐 HTML | 📅 2025-12-17 - Wikipedia for environmental data in order to awaken and promote education, environmental and climate protection.
 * [airqmon](https://github.com/jsynowiec/airqmon) ⭐ 100 | 🐛 0 | 🌐 TypeScript | 📅 2024-12-18 - A macOS menu bar application that displays live air quality data from the nearest sensor station.
 * [OpenAQ Data Ingest Pipeline](https://github.com/openaq/openaq-fetch) ⭐ 93 | 🐛 121 | 🌐 JavaScript | 📅 2026-08-24 - A tool to collect data for OpenAQ platform.
-* [inmap](https://github.com/spatialmodel/inmap) ⭐ 74 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2026-11-28 - A multi-scale emissions-to-health impact model for fine particulate matter (PM2.5) that mechanistically evaluates air quality and health benefits of perturbations to baseline emissions.
+* [inmap](https://github.com/spatialmodel/inmap) ⭐ 74 | 🐛 17 | 🌐 Jupyter Notebook | 📅 2026-11-29 - A multi-scale emissions-to-health impact model for fine particulate matter (PM2.5) that mechanistically evaluates air quality and health benefits of perturbations to baseline emissions.
 * [Ozone3](https://github.com/Ozon3Org/Ozon3) ⭐ 73 | 🐛 3 | 🌐 Python | 📅 2024-03-18 - An open-source package to easily obtain real-time, historical, or forecasted air quality data for anywhere in the world.
-* [OpenAQ API Version 2](https://github.com/openaq/openaq-api-v2) ⭐ 69 | 🐛 17 | 🌐 Python | 📅 2026-10-23 - A web-accessible API that provides endpoints to query the real-time and historical air quality measurements on the platform.
+* [OpenAQ API Version 2](https://github.com/openaq/openaq-api-v2) ⭐ 70 | 🐛 17 | 🌐 Python | 📅 2026-10-23 - A web-accessible API that provides endpoints to query the real-time and historical air quality measurements on the platform.
 * [AirCasting](https://github.com/HabitatMap/AirCasting) ⭐ 64 | 🐛 43 | 🌐 Ruby | 📅 2026-11-24 - The project aims to build a platform for gathering, visualization and sharing of environmental data.
 * [rmweather](https://github.com/skgrange/rmweather) ⭐ 57 | 🐛 0 | 🌐 R | 📅 2025-12-03 - An R package to conduct meteorological/weather normalisation on air quality so trends and interventions can be investigated in a robust way.
 * [SMOKE](https://github.com/CEMPD/SMOKE) ⭐ 56 | 🐛 14 | 🌐 Fortran | 📅 2026-10-09 - Create emissions inputs for multiple air quality modeling systems with unmatched speed and flexibility.
 * [Sensor.Community](https://github.com/opendata-stuttgart/sensor.community) ⭐ 53 | 🐛 17 | 🌐 Svelte | 📅 2024-12-30 - Making the world a better place through community driven, open environmental data.
 * [Safecast](https://github.com/Safecast/safecastapi) ⭐ 47 | 🐛 150 | 🌐 Ruby | 📅 2025-05-23 - Building out a network of sensors to monitor particulate matter in sizes PM1.0, PM2.5, PM10.
 * [Open Source EMEP MSC-W model](https://github.com/metno/emep-ctm) ⭐ 38 | 🐛 40 | 📅 2026-11-19 - Designed to calculate air concentrations and deposition fields for major acidifying and eutrophying pollutants, photo-oxidants and particulate matter.
-* [openairmaps](https://github.com/davidcarslaw/openairmaps) ⭐ 29 | 🐛 5 | 🌐 R | 📅 2026-11-20 - Combine the robust analytical methods found in openair with the highly capable leaflet package.
+* [openairmaps](https://github.com/davidcarslaw/openairmaps) ⭐ 29 | 🐛 4 | 🌐 R | 📅 2026-11-29 - Combine the robust analytical methods found in openair with the highly capable leaflet package.
 * [West Oakland Air Quality Project](https://github.com/openoakland/woeip) ⚠️ Archived - A platform for impacted communities to understand their local air quality and advocate for environmental justice.
 * [RAQSAPI](https://github.com/USEPA/RAQSAPI) ⭐ 28 | 🐛 4 | 🌐 R | 📅 2026-10-21 - Retrieve data from the United States Environmental Protection Agency's Air Quality Systems.
 * [qualR](https://github.com/ropensci/qualR) ⭐ 27 | 🐛 9 | 🌐 R | 📅 2026-10-09 - Download of air pollutants and meteorological information from CETESB QUALAR System for São Paulo, and MonitorAr Program, for Rio de Janeiro.
-* [AirQo](https://github.com/airqo-platform/AirQo-api) ⭐ 27 | 🐛 135 | 🌐 JavaScript | 📅 2026-11-28 - Develop hardware and software tools to help deliver Clean Air for All African Cities.
+* [AirQo](https://github.com/airqo-platform/AirQo-api) ⭐ 27 | 🐛 134 | 🌐 JavaScript | 📅 2026-11-29 - Develop hardware and software tools to help deliver Clean Air for All African Cities.
 * [AMET](https://github.com/USEPA/AMET) ⭐ 26 | 🐛 3 | 🌐 R | 📅 2026-09-25 - A suite of software designed to facilitate the analysis and evaluation of predictions from meteorological and air quality models.
 * [rdefra](https://github.com/ropensci/rdefra) ⚠️ Archived - Interact with the UK AIR Pollution Database from DEFRA.
 * [airQualityMeter](https://github.com/rpanfili/airQualityMeter) ⭐ 19 | 🐛 4 | 🌐 C++ | 📅 2020-02-19 - Detects air particulate matter (PM - pm1, pm2.5, pm10) concentrations and sends data to an MQTT server.
@@ -3134,23 +3136,23 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help simulate and optimize the provisioning of water, such as modeling groundwater, streamflow, and water treatment, and gather and make public information on water quality.
 
-* [WhiteboxTools](https://github.com/jblindsay/whitebox-tools) ⭐ 1,229 | 🐛 175 | 🌐 Rust | 📅 2026-05-26 - WhiteboxTools is an advanced geospatial data analysis platform.
+* [WhiteboxTools](https://github.com/jblindsay/whitebox-tools) ⭐ 1,230 | 🐛 175 | 🌐 Rust | 📅 2026-05-26 - WhiteboxTools is an advanced geospatial data analysis platform.
 * [pysheds](https://github.com/mdbartos/pysheds) ⭐ 921 | 🐛 59 | 🌐 Python | 📅 2026-10-26 - Simple and fast watershed delineation in Python.
-* [flopy](https://github.com/modflowpy/flopy) ⭐ 645 | 🐛 68 | 🌐 Python | 📅 2026-11-25 - A Python package to create, run, and post-process MODFLOW-based models.
-* [pySTEPS](https://github.com/pySTEPS/pysteps) ⭐ 596 | 🐛 80 | 🌐 Python | 📅 2026-11-28 - An open-source and community-driven Python library for probabilistic precipitation nowcasting, i.e. short-term ensemble prediction systems.
+* [flopy](https://github.com/modflowpy/flopy) ⭐ 646 | 🐛 72 | 🌐 Python | 📅 2026-11-29 - A Python package to create, run, and post-process MODFLOW-based models.
+* [pySTEPS](https://github.com/pySTEPS/pysteps) ⭐ 597 | 🐛 74 | 🌐 Python | 📅 2026-11-29 - An open-source and community-driven Python library for probabilistic precipitation nowcasting, i.e. short-term ensemble prediction systems.
 * [Water Network Tool for Resilience](https://github.com/USEPA/WNTR) ⭐ 481 | 🐛 31 | 🌐 Python | 📅 2026-11-11 - A Python package designed to simulate and analyze resilience of water distribution networks.
 * [EPANET](https://github.com/OpenWaterAnalytics/EPANET) ⭐ 435 | 🐛 55 | 🌐 C | 📅 2026-10-26 - The Water Distribution System Hydraulic and Water Quality Analysis Toolkit.
-* [modflow6](https://github.com/MODFLOW-USGS/modflow6) ⭐ 391 | 🐛 121 | 🌐 Fortran | 📅 2026-11-28 - Has been widely used by academics, private consultants, and government scientists to accurately, reliably, and efficiently simulate groundwater flow.
+* [modflow6](https://github.com/MODFLOW-USGS/modflow6) ⭐ 391 | 🐛 122 | 🌐 Fortran | 📅 2026-11-29 - Has been widely used by academics, private consultants, and government scientists to accurately, reliably, and efficiently simulate groundwater flow.
 * [Stormwater-Management-Model](https://github.com/USEPA/Stormwater-Management-Model) ⭐ 387 | 🐛 71 | 🌐 C | 📅 2025-05-01 - Used for single event or long-term (continuous) simulation of runoff quantity and quality from primarily urban areas.
 * [pyswmm](https://github.com/pyswmm/pyswmm) ⭐ 386 | 🐛 14 | 🌐 Python | 📅 2026-11-13 - Python Wrapper for Stormwater Management Model.
 * [dataRetrieval](https://github.com/DOI-USGS/dataRetrieval) ⭐ 337 | 🐛 9 | 🌐 R | 📅 2026-11-04 - This R package is designed to obtain USGS or EPA water quality sample data, streamflow data and metadata directly from web services.
 * [dataretrieval-python](https://github.com/DOI-USGS/dataretrieval-python) ⭐ 272 | 🐛 27 | 🌐 Python | 📅 2026-11-24 - A Python alternative to USGS-R's dataRetrieval package for obtaining USGS or EPA water quality data, streamflow data, and metadata directly from web services.
 * [Pywr](https://github.com/pywr/pywr) ⭐ 194 | 🐛 145 | 🌐 Python | 📅 2026-11-27 - Simulates customisable water allocation and operation rules throughout complex multi-purpose managed water systems at each user-defined time-step.
 * [PEST++](https://github.com/usgs/pestpp) ⭐ 187 | 🐛 20 | 🌐 C++ | 📅 2026-11-28 - Software suite aimed at supporting complex numerical models in the context of decision support, with a focus on supporting environmental models like groundwater or surface water.
-* [pyet](https://github.com/pyet-org/pyet) ⭐ 166 | 🐛 11 | 🌐 Python | 📅 2026-05-26 -  Estimate reference and potential evaporation.
+* [pyet](https://github.com/pyet-org/pyet) ⭐ 166 | 🐛 12 | 🌐 Python | 📅 2026-05-26 -  Estimate reference and potential evaporation.
 * [swmmio](https://github.com/pyswmm/swmmio) ⭐ 151 | 🐛 34 | 🌐 Python | 📅 2026-11-13 - Python tools for interacting with, editing, and visualizing EPA SWMM5 models.
 * [LDCast](https://github.com/MeteoSwiss/ldcast) ⭐ 147 | 🐛 8 | 🌐 Python | 📅 2023-07-10 - A precipitation nowcasting model based on a latent diffusion model.
-* [WaterTAP](https://github.com/watertap-org/watertap) ⭐ 120 | 🐛 141 | 🌐 Python | 📅 2026-11-21 - Create an open-source water treatment model library that is compatible with the IDAES Platform.
+* [WaterTAP](https://github.com/watertap-org/watertap) ⭐ 121 | 🐛 141 | 🌐 Python | 📅 2026-11-21 - Create an open-source water treatment model library that is compatible with the IDAES Platform.
 * [SPEI](https://github.com/sbegueria/SPEI) ⭐ 110 | 🐛 4 | 🌐 R | 📅 2026-11-26 - Computing the Standardized Precipitation-Evapotranspiration Index and other reference evapotranspiration.
 * [SPEI](https://github.com/martinvonk/SPEI) ⭐ 109 | 🐛 5 | 🌐 Python | 📅 2026-11-23 - Calculate and visualize some popular drought indices such as the SPI, SPEI and SGI.
 * [EGRET](https://github.com/DOI-USGS/EGRET) ⭐ 102 | 🐛 9 | 🌐 R | 📅 2026-10-23 - An R package for the analysis of long-term changes in water quality and streamflow, including the water-quality method Weighted Regressions on Time, Discharge, and Season.
@@ -3165,7 +3167,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [EPyT](https://github.com/OpenWaterAnalytics/EPyT) ⭐ 83 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2026-11-28 - A Common programming framework for research and development in the growing field of smart water networks.
 * [PooPyLab\_Project](https://github.com/toogad/PooPyLab_Project) ⭐ 79 | 🐛 1 | 🌐 Python | 📅 2025-09-07 - A biological wastewater treatment software.
 * [WaterModels.jl](https://github.com/lanl-ansi/WaterModels.jl) ⭐ 78 | 🐛 13 | 🌐 Julia | 📅 2025-04-11 - Designed to enable computational evaluation of historical and emerging water network formulations and algorithms using a common platform.
-* [TADA](https://github.com/USEPA/TADA) ⭐ 78 | 🐛 177 | 🌐 R | 📅 2026-11-28 - Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.
+* [TADA](https://github.com/USEPA/TADA) ⭐ 78 | 🐛 177 | 🌐 R | 📅 2026-11-29 - Help developers compile and evaluate water quality data for samples collected from surface water monitoring sites on streams and lakes.
 * [HydroFunctions](https://github.com/mroberge/hydrofunctions) ⭐ 72 | 🐛 10 | 🌐 Python | 📅 2024-01-22 - A suite of convenience functions for working with hydrology data in an interactive Python session.
 * [EPANET-RTX Library](https://github.com/OpenWaterAnalytics/epanet-rtx) ⭐ 66 | 🐛 22 | 🌐 C++ | 📅 2026-04-22 - The real-time extension to the EPANET Hydraulic Toolkit.
 * [AquaSat](https://github.com/GlobalHydrologyLab/AquaSat) ⭐ 65 | 🐛 5 | 🌐 HTML | 📅 2020-07-20 - A data set to enable remote sensing of water quality for inland waters.
@@ -3196,8 +3198,8 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ESAT](https://github.com/quanted/esat) ⭐ 29 | 🐛 18 | 🌐 Jupyter Notebook | 📅 2025-11-14 - An open-source software package that provides API and CLI functionality to create source apportionment workflows specifically targeting environmental datasets.
 * [RAT](https://github.com/UW-SASWE/RAT) ⭐ 28 | 🐛 9 | 🌐 Python | 📅 2026-01-13 - Uses satellite remote sensing data to monitor water surface area and water level changes in artificial reservoirs.
 * [Microplastic Data Portal](https://github.com/Moore-Institute-4-Plastic-Pollution-Res/Microplastic_Data_Portal) ⭐ 28 | 🐛 8 | 🌐 R | 📅 2024-05-08 - An Open Source project to increase access to microplastics data.
-* [mosartwmpy](https://github.com/IMMM-SFA/mosartwmpy) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-11-10 - A Python translation of MOSART-WM, a model for water routing and reservoir management written in Fortran.
-* [aguaclara](https://github.com/AguaClara/aguaclara) ⭐ 26 | 🐛 5 | 🌐 Python | 📅 2025-08-15 - A Python package for designing and performing research on AguaClara water treatment plants.
+* [aguaclara](https://github.com/AguaClara/aguaclara) ⭐ 27 | 🐛 5 | 🌐 Python | 📅 2025-08-15 - A Python package for designing and performing research on AguaClara water treatment plants.
+* [mosartwmpy](https://github.com/IMMM-SFA/mosartwmpy) ⭐ 27 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - A Python translation of MOSART-WM, a model for water routing and reservoir management written in Fortran.
 * [Top Of The Poops](https://github.com/top-poop/top-of-the-poops) ⭐ 26 | 🐛 12 | 🌐 Python | 📅 2026-03-30 - Analysing Sewage Information from the UK Environment Agency.
 * [wqbc](https://github.com/bcgov/wqbc) ⭐ 25 | 🐛 18 | 🌐 R | 📅 2026-07-09 - An R package for water quality thresholds and index calculation for British Columbia.
 * [bcgroundwater](https://github.com/bcgov/bcgroundwater) ⭐ 23 | 🐛 4 | 🌐 R | 📅 2024-03-13 - An R package to facilitate analysis and visualization of groundwater data from the British Columbia groundwater observation well network.
@@ -3248,7 +3250,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [pyTSEB](https://github.com/hectornieto/pyTSEB) ⭐ 172 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-10-16 - Contains Python code for Two Source Energy Balance models (Priestley-Taylor TSEB-PT, Dual Time Difference DTD and TSEB with component soil and canopy temperatures TSEB-2T) for estimating sensible and latent heat flux based on measurements of radiometric surface temperature.
 * [SoilGrids250m](https://github.com/ISRICWorldSoil/SoilGrids250m) ⭐ 150 | 🐛 26 | 🌐 R | 📅 2024-06-07 - Global Spatial predictions of soil properties and classes at 250 m resolution.
 * [Landslides Detection](https://github.com/mhscience/landslides_detection) ⭐ 133 | 🐛 11 | 🌐 Python | 📅 2022-12-08 - Machine learning tool to detect landslides from optical satellite imagery.
-* [Trends.Earth](https://github.com/ConservationInternational/trends.earth) ⭐ 126 | 🐛 87 | 🌐 Python | 📅 2026-11-27 - A QGIS plugin that supports monitoring of land change, including changes in productivity, land cover, and soil organic carbon.
+* [Trends.Earth](https://github.com/ConservationInternational/trends.earth) ⭐ 126 | 🐛 87 | 🌐 Python | 📅 2026-11-29 - A QGIS plugin that supports monitoring of land change, including changes in productivity, land cover, and soil organic carbon.
 * [PyLandStats](https://github.com/martibosch/pylandstats) ⭐ 115 | 🐛 7 | 🌐 Python | 📅 2026-11-23 - An open-source Pythonic library to compute landscape metrics.
 * [Noah-MP](https://github.com/NCAR/noahmp) ⭐ 113 | 🐛 18 | 🌐 Fortran | 📅 2026-11-19 - A widely-used state-of-the-art land surface model used in many research and operational weather and climate models.
 * [SCOPE](https://github.com/Christiaanvandertol/SCOPE) ⭐ 106 | 🐛 4 | 🌐 MATLAB | 📅 2026-11-27 - Simulation model for radiative transfer, photosynthesis and energy fluxes in vegetation and soil.
@@ -3257,12 +3259,12 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [ml\_drought](https://github.com/ECMWFCode4Earth/ml_drought) ⭐ 93 | 🐛 42 | 🌐 Jupyter Notebook | 📅 2022-05-18 - A Machine Learning Pipeline to Predict Vegetation Health.
 * [pytesmo](https://github.com/TUW-GEO/pytesmo) ⭐ 92 | 🐛 14 | 🌐 Python | 📅 2026-11-04 - Python Toolbox for the Evaluation of Soil Moisture Observations.
 * [smapr](https://github.com/ropensci/smapr) ⭐ 87 | 🐛 3 | 🌐 R | 📅 2025-11-29 - An R package for acquisition and processing of NASA (Soil Moisture Active-Passive) SMAP data.
-* [ClimaLand.jl](https://github.com/CliMA/ClimaLand.jl/) ⭐ 74 | 🐛 123 | 🌐 Julia | 📅 2026-11-25 - Create and run land models in integrated or standalone modes.
+* [ClimaLand.jl](https://github.com/CliMA/ClimaLand.jl/) ⭐ 74 | 🐛 124 | 🌐 Julia | 📅 2026-11-25 - Create and run land models in integrated or standalone modes.
 * [Soil Erosion Watch](https://github.com/SoilWatch/soil-erosion-watch) ⭐ 73 | 🐛 1 | 🌐 JavaScript | 📅 2024-10-02 - A Google Earth Engine App to explore the state of the world's degraded soils.
 * [NLMR](https://github.com/ropensci/NLMR) ⭐ 72 | 🐛 7 | 🌐 R | 📅 2026-11-12 - R package to simulate neutral landscape models.
 * [DRIP-SLIP](https://github.com/NASA-DEVELOP/DRIP-SLIP) ⭐ 70 | 🐛 2 | 🌐 Python | 📅 2023-08-17 - Detecting Realtime Increased Precipitation / Sudden Landslide Identification Product.
 * [CNN-SoilTextureClassification](https://github.com/felixriese/CNN-SoilTextureClassification) ⭐ 66 | 🐛 0 | 🌐 Python | 📅 2022-05-09 - One-dimensional convolutional neural networks (CNN) for the classification of soil texture based on hyperspectral data.
-* [srdb](https://github.com/bpbond/srdb) ⭐ 65 | 🐛 26 | 🌐 R | 📅 2026-11-27 - Global soil respiration database.
+* [srdb](https://github.com/bpbond/srdb) ⭐ 65 | 🐛 27 | 🌐 R | 📅 2026-11-29 - Global soil respiration database.
 * [AQP](https://github.com/ncss-tech/aqp) ⭐ 63 | 🐛 39 | 🌐 R | 📅 2026-11-13 - Algorithms for Quantitative Pedology is a collection of code, ideas, documentation, and examples wrapped-up into several R packages.
 * [ILAMB](https://github.com/rubisco-sfa/ILAMB) ⭐ 60 | 🐛 39 | 🌐 Python | 📅 2026-01-23 - Python software used in the International Land Model Benchmarking project.
 * [rsi](https://github.com/Permian-Global-Research/rsi) ⭐ 60 | 🐛 7 | 🌐 R | 📅 2026-05-03 - Code for Retriving STAC Information, addressing Repeated Spatial Infelicities and interfacing with Rsome Spectral Indices.
@@ -3272,7 +3274,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [pydov](https://github.com/DOV-Vlaanderen/pydov) ⭐ 40 | 🐛 17 | 🌐 Python | 📅 2026-07-28 - Aggregates data about soil, subsoil and groundwater of Flanders and makes them publicly available.
 * [Statistics for Soil Survey](https://github.com/ncss-tech/stats_for_soil_survey) ⭐ 38 | 🐛 4 | 🌐 HTML | 📅 2026-06-05 - Develop solutions to investigate soil survey correlation problems and update activities.
 * [US\_SoilGrids100m](https://github.com/aramcharan/US_SoilGrids100m) ⭐ 36 | 🐛 0 | 🌐 R | 📅 2017-12-11 - Complete-coverage gridded predictions of soil properties (percent organic carbon, total nitrogen, bulk density, pH, and percent sand and clay) and classes (taxonomic great group and particle size in the control section) for the Conterminous U.S.
-* [pygef](https://github.com/cemsbv/pygef) ⭐ 36 | 🐛 22 | 🌐 Python | 📅 2026-11-28 - Simple parser for soil properties measurements.
+* [pygef](https://github.com/cemsbv/pygef) ⭐ 36 | 🐛 22 | 🌐 Python | 📅 2026-11-29 - Simple parser for soil properties measurements.
 * [cosore](https://github.com/bpbond/cosore) ⭐ 35 | 🐛 43 | 🌐 R | 📅 2021-07-16 - Data, metadata, and software tools for the COSORE database of continuous soil respiration measurements.
 * [Demeter](https://github.com/JGCRI/demeter) ⭐ 35 | 🐛 27 | 🌐 HTML | 📅 2026-10-22 - A land use land cover disaggregation and change detection model.
 * [CryoGrid3](https://github.com/CryoGrid/CryoGrid3) ⭐ 34 | 🐛 1 | 🌐 MATLAB | 📅 2021-06-09 - A one-dimensional land surface model dedicated to simulate ground temperatures in permafrost environments.
@@ -3284,7 +3286,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [RBBGCMuso](https://github.com/hollorol/RBBGCMuso) ⭐ 26 | 🐛 9 | 🌐 R | 📅 2026-08-12 - A software package that supports the application of the Biome-BGCMuSo biogeochemical mode, which simulates the storage and fluxes of water, carbon and nitrogen between the ecosystem and the atmosphere, and within the components of the terrestrial ecosystem.
 * [ISRaD](https://github.com/International-Soil-Radiocarbon-Database/ISRaD) ⭐ 25 | 🐛 16 | 🌐 HTML | 📅 2026-06-12 - Improve the use of radiocarbon as a constraint for understanding the soil carbon cycle.
 * [earthlib](https://github.com/earth-chris/earthlib-legacy) ⭐ 25 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2023-09-10 - Contains several thousand unique spectral endmembers representing green vegetation, soil, non-photosynthetic vegetation, urban materials, and burned materials.
-* [globsim](https://github.com/geocryology/globsim) ⭐ 23 | 🐛 19 | 🌐 Python | 📅 2026-11-28 - Using global reanalyses for permafrost simulation.
+* [globsim](https://github.com/geocryology/globsim) ⭐ 23 | 🐛 19 | 🌐 Python | 📅 2026-11-29 - Using global reanalyses for permafrost simulation.
 * [soilReports](https://github.com/ncss-tech/soilReports) ⭐ 22 | 🐛 53 | 🌐 HTML | 📅 2026-07-02 - An R package that assists with the setup and operation of a collection of soil data summary, comparison, and evaluation reports.
 * [PyLUSAT](https://github.com/chjch/pylusat) ⭐ 22 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2026-02-01 - Intends to provide users with tools that can be used to conduct land-use suitability analysis.
 * [slga](https://github.com/obrl-soil/slga) ⚠️ Archived - Offers the ability to download geographic subsets of raster data from the Soil and Landscape Grid of Australia.
@@ -3294,7 +3296,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [sidb](https://github.com/SoilBGC-Datashare/sidb) ⭐ 19 | 🐛 6 | 🌐 R | 📅 2025-08-10 - Contains information on laboratory soil incubation experiments, with emphasis on time series of CO2 release.
 * [soils](https://github.com/WA-Department-of-Agriculture/soils) ⭐ 19 | 🐛 8 | 🌐 HTML | 📅 2026-05-15 - Collection of soil health data visualization and reporting tools, including a RStudio project template with everything you need to generate custom HTML and Microsoft Word reports for each participant in your soil health survey.
 * [Drought Indices Map](https://github.com/imartinezl/drought-map) ⭐ 18 | 🐛 0 | 🌐 R | 📅 2020-03-25 - This project attempts to find an accessible and friendly way to visualize data of drought indices in Spain from 1961 until 2017.
-* [Soil-DRaH](https://github.com/ktoddbrown/SoilDRaH) ⭐ 18 | 🐛 70 | 🌐 TeX | 📅 2026-11-27 - The Soil Data Rescue and Harmonization project is a collaborative effort to rescue, harmonize, and curate soil data from multiple sources.
+* [Soil-DRaH](https://github.com/ktoddbrown/SoilDRaH) ⭐ 18 | 🐛 70 | 🌐 TeX | 📅 2026-11-28 - The Soil Data Rescue and Harmonization project is a collaborative effort to rescue, harmonize, and curate soil data from multiple sources.
 * [AquaBEHER](https://github.com/RobelTakele/AquaBEHER) ⭐ 16 | 🐛 0 | 🌐 R | 📅 2025-02-28 - Estimation and Prediction of Wet Season Calendar and Soil Water Balance for Agriculture.
 * [Land Matrix](https://github.com/sinnwerkstatt/landmatrix) ⭐ 15 | 🐛 0 | 🌐 Python | 📅 2025-04-25 - Independent global land monitoring initiative that promotes transparency & accountability in decisions over large-scale land acquisitions.
 * [SoilHealthDataCube](https://github.com/AI4SoilHealth/SoilHealthDataCube) ⭐ 15 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2026-06-17 - Soil Health Data Cube for Europe.
@@ -3363,9 +3365,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 > **How?** These tools facilitate access to population and census data; provide insight into upward mobility; and calculate poverty and inequality indices.
 
 * [tidycensus](https://github.com/walkerke/tidycensus) ⭐ 690 | 🐛 4 | 🌐 R | 📅 2026-10-20 - An R package that allows users to interface with the US Census Bureau's decennial Census and five-year American Community APIs and return tidyverse-ready data frames, optionally with simple feature geometry included.
-* [Social Income](https://github.com/socialincome-san/public) ⭐ 166 | 🐛 107 | 🌐 TypeScript | 📅 2026-11-28 - Fighting global poverty with the help of everyday people and your coding skills.
+* [Social Income](https://github.com/socialincome-san/public) ⭐ 166 | 🐛 108 | 🌐 TypeScript | 📅 2026-11-29 - Fighting global poverty with the help of everyday people and your coding skills.
 * [Justice40 Tool](https://github.com/usds/justice40-tool) ⚠️ Archived - A tool to identify disadvantaged communities due to environmental, socioeconomic and health burdens.
-* [censusdis](https://github.com/censusdis/censusdis) ⭐ 135 | 🐛 27 | 🌐 Python | 📅 2026-11-28 - A Python package for discovering, loading, and analyzing U.S. Census demographic, economic, and geographic data and metadata with access to the full collection of data and maps the U.S. Census publishes via their APIs.
+* [censusdis](https://github.com/censusdis/censusdis) ⭐ 135 | 🐛 27 | 🌐 Python | 📅 2026-11-29 - A Python package for discovering, loading, and analyzing U.S. Census demographic, economic, and geographic data and metadata with access to the full collection of data and maps the U.S. Census publishes via their APIs.
 * [wopr](https://github.com/wpgp/wopr) ⭐ 40 | 🐛 5 | 🌐 HTML | 📅 2025-04-04 - An R package and Shiny application to provide API access to the WorldPop Open Population Repository.
 * [UNICEF AI4D Relative Wealth Project](https://github.com/thinkingmachines/unicef-ai4d-poverty-mapping) ⭐ 25 | 🐛 18 | 🌐 Jupyter Notebook | 📅 2026-02-24 - Aims to develop open datasets and machine learning models for poverty mapping estimation across nine countries in Southeast Asia.
 * [pipr](https://github.com/worldbank/pipr) ⭐ 23 | 🐛 23 | 🌐 R | 📅 2026-10-02 -  Allows R users to compute poverty and inequality indicators for more than 160 countries and regions from the World Bank's database of household surveys.
@@ -3431,7 +3433,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 <!--lint ignore awesome-spell-check-->
 
-* [ONEARMY](https://github.com/ONEARMY/community-platform) ⭐ 1,408 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-28 - A platform to build useful communities that aim to tackle social and environmenta problems.
+* [ONEARMY](https://github.com/ONEARMY/community-platform) ⭐ 1,409 | 🐛 46 | 🌐 TypeScript | 📅 2026-11-28 - A platform to build useful communities that aim to tackle social and environmenta problems.
 * [Digital Earth Australia Notebooks](https://github.com/GeoscienceAustralia/dea-notebooks) ⭐ 544 | 🐛 47 | 🌐 Jupyter Notebook | 📅 2026-10-14 - Hosts Jupyter Notebooks, Python scripts and workflows for analysing Digital Earth Australia (DEA) satellite data and derived products.
 * [Gold Mine Detector](https://github.com/earthrise-media/mining-detector) ⭐ 149 | 🐛 1 | 🌐 Python | 📅 2026-11-24 - Automated detection of artisanal gold mines in Sentinel-2 satellite imagery, with links to related journalism.
 * [SWEET](https://github.com/ESIPFed/sweet) ⭐ 147 | 🐛 75 | 🌐 Turtle | 📅 2024-07-25 - Official repository for Semantic Web for Earth and Environmental Terminology Ontologies.
@@ -3461,13 +3463,13 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools and repositories facilitate access to environmental and climate-related datasets and information.
 
-* [leafmap](https://github.com/opengeos/leafmap) ⭐ 3,809 | 🐛 6 | 🌐 Python | 📅 2026-11-23 - A Python package for geospatial analysis and interactive mapping in a Jupyter environment.
+* [leafmap](https://github.com/opengeos/leafmap) ⭐ 3,812 | 🐛 6 | 🌐 Python | 📅 2026-11-23 - A Python package for geospatial analysis and interactive mapping in a Jupyter environment.
 * [Earthdata Search](https://github.com/nasa/earthdata-search) ⭐ 828 | 🐛 13 | 🌐 JavaScript | 📅 2026-11-25 - A web application developed by NASA EOSDIS to enable data discovery, search, comparison, visualization, and access across EOSDIS' Earth Science data holdings.
 * [rgee](https://github.com/r-spatial/rgee) ⭐ 779 | 🐛 65 | 🌐 R | 📅 2026-11-23 - An R binding package for calling Google Earth Engine API from within R.
-* [Custom Scripts Sentinel Hub](https://github.com/sentinel-hub/custom-scripts) ⭐ 709 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - A repository of custom scripts to be used with Sentinel Hub.
-* [earthaccess](https://github.com/nsidc/earthaccess) ⭐ 656 | 🐛 165 | 🌐 Python | 📅 2026-11-24 - Search, download or stream NASA Earth science data with just a few lines of code.
+* [Custom Scripts Sentinel Hub](https://github.com/sentinel-hub/custom-scripts) ⭐ 710 | 🐛 11 | 🌐 JavaScript | 📅 2026-11-25 - A repository of custom scripts to be used with Sentinel Hub.
+* [earthaccess](https://github.com/nsidc/earthaccess) ⭐ 657 | 🐛 165 | 🌐 Python | 📅 2026-11-24 - Search, download or stream NASA Earth science data with just a few lines of code.
 * [Clay Foundation Model](https://github.com/Clay-foundation/model) ⭐ 637 | 🐛 41 | 🌐 Python | 📅 2026-05-11 - Clay is a foundational model of Earth using a vision transformer architecture adapted to understand geospatial and temporal relations on Earth Observation data.
-* [EODAG](https://github.com/CS-SI/eodag) ⭐ 441 | 🐛 154 | 🌐 Python | 📅 2026-11-28 - Gives you an easy way to access products from more than 10 earth observation providers, with more than 50 different product types (Sentinel 1, Sentinel 2, Sentinel 3, Landsat, etc.) that can be searched and downloaded.
+* [EODAG](https://github.com/CS-SI/eodag) ⭐ 442 | 🐛 154 | 🌐 Python | 📅 2026-11-29 - Gives you an easy way to access products from more than 10 earth observation providers, with more than 50 different product types (Sentinel 1, Sentinel 2, Sentinel 3, Landsat, etc.) that can be searched and downloaded.
 * [AI for Earth Data Sets](https://github.com/microsoft/AIforEarthDataSets) ⭐ 319 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2024-12-17 - Notebooks and documentation for AI-for-Earth-managed datasets on Azure.
 * [getSpatialData](https://github.com/16EAGLE/getSpatialData) ⭐ 314 | 🐛 43 | 🌐 R | 📅 2023-07-10 - Making it easy to query, preview, download and preprocess multiple kinds of satellite datasets via R.
 * [satlas](https://github.com/allenai/satlas) ⭐ 291 | 🐛 4 | 🌐 Python | 📅 2026-03-27 - Aims to provide open AI-generated geospatial data that is highly accurate, available globally, and updated on a frequent (monthly) basis.
@@ -3475,9 +3477,9 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Siphon](https://github.com/Unidata/siphon) ⭐ 247 | 🐛 86 | 🌐 Python | 📅 2026-11-16 - A collection of Python utilities for retrieving atmospheric and oceanic data from remote sources, focusing on being able to retrieve data from Unidata data technologies.
 * [Digital Earth Africa Notebooks](https://github.com/digitalearthafrica/deafrica-sandbox-notebooks) ⭐ 241 | 🐛 5 | 🌐 Jupyter Notebook | 📅 2026-11-10 - Using Earth observations to address social, environmental and economic changes on the Africa continent.
 * [wbdata](https://github.com/OliverSherouse/wbdata) ⭐ 214 | 🐛 9 | 🌐 Python | 📅 2026-07-27 - A simple python interface to find and request information from the World Bank's various databases, either as a dictionary containing full metadata or as a Pandas DataFrame.
-* [etl](https://github.com/owid/etl) ⭐ 167 | 🐛 59 | 🌐 Python | 📅 2026-11-28 - A compute graph for loading and transforming Our World in Data's data.
+* [etl](https://github.com/owid/etl) ⭐ 167 | 🐛 59 | 🌐 Python | 📅 2026-11-29 - A compute graph for loading and transforming Our World in Data's data.
 * [pydap](https://github.com/pydap/pydap) ⭐ 158 | 🐛 73 | 🌐 Python | 📅 2026-11-25 - An implementation of the Opendap/DODS protocol, written from scratch in pure Python, that allows researchers to access NASA Earth science data from a variety of programs.
-* [Environmental Data Science book](https://github.com/alan-turing-institute/environmental-ds-book) ⭐ 128 | 🐛 8 | 🌐 Python | 📅 2026-01-17 - A community driven project providing access to multiple Jupyter notebooks showcasing open environmental science.
+* [Environmental Data Science book](https://github.com/alan-turing-institute/environmental-ds-book) ⭐ 129 | 🐛 8 | 🌐 Python | 📅 2026-01-17 - A community driven project providing access to multiple Jupyter notebooks showcasing open environmental science.
 * [owidR](https://github.com/piersyork/owidR) ⭐ 126 | 🐛 6 | 🌐 R | 📅 2025-04-06 - An R Package for Interacting with Data from Our World in Data.
 * [USGS](https://github.com/kapadia/usgs) ⭐ 120 | 🐛 6 | 🌐 Python | 📅 2026-08-24 - A Python module for interfacing with the US Geological Survey's API.
 * [env\_canada](https://github.com/michaeldavie/env_canada) ⭐ 113 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - Provides access to various data sources published by Environment and Climate Change Canada.
@@ -3530,17 +3532,17 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 > **How?** These tools help read and manipulate remote sensing and satellite data, such as interfacing with the Sentinel, Copernicus, Landsat, and MODIS collections, and more.
 
-* [satpy](https://github.com/pytroll/satpy) ⭐ 1,217 | 🐛 565 | 🌐 Python | 📅 2026-11-20 - A Python library for reading and manipulating meteorological remote sensing data and writing it to various image and data file formats.
+* [satpy](https://github.com/pytroll/satpy) ⭐ 1,217 | 🐛 566 | 🌐 Python | 📅 2026-11-20 - A Python library for reading and manipulating meteorological remote sensing data and writing it to various image and data file formats.
 * [sentinelsat](https://github.com/sentinelsat/sentinelsat) ⚠️ Archived - Makes searching, downloading and retrieving the metadata of Sentinel satellite images from the Copernicus Open Access Hub easy.
 * [sentinelhub-py](https://github.com/sentinel-hub/sentinelhub-py) ⭐ 916 | 🐛 24 | 🌐 Python | 📅 2026-11-06 - Download and process satellite imagery in Python using Sentinel Hub services.
 * [noaa-apt](https://github.com/martinber/noaa-apt) ⭐ 661 | 🐛 16 | 🌐 Rust | 📅 2024-02-10 - Receive and decode images from weather satellites via radio signals.
 * [goestools](https://github.com/pietern/goestools) ⭐ 427 | 🐛 57 | 🌐 C++ | 📅 2024-09-03 - Tools to work with signals and files from GOES satellites.
 * [EOReader](https://github.com/sertit/eoreader) ⭐ 357 | 🐛 65 | 🌐 Python | 📅 2026-11-27 - A remote-sensing opensource Python library reading optical and SAR constellations, loading and stacking bands, clouds, DEM and spectral indices in a sensor-agnostic way.
 * [goes2go](https://github.com/blaylockbk/goes2go) ⭐ 260 | 🐛 39 | 🌐 Python | 📅 2026-06-17 - Download and process GOES-16 and GOES-17 data from NOAA's archive on AWS using Python.
-* [xarray-sentinel](https://github.com/bopen/xarray-sentinel) ⭐ 249 | 🐛 22 | 🌐 Python | 📅 2026-11-16 - Easily access and explore the SAR data products of the Copernicus Sentinel-1 satellite mission in Python.
+* [xarray-sentinel](https://github.com/bopen/xarray-sentinel) ⭐ 250 | 🐛 22 | 🌐 Python | 📅 2026-11-16 - Easily access and explore the SAR data products of the Copernicus Sentinel-1 satellite mission in Python.
 * [landsatxplore](https://github.com/yannforget/landsatxplore) ⭐ 240 | 🐛 64 | 🌐 Python | 📅 2024-11-30 - Provides an interface to the EarthExplorer portal to search and download Landsat Collections scenes through a command-line interface or a Python API.
-* [openEO](https://github.com/Open-EO/openeo-python-client) ⭐ 221 | 🐛 214 | 🌐 Python | 📅 2026-11-28 - Provides intuitive programming libraries to process a wide variety of earth observation datasets.
-* [SNAP](https://github.com/senbox-org/snap-engine) ⭐ 217 | 🐛 19 | 🌐 Java | 📅 2026-11-27 - The common software platform for the three Sentinel Toolboxes which are developed by the European Space Agency (ESA) for the scientific exploitation of the Sentinel-1, Sentinel-2 and Sentinel-3 missions.
+* [openEO](https://github.com/Open-EO/openeo-python-client) ⭐ 225 | 🐛 214 | 🌐 Python | 📅 2026-11-28 - Provides intuitive programming libraries to process a wide variety of earth observation datasets.
+* [SNAP](https://github.com/senbox-org/snap-engine) ⭐ 218 | 🐛 19 | 🌐 Java | 📅 2026-11-29 - The common software platform for the three Sentinel Toolboxes which are developed by the European Space Agency (ESA) for the scientific exploitation of the Sentinel-1, Sentinel-2 and Sentinel-3 missions.
 * [pyModis](https://github.com/lucadelu/pyModis) ⭐ 180 | 🐛 40 | 🌐 Python | 📅 2024-01-06 - A Python library to download and process MODIS data from NASA server.
 * [MODIStsp](https://github.com/ropensci/MODIStsp) ⭐ 163 | 🐛 5 | 🌐 R | 📅 2026-10-06 - An R package for automatic download and preprocessing of MODIS Land Products Time-Series.
 * [eodash](https://github.com/eurodatacube/eodash) ⭐ 103 | 🐛 157 | 🌐 Vue | 📅 2026-05-28 - Combines the resources, technical knowledge and expertise of three partner agencies ESA, JAXA, and NASA to strengthen our global understanding of global environmental changes and other societal challenges impacting our planet.
@@ -3591,22 +3593,22 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 
 * [Awesome Remote Sensing Change Detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) ⭐ 2,383 | 🐛 3 | 📅 2026-09-09 - List of datasets, codes, and contests related to remote sensing change detection.
 * [Awesome Agriculture](https://github.com/brycejohnston/awesome-agriculture) ⭐ 1,931 | 🐛 5 | 📅 2026-11-25 - Open source technology for agriculture, farming, and gardening.
-* [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,890 | 🐛 16 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome.
-* [awesome-transit](https://github.com/CUTR-at-USF/awesome-transit) ⭐ 1,872 | 🐛 46 | 📅 2026-11-26 - Community list of transit APIs, apps, datasets, research, and software.
+* [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,891 | 🐛 16 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers and data wranglers easier or just more awesome.
+* [awesome-transit](https://github.com/CUTR-at-USF/awesome-transit) ⭐ 1,872 | 🐛 48 | 📅 2026-11-26 - Community list of transit APIs, apps, datasets, research, and software.
 * [Awesome Earth](https://github.com/philsturgeon/awesome-earth) ⭐ 1,425 | 🐛 24 | 🌐 JavaScript | 📅 2026-01-30 - 'What can I do about the climate crisis?' Here are 326 things you can do.
-* [awesome-gee-community-datasets](https://github.com/samapriya/awesome-gee-community-datasets/) ⭐ 1,252 | 🐛 100 | 🌐 HTML | 📅 2026-11-27 - Community Datasets & Data Commons in Google Earth Engine.
-* [Awesome Spectral Indices](https://github.com/awesome-spectral-indices/awesome-spectral-indices) ⭐ 1,213 | 🐛 27 | 🌐 Python | 📅 2026-11-26 - A ready-to-use curated list of Spectral Indices for Remote Sensing applications.
+* [awesome-gee-community-datasets](https://github.com/samapriya/awesome-gee-community-datasets/) ⭐ 1,252 | 🐛 100 | 🌐 HTML | 📅 2026-11-28 - Community Datasets & Data Commons in Google Earth Engine.
+* [Awesome Spectral Indices](https://github.com/awesome-spectral-indices/awesome-spectral-indices) ⭐ 1,213 | 🐛 27 | 🌐 Python | 📅 2026-11-29 - A ready-to-use curated list of Spectral Indices for Remote Sensing applications.
 * [GitHub's Green Software Directory](https://github.com/github/GreenSoftwareDirectory) ⭐ 948 | 🐛 21 | 📅 2026-09-18 - A simple and easy-to-use resource that all developers can use to adopt green software tools.
-* [Awesome Green Software](https://github.com/Green-Software-Foundation/awesome-green-software) ⭐ 700 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-01 - Research, tools, code, libraries and training to for building applications that emit less carbon into our atmosphere.
-* [Datasets APIs and open source projects related to Climate Change](https://github.com/KKulma/climate-change-data) ⭐ 684 | 🐛 5 | 📅 2023-12-15 - A curated list of APIs, open data and ML/AI projects on climate change.
-* [geospatial-data-catalogs](https://github.com/opengeos/geospatial-data-catalogs) ⭐ 673 | 🐛 0 | 🌐 Python | 📅 2026-11-28 - A list of open geospatial datasets available on AWS, Earth Engine, Planetary Computer, and STAC Index.
+* [Awesome Green Software](https://github.com/Green-Software-Foundation/awesome-green-software) ⭐ 700 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-01 - Research, tools, code, libraries and training to for building applications that emit less carbon into our atmosphere.
+* [Datasets APIs and open source projects related to Climate Change](https://github.com/KKulma/climate-change-data) ⭐ 685 | 🐛 5 | 📅 2023-12-15 - A curated list of APIs, open data and ML/AI projects on climate change.
+* [geospatial-data-catalogs](https://github.com/opengeos/geospatial-data-catalogs) ⭐ 674 | 🐛 0 | 🌐 Python | 📅 2026-11-29 - A list of open geospatial datasets available on AWS, Earth Engine, Planetary Computer, and STAC Index.
 * [Awesome Open Climate Science](https://github.com/pangeo-data/awesome-open-climate-science) ⭐ 603 | 🐛 20 | 📅 2025-11-12 - Awesome Open Atmospheric, Ocean, and Climate Science.
-* [Open Source Python Packages in Hydrology](https://github.com/raoulcollenteur/Python-Hydrology-Tools) ⭐ 592 | 🐛 11 | 🌐 Python | 📅 2026-11-22 - Holds a list of open source Python packages interesting to Hydrologists.
+* [Open Source Python Packages in Hydrology](https://github.com/raoulcollenteur/Python-Hydrology-Tools) ⭐ 592 | 🐛 11 | 🌐 Python | 📅 2026-11-29 - Holds a list of open source Python packages interesting to Hydrologists.
 * [Awesome Sentinel](https://github.com/kr-stn/awesome-sentinel) ⭐ 586 | 🐛 5 | 📅 2025-02-20 - A curated list of awesome tools, tutorials and APIs related to data from the Copernicus Sentinel Satellites.
 * [Awesome Sustainability Jobs](https://github.com/pogopaule/awesome-sustainability-jobs) ⭐ 516 | 🐛 3 | 🌐 Python | 📅 2026-10-13 - A curated list of companies in the sustainability sector that have jobs for devs.
 * [Awesome Clean Tech](https://github.com/nglgzz/awesome-clean-tech) ⭐ 479 | 🐛 19 | 📅 2026-03-13 - Clean technology is any process, product, or service that reduces negative environmental impacts through significant energy efficiency improvements, the sustainable use of resources, or environmental protection activities.
 * [Awesome-forests](https://github.com/blutjens/awesome-forests/) ⭐ 387 | 🐛 10 | 📅 2025-08-01 - A curated list of ground-truth forest datasets for the machine learning and forestry community.
-* [Awesome Large Weather Models](https://github.com/jaychempan/Awesome-LWMs) ⭐ 380 | 🐛 1 | 📅 2025-06-23 - A collection of articles on Large Weather Models (LWMs), to make it easier to find and learn.
+* [Awesome Large Weather Models](https://github.com/jaychempan/Awesome-LWMs) ⭐ 381 | 🐛 1 | 📅 2025-06-23 - A collection of articles on Large Weather Models (LWMs), to make it easier to find and learn.
 * [Urban & Regional Planning Resources](https://github.com/APA-Technology-Division/urban-and-regional-planning-resources) ⭐ 376 | 🐛 6 | 📅 2026-11-25 - Community list of data & technology resources concerning the built environment and communities.
 * [Awesome-Earth-Artificial-Intelligence](https://github.com/ESIPFed/Awesome-Earth-Artificial-Intelligence) ⭐ 255 | 🐛 3 | 📅 2026-10-13 - A curated list of tutorials, notebooks, software, datasets, courses, books, video lectures and papers specifically for Artificial Intelligence use cases in Earth Science.
 * [OpenForest](https://github.com/RolnickLab/OpenForest) ⭐ 217 | 🐛 1 | 🌐 Python | 📅 2024-11-12 - An initiative to centralize open access forest monitoring datasets.
@@ -3616,7 +3618,7 @@ Your contribution is essential to [keep this initative alive](https://opencollec
 * [Industrial Ecology Dashboard](https://github.com/IndEcol/Dashboard) ⭐ 174 | 🐛 0 | 📅 2026-11-27 - A collection of open source projects relevant for industrial ecology practitioners.
 * [Awesome Electric Grid Mapping](https://github.com/open-energy-transition/Awesome-Electric-Grid-Mapping) ⭐ 171 | 🐛 15 | 🌐 JavaScript | 📅 2026-11-17 - A curated list of resources in the field of electric grid mapping to improve global open data coverage, harmonization and quality for a sustainable energy transition.
 * [Awesome Coastal](https://github.com/chrisleaman/awesome-coastal) ⭐ 117 | 🐛 3 | 📅 2026-11-26 - A curated list of awesome resources for coastal engineers and scientists.
-* [Awesome Green AI](https://github.com/samuelrince/awesome-green-ai) ⭐ 116 | 🐛 6 | 📅 2026-05-05 - A curated list of awesome Green AI resources and tools to reduce the environmental impacts of using and deploying AI.
+* [Awesome Green AI](https://github.com/samuelrince/awesome-green-ai) ⭐ 116 | 🐛 7 | 📅 2026-05-05 - A curated list of awesome Green AI resources and tools to reduce the environmental impacts of using and deploying AI.
 * [Cryosphere Software, Data and Tools](https://github.com/awesome-cryosphere/cryosphere-links) ⭐ 98 | 🐛 0 | 📅 2024-06-14 - A prototype of a curated list of awesome data sources, models, tools and organizations related to the Cryosphere and its subspheres.
 * [Awesome Vegetation Index](https://github.com/px39n/Awesome-Vegetation-Index) ⭐ 85 | 🐛 0 | 📅 2023-03-09 - List of reference, applications of common Vegetation Indices for Multi-spectral, hyper-spectral and UAV images.
 * [Awesome ERDDAP](https://github.com/IrishMarineInstitute/awesome-erddap) ⭐ 46 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-02 - A curated list of awesome Environmental Research Division's Data Access Program (ERDDAP) projects and deployments.
@@ -3645,4 +3647,4 @@ This work and all contributions to it are released into terms of the Creative Co
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
